@@ -118,9 +118,9 @@ const faqs = [
       "Divide your total running time by the distance covered. For example, running 5 miles in 40 minutes gives you an average pace of 8 minutes per mile.",
   },
   {
-    question: "How do you calculate speed, distance, and time?",
+    question: "How do checkpoint splits change on a hilly course?",
     answer:
-      "Speed equals distance divided by time. Time equals distance divided by speed, and distance equals speed multiplied by time. Keep the units consistent when calculating.",
+      "The checkpoint chart assumes even pacing on flat ground, so hills shift real splits. Climbing a sustained hill at the same effort slows your pace, and the corresponding descent usually recovers less time than you lost going up. Review the course profile and plan slightly faster splits on flat or downhill sections and slower ones on climbs rather than chasing identical checkpoint times.",
   },
   {
     question: "What is a good marathon pace for beginners?",

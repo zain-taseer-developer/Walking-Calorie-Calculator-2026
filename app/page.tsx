@@ -26,7 +26,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Walking Calorie Calculator Free – Calories, Steps & Pace",
+  title: "Walking Calorie Calculator Free â€“ Calories, Steps & Pace",
   description:
     "Calculate calories burned walking with our walking calorie calculator. Track steps, distance, pace, speed, and incline using 2024 Adult Compendium MET data.",
   canonicalPath: "/",
@@ -157,9 +157,9 @@ export default function HomePage() {
         "On average, a person burns roughly 65 to 100 calories per mile of walking on flat ground, depending primarily on their body weight and walking velocity. A 140-pound individual typically burns approximately 65 to 75 calories per mile, whereas a 200-pound individual expends between 95 and 110 calories over the same distance. The energy required to move your physical body mass across space remains relatively consistent per mile regardless of whether you walk moderately or briskly, although faster paces recruit additional muscle mass and elevate post-exercise oxygen consumption.",
     },
     {
-      question: "How many calories does walking 10,000 steps burn?",
+      question: "How does the calculator turn 10,000 steps into calories?",
       answer:
-        "Walking 10,000 steps typically expends between 300 and 550 calories for most adults. Because 10,000 steps equates to roughly 4.2 to 5.0 miles (depending on height and natural stride length), the total caloric expenditure depends heavily on your body mass. A 130-pound adult will burn approximately 320 to 360 calories, while someone weighing 180 pounds will expend approximately 450 to 510 calories across the same 10,000 steps.",
+        "The calculator converts your step count into distance using a stride length estimated from your height, then converts that distance into walking time at your chosen pace, and finally applies the MET formula to your body weight. For a typical adult, 10,000 steps falls in the 300 to 550 calorie range, but the exact estimate depends on your height, weight, and pace. Enter your own numbers above for a personalized result.",
     },
     {
       question: "Does 20,000 steps burn a lot more calories?",
@@ -181,18 +181,13 @@ export default function HomePage() {
       answer:
         "Because one pound of stored human adipose tissue equates to roughly 3,500 dietary calories, and each walking step burns approximately 0.04 to 0.055 calories (varying with body mass), it takes approximately 70,000 to 90,000 steps to burn one pound of fat if your caloric intake remains strictly at your baseline maintenance level. Accumulating 10,000 steps every day creates that 3,500-calorie deficit in approximately 7 to 9 days.",
     },
-    // {
-    //   question: "How long does it take to walk a mile?",
-    //   answer:
-    //     "For an average, healthy adult, walking one mile takes between 15 and 20 minutes at a normal to moderate pace (3.0 to 4.0 mph). A leisurely, window-shopping stroll at 2.0 mph takes approximately 30 minutes per mile. A brisk, purposeful walk at 3.5 mph takes approximately 17 minutes and 8 seconds per mile, while a competitive power walk at 4.5 mph covers a mile in just 13 minutes and 20 seconds.",
-    // },
    {
   question: "How long does it take to walk a mile?",
   answer:
-    "For an average, healthy adult, walking one mile takes between 15 and 20 minutes at a normal to moderate pace (3.0 to 4.0 mph). A leisurely stroll at 2.0 mph takes approximately 30 minutes per mile. A brisk walk at 3.5 mph takes approximately 17 minutes and 8 seconds per mile, while a competitive power walk at 4.5 mph takes approximately 13 minutes and 20 seconds.",
+    "Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds â€” about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness.",
   answerContent: (
     <>
-      For an average, healthy adult, walking one mile takes between 15 and 20 minutes at a normal to moderate pace (3.0 to 4.0 mph). A leisurely stroll at 2.0 mph takes approximately 30 minutes per mile. A brisk walk at 3.5 mph takes approximately 17 minutes and 8 seconds per mile, while a competitive power walk at 4.5 mph takes approximately 13 minutes and 20 seconds. Want to explore walking times at different speeds? Check out our{" "}
+      Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds — about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness. Want the full breakdown across 1 to 10 miles at six different speeds? Check out our{" "}
       <Link
         href="/how-long-to-walk-a-mile"
         className="text-brand-700 dark:text-brand-400 font-semibold underline"
@@ -204,14 +199,14 @@ export default function HomePage() {
   ),
 },
     {
-      question: "What is considered a normal walking pace?",
+      question: "How does my walking pace change the calorie estimate?",
       answer:
-        "Epidemiological studies and clinical gait analyses categorize a normal walking pace for healthy adults between 2.8 and 3.2 mph (4.5 to 5.1 km/h). Walking speeds below 2.5 mph are typically classified as casual strolls, while walking speeds above 3.5 mph are clinically designated as brisk aerobic exercise capable of elevating your heart rate into Zone 2 endurance training.",
+        "Pace is one of the six inputs this calculator weights most heavily. A leisurely 2.5 mph stroll sits near 3.0 MET, a moderate 3.0 mph walk near 3.8 MET, and a brisk 3.5 mph walk near 4.8 MET â€” so moving from a stroll to a brisk walk can raise your estimated burn by around 60% at the same weight and duration. Pace also shortens the time needed to cover a set distance, which is why the calculator asks for both when you use the time-speed mode.",
     },
     {
-      question: "How accurate is the Apple Watch or fitness tracker for walking calories?",
+      question: "How close are smartwatch calorie estimates to this calculator?",
       answer:
-        "Peer-reviewed validation studies (including research from Stanford University and the British Journal of Sports Medicine) reveal that commercial smartwatches and fitness bands exhibit an error rate between 15% and 30% when estimating active caloric burn. Devices measure wrist photoplethysmography (heart rate) and multi-axis accelerometry, but cannot measure individual metabolic efficiency, mitochondrial density, or foot ground-reaction forces. Our calculator uses direct MET regression tables from the Compendium of Physical Activities, providing an objective, standardized physiological estimate.",
+        "Expect the numbers to differ. Smartwatches estimate calories from heart-rate signals and arm motion, so their walking estimates can land well above or below a standardized MET-based calculation like this one. Both approaches are estimates â€” use your watch for day-to-day trends and this calculator for a consistent benchmark tied to your weight, speed, and duration. We review the research behind wearable accuracy in more detail in our fitness trackers guide.",
     },
     // 
 
@@ -242,25 +237,25 @@ export default function HomePage() {
 // 
 
 {
-  question: "What is a good incline for walking on a treadmill?",
+  question: "How much does treadmill incline increase calorie burn?",
   answer:
-    "A good treadmill incline depends on your fitness level and workout goals. Beginners can start at 0–2%, while 3–6% provides a moderate uphill challenge. Higher inclines, such as 8–12%, require more effort and may not be suitable for everyone. There is no single best incline for all walkers. Use our Treadmill Incline Calculator & Pace Chart to estimate calorie burn at different incline levels and compare treadmill speeds with walking pace.",
+    "Each percentage point of grade adds meaningful energy demand at the same speed. A modest 4% incline raises the estimate noticeably, while the popular 12% grade used in the 12-3-30 workout can more than double the burn of flat walking at 3 mph. Incline also shifts the effort toward your calves, glutes, and hamstrings compared with level walking. Enter your speed, grade, weight, and duration in the calculator above, or use our Treadmill Incline Calculator & Pace Chart to compare specific incline levels side by side.",
   answerContent: (
     <>
-      A good treadmill incline depends on your fitness level and
-      workout goals. Beginners can start at 0–2%, while 3–6%
-      provides a moderate uphill challenge. Higher inclines, such
-      as 8–12%, require more effort and may not be suitable for
-      everyone. There is no single best incline for all walkers.
-      Use our{" "}
+      Each percentage point of grade adds meaningful energy demand
+      at the same speed. A modest 4% incline raises the estimate
+      noticeably, while the popular 12% grade used in the 12-3-30
+      workout can more than double the burn of flat walking at
+      3 mph. Incline also shifts the effort toward your calves,
+      glutes, and hamstrings compared with level walking. Enter
+      your details in the calculator above, or use our{" "}
       <Link
         href="/treadmill-incline-calculator"
         className="text-brand-700 dark:text-brand-400 font-semibold underline"
       >
         Treadmill Incline Calculator & Pace Chart
       </Link>{" "}
-      to estimate calorie burn at different incline levels and
-      compare treadmill speeds with walking pace.
+      to compare specific incline levels side by side.
     </>
   ),
 },
@@ -341,7 +336,7 @@ export default function HomePage() {
               The Standard Walking Calorie Equation:
             </h3>
             <div className="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-sm sm:text-base text-brand-700 dark:text-brand-300 font-bold overflow-x-auto">
-              Calories (kcal) = MET × Weight (kg) × Duration (hours)
+              Calories (kcal) = MET Ã— Weight (kg) Ã— Duration (hours)
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">
               Source: <a href="https://pacompendium.com/walking/" target="_blank" rel="noopener noreferrer" className="underline hover:text-brand-700">2024 Adult Compendium of Physical Activities, Walking</a>.
@@ -355,10 +350,10 @@ export default function HomePage() {
             Consider a walker weighing <strong>160 pounds (72.57 kg)</strong> who completes a <strong>45-minute (0.75 hours)</strong> brisk walk at a speed of <strong>3.5 mph (5.6 km/h)</strong> on level asphalt:
           </p>
           <ul className="list-disc list-inside space-y-1.5 text-slate-700 dark:text-slate-300 text-sm sm:text-base pl-2">
-            <li><strong>Determine MET value:</strong> The 2024 Adult Compendium (code 17200) lists 3.5–3.9 mph brisk walking at <strong>4.8 MET</strong>.</li>
-            <li><strong>Convert body weight:</strong> 160 lbs ÷ 2.20462 = <strong>72.57 kg</strong>.</li>
-            <li><strong>Convert duration:</strong> 45 minutes ÷ 60 = <strong>0.75 hours</strong>.</li>
-            <li><strong>Calculate gross expenditure:</strong> 4.8 × 72.57 kg × 0.75 hours = <strong>261.25 kcal</strong>.</li>
+            <li><strong>Determine MET value:</strong> The 2024 Adult Compendium (code 17200) lists 3.5â€“3.9 mph brisk walking at <strong>4.8 MET</strong>.</li>
+            <li><strong>Convert body weight:</strong> 160 lbs Ã· 2.20462 = <strong>72.57 kg</strong>.</li>
+            <li><strong>Convert duration:</strong> 45 minutes Ã· 60 = <strong>0.75 hours</strong>.</li>
+            <li><strong>Calculate gross expenditure:</strong> 4.8 Ã— 72.57 kg Ã— 0.75 hours = <strong>261.25 kcal</strong>.</li>
           </ul>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             Our calculator executes this exact calculation with real-time linear interpolation between speeds so you receive smooth, scientifically rigorous numbers whether you walk at 2.8 mph, 3.3 mph, or 4.2 mph.
@@ -390,12 +385,12 @@ export default function HomePage() {
             caption="Approximate gross calories by body weight and walking speed on level pavement (no incline)."
             headers={[
               "Weight (lbs / kg)",
-              "Approx. kcal · 2.0 mph (Stroll)",
-              "Approx. kcal · 2.5 mph (Casual)",
-              "Approx. kcal · 3.0 mph (Moderate)",
-              "Approx. kcal · 3.5 mph (Brisk)",
-              "Approx. kcal · 4.0 mph (Power)",
-              "Approx. kcal · 4.5 mph (Fast)",
+              "Approx. kcal Â· 2.0 mph (Stroll)",
+              "Approx. kcal Â· 2.5 mph (Casual)",
+              "Approx. kcal Â· 3.0 mph (Moderate)",
+              "Approx. kcal Â· 3.5 mph (Brisk)",
+              "Approx. kcal Â· 4.0 mph (Power)",
+              "Approx. kcal Â· 4.5 mph (Fast)",
             ]}
             rows={chart30MinRows}
             highlightColumnIndex={4} // highlight 3.5 mph brisk
@@ -406,12 +401,12 @@ export default function HomePage() {
             caption="Approximate gross calories by body weight and walking speed on level pavement (no incline)."
             headers={[
               "Weight (lbs / kg)",
-              "Approx. kcal · 2.0 mph (Stroll)",
-              "Approx. kcal · 2.5 mph (Casual)",
-              "Approx. kcal · 3.0 mph (Moderate)",
-              "Approx. kcal · 3.5 mph (Brisk)",
-              "Approx. kcal · 4.0 mph (Power)",
-              "Approx. kcal · 4.5 mph (Fast)",
+              "Approx. kcal Â· 2.0 mph (Stroll)",
+              "Approx. kcal Â· 2.5 mph (Casual)",
+              "Approx. kcal Â· 3.0 mph (Moderate)",
+              "Approx. kcal Â· 3.5 mph (Brisk)",
+              "Approx. kcal Â· 4.0 mph (Power)",
+              "Approx. kcal Â· 4.5 mph (Fast)",
             ]}
             rows={chart60MinRows}
             highlightColumnIndex={4}
@@ -570,7 +565,7 @@ export default function HomePage() {
                 Gross expenditure represents every single calorie burned while walking. This includes both the energy required to move your legs <em>plus</em> the baseline calories your body would have burned anyway just keeping your heart beating and lungs breathing.
               </p>
               <div className="mt-3 font-mono text-xs font-semibold text-teal-900 dark:text-teal-200">
-                Formula: MET × Weight (kg) × Hours
+                Formula: MET Ã— Weight (kg) Ã— Hours
               </div>
             </div>
 
@@ -582,7 +577,7 @@ export default function HomePage() {
                 Net expenditure subtracts your resting metabolic rate (1.0 MET). It answers the precise question: <em>&quot;How many extra calories did I burn specifically by choosing to walk rather than resting on the couch?&quot;</em>
               </p>
               <div className="mt-3 font-mono text-xs font-semibold text-amber-900 dark:text-amber-200">
-                Formula: (MET − 1) × Weight (kg) × Hours
+                Formula: (MET âˆ’ 1) Ã— Weight (kg) Ã— Hours
               </div>
             </div>
           </div>
@@ -683,7 +678,7 @@ export default function HomePage() {
                 5. Seek Out Natural Hills &amp; Stairs
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Incorporating outdoor hill climbs or a flight of stairs engages the gluteal muscles intensely. Climbing stairs has a high MET value of 8.8 to 9.0—comparable to high-speed swimming or running.
+                Incorporating outdoor hill climbs or a flight of stairs engages the gluteal muscles intensely. Climbing stairs has a high MET value of 8.8 to 9.0â€”comparable to high-speed swimming or running.
               </p>
             </div>
 
@@ -788,7 +783,7 @@ export default function HomePage() {
               How We Calculate Walking Calories, Steps, and Pace
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Walking calorie estimates use 2024 Adult Compendium MET reference points, interpolated for speeds between listed benchmarks. Gross calories are estimated with MET × body weight (kg) × duration (hours); net calories subtract the resting 1-MET baseline. For eligible treadmill speeds, incline estimates use the ACSM walking equation. Distance and step estimates are derived from the entered activity details and estimated or custom stride length. Terrain and carried load are included where applicable.
+              Walking calorie estimates use 2024 Adult Compendium MET reference points, interpolated for speeds between listed benchmarks. Gross calories are estimated with MET Ã— body weight (kg) Ã— duration (hours); net calories subtract the resting 1-MET baseline. For eligible treadmill speeds, incline estimates use the ACSM walking equation. Distance and step estimates are derived from the entered activity details and estimated or custom stride length. Terrain and carried load are included where applicable.
             </p>
           </div>
 
@@ -818,7 +813,7 @@ export default function HomePage() {
                 </a>
               </li>
               <li>
-                American College of Sports Medicine (ACSM). <em>ACSM&apos;s Guidelines for Exercise Testing and Prescription.</em> 11th Edition. Wolters Kluwer, 2021. Metabolic Calculation for Walking: VO2 = (0.1 × S) + (1.8 × S × G) + 3.5.
+                American College of Sports Medicine (ACSM). <em>ACSM&apos;s Guidelines for Exercise Testing and Prescription.</em> 11th Edition. Wolters Kluwer, 2021. Metabolic Calculation for Walking: VO2 = (0.1 Ã— S) + (1.8 Ã— S Ã— G) + 3.5.
               </li>
               <li>
                 Centers for Disease Control and Prevention (CDC). <em>Physical Activity for a Healthy Weight.</em> U.S. Department of Health and Human Services.{" "}

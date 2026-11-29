@@ -51,9 +51,9 @@ const faqs = [
       "A Zone 2 walk can provide steady aerobic exercise at a manageable effort. An incline is one way to raise effort without necessarily walking faster, but there is no incline or speed that guarantees Zone 2 for everyone. Use the talk test and, if helpful, a heart-rate monitor to adjust the workload.",
   },
   {
-    question: "How does treadmill speed to pace conversion work?",
+    question: "Why does the treadmill console pace differ from my watch?",
     answer:
-      "For miles, divide 60 by speed in mph to get minutes per mile. For example, 60 ÷ 3.5 = 17.14 minutes, which rounds to about 17:09 per mile. For metric pace, divide 60 by speed in km/h to get minutes per kilometer.",
+      "Treadmill consoles report belt speed, and most also show minutes per mile based on that belt speed. Watches and foot pods can disagree slightly with the console because belt calibration, stride measurement, and GPS-free pacing each introduce small errors. For any treadmill speed on this page, dividing 60 by the mph gives the exact minutes-per-mile pace shown in the chart above.",
   },
   {
     question: "What is the 12-3-30 treadmill incline workout?",
