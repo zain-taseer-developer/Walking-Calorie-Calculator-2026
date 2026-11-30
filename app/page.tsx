@@ -50,7 +50,7 @@ export default function HomePage() {
     },
     {
       id: "calorie-tables-steps",
-      label: "Calories Burned by Steps Table (1k to 20,000 Steps)",
+      label: "Calories Burned by Steps Table",
     },
     {
       id: "key-factors",
@@ -472,65 +472,30 @@ export default function HomePage() {
         />
 
         {/* Section 3: Calories Burned by Steps */}
-        <section
-          id="calorie-tables-steps"
-          className="my-12 scroll-mt-24 space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Calories Burned by Steps Table (1,000 to 20,000 Steps)
-          </h2>
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Many walkers monitor their daily activity through pedometers,
-            Fitbits, Garmin watches, or Apple Health step counters. Because a
-            step represents an increment of ground distance governed by your
-            stride length (which averages about 2.5 feet or 0.76 meters for an
-            adult of average height), you can reliably map steps into distance
-            and calories.
+        <section>
+          <h2>How Do Steps Affect Calories Burned While Walking?</h2>
+
+          <p>
+            Yes, your step count matters when estimating calories burned, but it
+            doesn't tell the whole story. Body weight, height, and walking
+            intensity all play a part. A heavier person generally uses more
+            energy to cover the same distance. Height affects stride length, so
+            two people taking 10,000 steps may cover different distances and
+            burn different amounts of calories. Walking at a faster pace also
+            raises energy expenditure.
           </p>
 
-          <DataTable
-            title="Calories Burned by Step Count Across Body Weights"
-            titleLevel={3}
-            caption="Estimates assume a standard brisk pace (3.5 mph) and average adult stride length (5'9 / 175cm height)."
-            headers={[
-              "Step Count",
-              "120 lbs",
-              "140 lbs",
-              "160 lbs",
-              "180 lbs",
-              "200 lbs",
-              "220 lbs",
-              "250 lbs",
-            ]}
-            rows={stepChartRows}
-            highlightColumnIndex={4} // 180 lbs
-          />
-
-          <p className="text-sm text-slate-600 dark:text-slate-400 italic">
-            Need a dedicated conversion from steps to miles or steps to
-            calories? Explore our dedicated{" "}
-            <Link
-              href="/steps-to-miles-calculator"
-              className="text-brand-700 dark:text-brand-400 font-semibold underline"
-            >
-              steps to miles calculator
-            </Link>{" "}
-            and{" "}
-            <Link
-              href="/steps-to-calories-calculator"
-              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+          <p>
+            Because these factors work together, your daily step count gives a
+            more useful estimate when combined with your body measurements. Our{" "}
+            <a
+              href="https://www.walkingcaloriecalc.com/steps-to-calories-calculator"
+              className="text-primary underline underline-offset-2 hover:opacity-80"
             >
               steps to calories calculator
-            </Link>{" "}
-            for personalized stride length calibrations. For a deeper look at
-            daily step goals, read our{" "}
-            <Link
-              href="/how-many-miles-is-10000-steps"
-              className="text-brand-700 dark:text-brand-400 font-semibold underline"
-            >
-              10,000 steps guide
-            </Link>
-            .
+            </a>{" "}
+            brings these details together to estimate calories burned, distance
+            covered, and walking time.
           </p>
         </section>
 
