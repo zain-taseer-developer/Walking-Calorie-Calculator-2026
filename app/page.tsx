@@ -477,7 +477,7 @@ export default function HomePage() {
             How Do Steps Affect Calories Burned While Walking?
           </h2>
 
-          <p>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             Yes, your step count matters when estimating calories burned, but it
             doesn't tell the whole story. Body weight, height, and walking
             intensity all play a part. A heavier person generally uses more
@@ -487,7 +487,7 @@ export default function HomePage() {
             raises energy expenditure.
           </p>
 
-          <p>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             Because these factors work together, your daily step count gives a
             more useful estimate when combined with your body measurements. Our{" "}
             <a
