@@ -35,12 +35,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     "steps-and-distance",
   ]);
 
-  return constructMetadata({
-    title: `${categoryName} Guides${brandedCategorySlugs.has(category) ? " | WalkingCalorieCalc.com" : ""}`,
-    description: `Browse all articles, calculators, and research guides filed under ${categoryName}.`,
-    canonicalPath: `/blog/category/${category}`,
-    noindex: false,
-  });
+  return {
+    ...constructMetadata({
+      title: `${categoryName} Guides${brandedCategorySlugs.has(category) ? " | WalkingCalorieCalc.com" : ""}`,
+      description: `Browse all articles, calculators, and research guides filed under ${categoryName}.`,
+      canonicalPath: `/blog/category/${category}`,
+      noindex: false,
+    }),
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+  };
 }
 
 export default async function CategoryArchivePage({ params }: Props) {

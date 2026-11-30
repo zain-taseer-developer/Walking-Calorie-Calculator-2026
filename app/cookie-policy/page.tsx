@@ -5,12 +5,15 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Cookie, Shield, CheckCircle2 } from "lucide-react";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Cookie Policy | How We Use Cookies & Local Storage",
-  description:
-    "Learn about how WalkingCalorieCalc.com uses browser cookies, essential local storage, and advertising beacons, and how to manage your preferences.",
-  canonicalPath: "/cookie-policy",
-});
+export const metadata: Metadata = {
+  ...constructMetadata({
+    title: "Cookie Policy | How We Use Cookies & Local Storage",
+    description:
+      "Learn about how WalkingCalorieCalc.com uses browser cookies, essential local storage, and advertising beacons, and how to manage your preferences.",
+    canonicalPath: "/cookie-policy",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function CookiePolicyPage() {
   const lastUpdated = "November 4, 2026";

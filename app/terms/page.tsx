@@ -5,12 +5,15 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FileText, Scale } from "lucide-react";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Terms of Service | User Agreement",
-  description:
-    "Terms of service governing the use of WalkingCalorieCalc.com, interactive calculators, and fitness content.",
-  canonicalPath: "/terms",
-});
+export const metadata: Metadata = {
+  ...constructMetadata({
+    title: "Terms of Service | User Agreement",
+    description:
+      "Terms of service governing the use of WalkingCalorieCalc.com, interactive calculators, and fitness content.",
+    canonicalPath: "/terms",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function TermsPage() {
   const lastUpdated = "November 4, 2026";

@@ -5,12 +5,15 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Shield, Lock, Eye, FileText, CheckCircle2 } from "lucide-react";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Privacy Policy | GDPR, CCPA & Google AdSense Disclosures",
-  description:
-    "Comprehensive privacy policy for WalkingCalorieCalc.com. Details our privacy practices, Google AdSense cookies, analytics, and your data rights.",
-  canonicalPath: "/privacy-policy",
-});
+export const metadata: Metadata = {
+  ...constructMetadata({
+    title: "Privacy Policy | GDPR, CCPA & Google AdSense Disclosures",
+    description:
+      "Comprehensive privacy policy for WalkingCalorieCalc.com. Details our privacy practices, Google AdSense cookies, analytics, and your data rights.",
+    canonicalPath: "/privacy-policy",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function PrivacyPolicyPage() {
   const lastUpdated = "November 4, 2026";
