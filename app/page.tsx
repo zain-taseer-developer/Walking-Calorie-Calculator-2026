@@ -50,7 +50,7 @@ export default function HomePage() {
     },
     {
       id: "calorie-tables-steps",
-      label: "Calories Burned by Steps Table",
+      label: "How Do Steps Affect Calories Burned While Walking?",
     },
     {
       id: "key-factors",
