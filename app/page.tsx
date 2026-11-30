@@ -44,15 +44,42 @@ export const metadata: Metadata = constructMetadata({
 export default function HomePage() {
   const tocItems: TocItem[] = [
     { id: "calculator", label: "Interactive Walking Calorie Calculator" },
-    { id: "how-it-works", label: "How the Walking Calorie Calculator Works (The Science & Math)" },
-    { id: "calorie-tables-duration", label: "Walking Calories Examples & Charts (30 Min & 1 Hour)" },
-    { id: "calorie-tables-steps", label: "Calories Burned by Steps Table (1k to 20,000 Steps)" },
-    { id: "key-factors", label: "6 Key Factors That Determine Your Caloric Burn" },
-    { id: "gross-vs-net", label: "Gross vs. Net Calories: Why the Difference Matters" },
-    { id: "walking-for-weight-loss", label: "Walking for Weight Loss: Realistic Caloric Deficits" },
-    { id: "tips-burn-more", label: "6 Proven Strategies to Burn More Calories Walking" },
-    { id: "tracker-accuracy", label: "Smartwatch Accuracy: How Reliable Are Wearable Calorie Counts?" },
-    { id: "why-use-calculator", label: "Why Use Our Walking Calorie Calculator?" },
+    {
+      id: "how-it-works",
+      label: "How the Walking Calorie Calculator Works (The Science & Math)",
+    },
+    {
+      id: "calorie-tables-duration",
+      label: "Walking Calories Examples & Charts (30 Min & 1 Hour)",
+    },
+    {
+      id: "calorie-tables-steps",
+      label: "Calories Burned by Steps Table (1k to 20,000 Steps)",
+    },
+    {
+      id: "key-factors",
+      label: "6 Key Factors That Determine Your Caloric Burn",
+    },
+    {
+      id: "gross-vs-net",
+      label: "Gross vs. Net Calories: Why the Difference Matters",
+    },
+    {
+      id: "walking-for-weight-loss",
+      label: "Walking for Weight Loss: Realistic Caloric Deficits",
+    },
+    {
+      id: "tips-burn-more",
+      label: "6 Proven Strategies to Burn More Calories Walking",
+    },
+    {
+      id: "tracker-accuracy",
+      label: "Smartwatch Accuracy: How Reliable Are Wearable Calorie Counts?",
+    },
+    {
+      id: "why-use-calculator",
+      label: "Why Use Our Walking Calorie Calculator?",
+    },
     { id: "faq", label: "Frequently Asked Questions" },
     { id: "references", label: "Sources, Methodology & Disclaimer" },
   ];
@@ -62,7 +89,9 @@ export default function HomePage() {
   const speedsMph = [2.0, 2.5, 3.0, 3.5, 4.0, 4.5];
 
   const chart30MinRows = weightsLb.map((wt) => {
-    const row: (string | number)[] = [`${wt} lbs (${Math.round(wt * 0.4536)} kg)`];
+    const row: (string | number)[] = [
+      `${wt} lbs (${Math.round(wt * 0.4536)} kg)`,
+    ];
     speedsMph.forEach((spd) => {
       const res = calculateWalkingCalories({
         unitSystem: "imperial",
@@ -91,7 +120,9 @@ export default function HomePage() {
   });
 
   const chart60MinRows = weightsLb.map((wt) => {
-    const row: (string | number)[] = [`${wt} lbs (${Math.round(wt * 0.4536)} kg)`];
+    const row: (string | number)[] = [
+      `${wt} lbs (${Math.round(wt * 0.4536)} kg)`,
+    ];
     speedsMph.forEach((spd) => {
       const res = calculateWalkingCalories({
         unitSystem: "imperial",
@@ -181,84 +212,87 @@ export default function HomePage() {
       answer:
         "Because one pound of stored human adipose tissue equates to roughly 3,500 dietary calories, and each walking step burns approximately 0.04 to 0.055 calories (varying with body mass), it takes approximately 70,000 to 90,000 steps to burn one pound of fat if your caloric intake remains strictly at your baseline maintenance level. Accumulating 10,000 steps every day creates that 3,500-calorie deficit in approximately 7 to 9 days.",
     },
-   {
-  question: "How long does it take to walk a mile?",
-  answer:
-    "Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds â€” about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness.",
-  answerContent: (
-    <>
-      Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds — about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness. Want the full breakdown across 1 to 10 miles at six different speeds? Check out our{" "}
-      <Link
-        href="/how-long-to-walk-a-mile"
-        className="text-brand-700 dark:text-brand-400 font-semibold underline"
-      >
-        How Long Does It Take to Walk a Mile guide
-      </Link>{" "}
-      for a detailed breakdown.
-    </>
-  ),
-},
+    {
+      question: "How long does it take to walk a mile?",
+      answer:
+        "Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds â€” about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness.",
+      answerContent: (
+        <>
+          Most healthy adults cover one mile in 15 to 24 minutes at common
+          walking speeds — about 24 minutes at a casual 2.5 mph, 20 minutes at a
+          moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time
+          will shift with terrain, breaks, and personal fitness. Want the full
+          breakdown across 1 to 10 miles at six different speeds? Check out our{" "}
+          <Link
+            href="/how-long-to-walk-a-mile"
+            className="text-brand-700 dark:text-brand-400 font-semibold underline"
+          >
+            How Long Does It Take to Walk a Mile guide
+          </Link>{" "}
+          for a detailed breakdown.
+        </>
+      ),
+    },
     {
       question: "How does my walking pace change the calorie estimate?",
       answer:
         "Pace is one of the six inputs this calculator weights most heavily. A leisurely 2.5 mph stroll sits near 3.0 MET, a moderate 3.0 mph walk near 3.8 MET, and a brisk 3.5 mph walk near 4.8 MET â€” so moving from a stroll to a brisk walk can raise your estimated burn by around 60% at the same weight and duration. Pace also shortens the time needed to cover a set distance, which is why the calculator asks for both when you use the time-speed mode.",
     },
     {
-      question: "How close are smartwatch calorie estimates to this calculator?",
+      question:
+        "How close are smartwatch calorie estimates to this calculator?",
       answer:
         "Expect the numbers to differ. Smartwatches estimate calories from heart-rate signals and arm motion, so their walking estimates can land well above or below a standardized MET-based calculation like this one. Both approaches are estimates â€” use your watch for day-to-day trends and this calculator for a consistent benchmark tied to your weight, speed, and duration. We review the research behind wearable accuracy in more detail in our fitness trackers guide.",
     },
-    // 
+    //
 
-{
-  question: "How many steps should I walk per day?",
-  answer:
-    "There is no single daily step target that everyone needs to reach. While 10,000 steps is a popular goal, research suggests that meaningful health benefits may be associated with lower step counts too. Your ideal target depends on your age, current activity level, health, and fitness goals. If you're just starting, track your usual steps and gradually increase them. Explore our Recommended Steps Per Day guide to learn more about daily step-count ranges, activity levels, age-related research, and practical ways to build a walking routine.",
-  answerContent: (
-    <>
-      There is no single daily step target that everyone needs to reach.
-      While 10,000 steps is a popular goal, research suggests that
-      meaningful health benefits may be associated with lower step
-      counts too. Your ideal target depends on your age, current
-      activity level, health, and fitness goals. If you&apos;re just
-      starting, track your usual steps and gradually increase them.
-      Explore our{" "}
-      <Link
-        href="/how-many-steps-a-day"
-        className="text-brand-700 dark:text-brand-400 font-semibold underline"
-      >
-        Recommended Steps Per Day guide
-      </Link>{" "}
-      to learn more about daily step-count ranges, activity levels,
-      age-related research, and practical ways to build a walking routine.
-    </>
-  ),
-},
-// 
+    {
+      question: "How many steps should I walk per day?",
+      answer:
+        "There is no single daily step target that everyone needs to reach. While 10,000 steps is a popular goal, research suggests that meaningful health benefits may be associated with lower step counts too. Your ideal target depends on your age, current activity level, health, and fitness goals. If you're just starting, track your usual steps and gradually increase them. Explore our Recommended Steps Per Day guide to learn more about daily step-count ranges, activity levels, age-related research, and practical ways to build a walking routine.",
+      answerContent: (
+        <>
+          There is no single daily step target that everyone needs to reach.
+          While 10,000 steps is a popular goal, research suggests that
+          meaningful health benefits may be associated with lower step counts
+          too. Your ideal target depends on your age, current activity level,
+          health, and fitness goals. If you&apos;re just starting, track your
+          usual steps and gradually increase them. Explore our{" "}
+          <Link
+            href="/how-many-steps-a-day"
+            className="text-brand-700 dark:text-brand-400 font-semibold underline"
+          >
+            Recommended Steps Per Day guide
+          </Link>{" "}
+          to learn more about daily step-count ranges, activity levels,
+          age-related research, and practical ways to build a walking routine.
+        </>
+      ),
+    },
+    //
 
-{
-  question: "How much does treadmill incline increase calorie burn?",
-  answer:
-    "Each percentage point of grade adds meaningful energy demand at the same speed. A modest 4% incline raises the estimate noticeably, while the popular 12% grade used in the 12-3-30 workout can more than double the burn of flat walking at 3 mph. Incline also shifts the effort toward your calves, glutes, and hamstrings compared with level walking. Enter your speed, grade, weight, and duration in the calculator above, or use our Treadmill Incline Calculator & Pace Chart to compare specific incline levels side by side.",
-  answerContent: (
-    <>
-      Each percentage point of grade adds meaningful energy demand
-      at the same speed. A modest 4% incline raises the estimate
-      noticeably, while the popular 12% grade used in the 12-3-30
-      workout can more than double the burn of flat walking at
-      3 mph. Incline also shifts the effort toward your calves,
-      glutes, and hamstrings compared with level walking. Enter
-      your details in the calculator above, or use our{" "}
-      <Link
-        href="/treadmill-incline-calculator"
-        className="text-brand-700 dark:text-brand-400 font-semibold underline"
-      >
-        Treadmill Incline Calculator & Pace Chart
-      </Link>{" "}
-      to compare specific incline levels side by side.
-    </>
-  ),
-},
+    {
+      question: "How much does treadmill incline increase calorie burn?",
+      answer:
+        "Each percentage point of grade adds meaningful energy demand at the same speed. A modest 4% incline raises the estimate noticeably, while the popular 12% grade used in the 12-3-30 workout can more than double the burn of flat walking at 3 mph. Incline also shifts the effort toward your calves, glutes, and hamstrings compared with level walking. Enter your speed, grade, weight, and duration in the calculator above, or use our Treadmill Incline Calculator & Pace Chart to compare specific incline levels side by side.",
+      answerContent: (
+        <>
+          Each percentage point of grade adds meaningful energy demand at the
+          same speed. A modest 4% incline raises the estimate noticeably, while
+          the popular 12% grade used in the 12-3-30 workout can more than double
+          the burn of flat walking at 3 mph. Incline also shifts the effort
+          toward your calves, glutes, and hamstrings compared with level
+          walking. Enter your details in the calculator above, or use our{" "}
+          <Link
+            href="/treadmill-incline-calculator"
+            className="text-brand-700 dark:text-brand-400 font-semibold underline"
+          >
+            Treadmill Incline Calculator & Pace Chart
+          </Link>{" "}
+          to compare specific incline levels side by side.
+        </>
+      ),
+    },
 
     {
       question: "Is walking on an incline worth it for burning calories?",
@@ -279,7 +313,7 @@ export default function HomePage() {
               url: "/",
               description:
                 "Walking calorie calculator using 2024 Adult Compendium MET reference points, interpolation, and ACSM incline formulas.",
-            })
+            }),
           ),
         }}
       />
@@ -296,13 +330,18 @@ export default function HomePage() {
               <Flame className="w-3.5 h-3.5 text-amber-500" />
               <span>2024 Adult Compendium Walking MET Engine</span>
             </div>
-            
+
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
               Walking Calorie Calculator
             </h1>
-            
+
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              Calculate calories burned while walking based on your body weight, height, walking duration, speed, distance, or steps. Choose your preferred calculation method, adjust treadmill incline and other activity settings, and get estimates for calories burned, distance, steps, and walking pace, along with weight-loss projections.
+              Calculate calories burned while walking based on your body weight,
+              height, walking duration, speed, distance, or steps. Choose your
+              preferred calculation method, adjust treadmill incline and other
+              activity settings, and get estimates for calories burned,
+              distance, steps, and walking pace, along with weight-loss
+              projections.
             </p>
           </div>
 
@@ -310,7 +349,11 @@ export default function HomePage() {
           <WalkingCalculator />
 
           {/* Below-Calculator Ad Slot */}
-          <AdSlot format="horizontal" slotId="home-below-calc" label="Sponsor Advertisement" />
+          <AdSlot
+            format="horizontal"
+            slotId="home-below-calc"
+            label="Sponsor Advertisement"
+          />
         </div>
       </section>
 
@@ -325,10 +368,23 @@ export default function HomePage() {
             How the Walking Calorie Calculator Works (The Science &amp; Math)
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Estimating your true energy expenditure during a walking session is not guesswork. Human locomotion requires skeletal muscle contractions that consume oxygen and metabolize stored glycogen and lipids. In exercise physiology, this rate of oxygen consumption is quantified using the <strong>Metabolic Equivalent of Task (MET)</strong>.
+            Estimating your true energy expenditure during a walking session is
+            not guesswork. Human locomotion requires skeletal muscle
+            contractions that consume oxygen and metabolize stored glycogen and
+            lipids. In exercise physiology, this rate of oxygen consumption is
+            quantified using the{" "}
+            <strong>Metabolic Equivalent of Task (MET)</strong>.
           </p>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            By international medical convention, <strong>1 MET represents the energy cost of sitting quietly at rest</strong>, which equates to roughly 3.5 milliliters of oxygen per kilogram of body weight per minute (or approximately 1.0 kilocalorie per kilogram per hour for an average adult). When you transition from seated rest to walking, your working quadriceps, glutes, hamstrings, and calves demand significantly more oxygen.
+            By international medical convention,{" "}
+            <strong>
+              1 MET represents the energy cost of sitting quietly at rest
+            </strong>
+            , which equates to roughly 3.5 milliliters of oxygen per kilogram of
+            body weight per minute (or approximately 1.0 kilocalorie per
+            kilogram per hour for an average adult). When you transition from
+            seated rest to walking, your working quadriceps, glutes, hamstrings,
+            and calves demand significantly more oxygen.
           </p>
 
           <div className="my-6 p-6 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
@@ -339,7 +395,16 @@ export default function HomePage() {
               Calories (kcal) = MET Ã— Weight (kg) Ã— Duration (hours)
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">
-              Source: <a href="https://pacompendium.com/walking/" target="_blank" rel="noopener noreferrer" className="underline hover:text-brand-700">2024 Adult Compendium of Physical Activities, Walking</a>.
+              Source:{" "}
+              <a
+                href="https://pacompendium.com/walking/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-brand-700"
+              >
+                2024 Adult Compendium of Physical Activities, Walking
+              </a>
+              .
             </p>
           </div>
 
@@ -347,96 +412,60 @@ export default function HomePage() {
             Worked Step-by-Step Example
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Consider a walker weighing <strong>160 pounds (72.57 kg)</strong> who completes a <strong>45-minute (0.75 hours)</strong> brisk walk at a speed of <strong>3.5 mph (5.6 km/h)</strong> on level asphalt:
+            Consider a walker weighing <strong>160 pounds (72.57 kg)</strong>{" "}
+            who completes a <strong>45-minute (0.75 hours)</strong> brisk walk
+            at a speed of <strong>3.5 mph (5.6 km/h)</strong> on level asphalt:
           </p>
           <ul className="list-disc list-inside space-y-1.5 text-slate-700 dark:text-slate-300 text-sm sm:text-base pl-2">
-            <li><strong>Determine MET value:</strong> The 2024 Adult Compendium (code 17200) lists 3.5â€“3.9 mph brisk walking at <strong>4.8 MET</strong>.</li>
-            <li><strong>Convert body weight:</strong> 160 lbs Ã· 2.20462 = <strong>72.57 kg</strong>.</li>
-            <li><strong>Convert duration:</strong> 45 minutes Ã· 60 = <strong>0.75 hours</strong>.</li>
-            <li><strong>Calculate gross expenditure:</strong> 4.8 Ã— 72.57 kg Ã— 0.75 hours = <strong>261.25 kcal</strong>.</li>
+            <li>
+              <strong>Determine MET value:</strong> The 2024 Adult Compendium
+              (code 17200) lists 3.5â€“3.9 mph brisk walking at{" "}
+              <strong>4.8 MET</strong>.
+            </li>
+            <li>
+              <strong>Convert body weight:</strong> 160 lbs Ã· 2.20462 ={" "}
+              <strong>72.57 kg</strong>.
+            </li>
+            <li>
+              <strong>Convert duration:</strong> 45 minutes Ã· 60 ={" "}
+              <strong>0.75 hours</strong>.
+            </li>
+            <li>
+              <strong>Calculate gross expenditure:</strong> 4.8 Ã— 72.57 kg Ã—
+              0.75 hours = <strong>261.25 kcal</strong>.
+            </li>
           </ul>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Our calculator executes this exact calculation with real-time linear interpolation between speeds so you receive smooth, scientifically rigorous numbers whether you walk at 2.8 mph, 3.3 mph, or 4.2 mph.
+            Our calculator executes this exact calculation with real-time linear
+            interpolation between speeds so you receive smooth, scientifically
+            rigorous numbers whether you walk at 2.8 mph, 3.3 mph, or 4.2 mph.
           </p>
         </section>
 
         {/* Section 2: Walking Calories Examples and Charts */}
-        <section id="calorie-tables-duration" className="my-12 scroll-mt-24 space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Walking Calories Examples &amp; Charts (30 Minutes &amp; 1 Hour)
-          </h2>
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            These examples show approximate gross calories burned at different body weights, walking durations, and speeds. Estimates use the same calculator engine and 2024 Adult Compendium walking MET reference points for level pavement with no incline; individual results vary.
-          </p>
-
-
-<p className="mt-3 text-sm text-slate-600 dark:text-slate-400 italic">
-  For a more detailed breakdown of walking calorie estimates, explore our{" "}
-  <Link href="/walking-calories-burned-chart" className="text-brand-700 dark:text-brand-400 font-semibold underline">
-    walking calories burned chart
-  </Link>{" "}
-  to compare calorie expenditure across different walking durations and body weights.
-</p>
-
-
-          <DataTable
-            title="Calories Burned in 30 Minutes of Walking"
-            titleLevel={3}
-            caption="Approximate gross calories by body weight and walking speed on level pavement (no incline)."
-            headers={[
-              "Weight (lbs / kg)",
-              "Approx. kcal Â· 2.0 mph (Stroll)",
-              "Approx. kcal Â· 2.5 mph (Casual)",
-              "Approx. kcal Â· 3.0 mph (Moderate)",
-              "Approx. kcal Â· 3.5 mph (Brisk)",
-              "Approx. kcal Â· 4.0 mph (Power)",
-              "Approx. kcal Â· 4.5 mph (Fast)",
-            ]}
-            rows={chart30MinRows}
-            highlightColumnIndex={4} // highlight 3.5 mph brisk
-          />
-
-          <DataTable
-            title="Calories Burned in 60 Minutes (1 Hour) of Walking"
-            caption="Approximate gross calories by body weight and walking speed on level pavement (no incline)."
-            headers={[
-              "Weight (lbs / kg)",
-              "Approx. kcal Â· 2.0 mph (Stroll)",
-              "Approx. kcal Â· 2.5 mph (Casual)",
-              "Approx. kcal Â· 3.0 mph (Moderate)",
-              "Approx. kcal Â· 3.5 mph (Brisk)",
-              "Approx. kcal Â· 4.0 mph (Power)",
-              "Approx. kcal Â· 4.5 mph (Fast)",
-            ]}
-            rows={chart60MinRows}
-            highlightColumnIndex={4}
-          />
-
-          <Callout type="tip" title="Notice the Speed Threshold">
-            At the same weight and duration, increasing walking speed from 3.0 mph (3.8 MET) to 4.5 mph (7.0 MET) substantially increases estimated calorie use. Actual energy expenditure varies with the individual and walking conditions.
-          </Callout>
-
-
-<p className="mt-3 text-sm text-slate-600 dark:text-slate-400 italic">
-  Want to understand how walking speed affects your pace and travel time? Use our{" "}
-  <Link href="/walking-pace-calculator" className="text-brand-700 dark:text-brand-400 font-semibold underline">
-    walking pace calculator
-  </Link>{" "}
-  to calculate your walking speed, pace, distance, and time.
-</p>
-
-        </section>
 
         {/* Mid-Content In-Article Ad Slot */}
-        <AdSlot format="in-article" slotId="home-mid-article" label="Sponsored Partner" />
+        <AdSlot
+          format="in-article"
+          slotId="home-mid-article"
+          label="Sponsored Partner"
+        />
 
         {/* Section 3: Calories Burned by Steps */}
-        <section id="calorie-tables-steps" className="my-12 scroll-mt-24 space-y-4">
+        <section
+          id="calorie-tables-steps"
+          className="my-12 scroll-mt-24 space-y-4"
+        >
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Calories Burned by Steps Table (1,000 to 20,000 Steps)
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Many walkers monitor their daily activity through pedometers, Fitbits, Garmin watches, or Apple Health step counters. Because a step represents an increment of ground distance governed by your stride length (which averages about 2.5 feet or 0.76 meters for an adult of average height), you can reliably map steps into distance and calories.
+            Many walkers monitor their daily activity through pedometers,
+            Fitbits, Garmin watches, or Apple Health step counters. Because a
+            step represents an increment of ground distance governed by your
+            stride length (which averages about 2.5 feet or 0.76 meters for an
+            adult of average height), you can reliably map steps into distance
+            and calories.
           </p>
 
           <DataTable
@@ -457,22 +486,32 @@ export default function HomePage() {
             highlightColumnIndex={4} // 180 lbs
           />
 
-         
-<p className="text-sm text-slate-600 dark:text-slate-400 italic">
-  Need a dedicated conversion from steps to miles or steps to calories? Explore our dedicated{" "}
-  <Link href="/steps-to-miles-calculator" className="text-brand-700 dark:text-brand-400 font-semibold underline">
-    steps to miles calculator
-  </Link>{" "}
-  and{" "}
-  <Link href="/steps-to-calories-calculator" className="text-brand-700 dark:text-brand-400 font-semibold underline">
-    steps to calories calculator
-  </Link>{" "}
-  for personalized stride length calibrations. For a deeper look at daily step goals, read our{" "}
-  <Link href="/how-many-miles-is-10000-steps" className="text-brand-700 dark:text-brand-400 font-semibold underline">
-    10,000 steps guide
-  </Link>.
-</p>
-
+          <p className="text-sm text-slate-600 dark:text-slate-400 italic">
+            Need a dedicated conversion from steps to miles or steps to
+            calories? Explore our dedicated{" "}
+            <Link
+              href="/steps-to-miles-calculator"
+              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+            >
+              steps to miles calculator
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/steps-to-calories-calculator"
+              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+            >
+              steps to calories calculator
+            </Link>{" "}
+            for personalized stride length calibrations. For a deeper look at
+            daily step goals, read our{" "}
+            <Link
+              href="/how-many-miles-is-10000-steps"
+              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+            >
+              10,000 steps guide
+            </Link>
+            .
+          </p>
         </section>
 
         {/* Section 4: Key Factors Influencing Caloric Expenditure */}
@@ -481,67 +520,99 @@ export default function HomePage() {
             6 Key Factors That Determine Your Caloric Burn
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            While generic charts provide useful baselines, your actual caloric burn during any walk is dictated by six physiological and environmental variables:
+            While generic charts provide useful baselines, your actual caloric
+            burn during any walk is dictated by six physiological and
+            environmental variables:
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">1</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  1
+                </span>
                 Body Mass (Total Weight)
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Weight is the primary multiplier in human locomotion. Moving a 220-pound body across a 3-mile route demands nearly double the gravitational mechanical energy than moving a 110-pound body across that exact same route.
+                Weight is the primary multiplier in human locomotion. Moving a
+                220-pound body across a 3-mile route demands nearly double the
+                gravitational mechanical energy than moving a 110-pound body
+                across that exact same route.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">2</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  2
+                </span>
                 Walking Velocity (Pace)
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                As velocity increases from 2.5 to 4.5 mph, biomechanical efficiency decreases. At higher speeds, your body expends disproportionately more energy overcoming internal muscular resistance and stabilizing the torso.
+                As velocity increases from 2.5 to 4.5 mph, biomechanical
+                efficiency decreases. At higher speeds, your body expends
+                disproportionately more energy overcoming internal muscular
+                resistance and stabilizing the torso.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">3</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  3
+                </span>
                 Incline &amp; Elevation Grade
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                According to the American College of Sports Medicine (ACSM), walking uphill forces your lower body to overcome gravity vertically. A modest 5% incline elevates calorie burn by over 50%, while a 12% grade more than doubles it.
+                According to the American College of Sports Medicine (ACSM),
+                walking uphill forces your lower body to overcome gravity
+                vertically. A modest 5% incline elevates calorie burn by over
+                50%, while a 12% grade more than doubles it.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">4</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  4
+                </span>
                 Terrain &amp; Surface Resistance
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Hard surfaces like asphalt or treadmills provide high elastic energy return. Walking on loose beach sand requires up to 1.8x more energy due to foot slippage, while uneven dirt trails demand 1.2x more stabilization work.
+                Hard surfaces like asphalt or treadmills provide high elastic
+                energy return. Walking on loose beach sand requires up to 1.8x
+                more energy due to foot slippage, while uneven dirt trails
+                demand 1.2x more stabilization work.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">5</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  5
+                </span>
                 Carried Load (Backpack or Rucking)
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Wearing a 20-pound backpack effectively increases your total system mass to body weight + 20 lbs. This exercise, known as &quot;rucking,&quot; significantly increases aerobic workload without joint pounding.
+                Wearing a 20-pound backpack effectively increases your total
+                system mass to body weight + 20 lbs. This exercise, known as
+                &quot;rucking,&quot; significantly increases aerobic workload
+                without joint pounding.
               </p>
             </div>
 
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
               <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">6</span>
+                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
+                  6
+                </span>
                 Age &amp; Body Composition
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Lean muscle tissue consumes more oxygen at rest and during locomotion than adipose tissue. Older individuals with lower skeletal muscle mass experience slightly lower total metabolic burns for identical work.
+                Lean muscle tissue consumes more oxygen at rest and during
+                locomotion than adipose tissue. Older individuals with lower
+                skeletal muscle mass experience slightly lower total metabolic
+                burns for identical work.
               </p>
             </div>
           </div>
@@ -553,7 +624,9 @@ export default function HomePage() {
             Gross vs. Net Calories: Why the Difference Matters
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            One of the most frequent sources of confusion in fitness tracking is the distinction between <strong>Gross Calories</strong> and <strong>Net Calories</strong>:
+            One of the most frequent sources of confusion in fitness tracking is
+            the distinction between <strong>Gross Calories</strong> and{" "}
+            <strong>Net Calories</strong>:
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
@@ -562,7 +635,11 @@ export default function HomePage() {
                 Gross Calories (Total Energy)
               </h3>
               <p className="text-xs sm:text-sm text-teal-800 dark:text-teal-300 leading-relaxed">
-                Gross expenditure represents every single calorie burned while walking. This includes both the energy required to move your legs <em>plus</em> the baseline calories your body would have burned anyway just keeping your heart beating and lungs breathing.
+                Gross expenditure represents every single calorie burned while
+                walking. This includes both the energy required to move your
+                legs <em>plus</em> the baseline calories your body would have
+                burned anyway just keeping your heart beating and lungs
+                breathing.
               </p>
               <div className="mt-3 font-mono text-xs font-semibold text-teal-900 dark:text-teal-200">
                 Formula: MET Ã— Weight (kg) Ã— Hours
@@ -574,7 +651,12 @@ export default function HomePage() {
                 Net Calories (Active Exercise Burn)
               </h3>
               <p className="text-xs sm:text-sm text-amber-800 dark:text-amber-300 leading-relaxed">
-                Net expenditure subtracts your resting metabolic rate (1.0 MET). It answers the precise question: <em>&quot;How many extra calories did I burn specifically by choosing to walk rather than resting on the couch?&quot;</em>
+                Net expenditure subtracts your resting metabolic rate (1.0 MET).
+                It answers the precise question:{" "}
+                <em>
+                  &quot;How many extra calories did I burn specifically by
+                  choosing to walk rather than resting on the couch?&quot;
+                </em>
               </p>
               <div className="mt-3 font-mono text-xs font-semibold text-amber-900 dark:text-amber-200">
                 Formula: (MET âˆ’ 1) Ã— Weight (kg) Ã— Hours
@@ -583,29 +665,45 @@ export default function HomePage() {
           </div>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            If you are tracking macros or balancing your daily food intake against a calorie deficit goal, using <strong>Net Calories</strong> prevents &quot;double-counting&quot; your baseline basal metabolic rate (BMR). Our calculator allows you to toggle between Gross and Net outputs with a single click.
+            If you are tracking macros or balancing your daily food intake
+            against a calorie deficit goal, using <strong>Net Calories</strong>{" "}
+            prevents &quot;double-counting&quot; your baseline basal metabolic
+            rate (BMR). Our calculator allows you to toggle between Gross and
+            Net outputs with a single click.
           </p>
         </section>
 
         {/* Section 6: Walking for Weight Loss */}
-        <section id="walking-for-weight-loss" className="my-12 scroll-mt-24 space-y-4">
+        <section
+          id="walking-for-weight-loss"
+          className="my-12 scroll-mt-24 space-y-4"
+        >
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Walking for Weight Loss: Realistic Caloric Deficits
           </h2>
-          
-<p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
-  Before setting a calorie deficit for weight loss, it&apos;s important to understand how many calories your body needs each day. Your Total Daily Energy Expenditure (TDEE) estimates your daily calorie needs based on factors such as age, sex, height, weight, and activity level. Use our{" "}
-  <Link
-    href="/maintenance-calorie-calculator"
-    className="text-brand-700 dark:text-brand-400 font-semibold underline"
-  >
-    Maintenance Calorie &amp; TDEE Calculator
-  </Link>{" "}
-  to estimate your maintenance calories and plan your daily calorie intake more effectively.
-</p>
+
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+            Before setting a calorie deficit for weight loss, it&apos;s
+            important to understand how many calories your body needs each day.
+            Your Total Daily Energy Expenditure (TDEE) estimates your daily
+            calorie needs based on factors such as age, sex, height, weight, and
+            activity level. Use our{" "}
+            <Link
+              href="/maintenance-calorie-calculator"
+              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+            >
+              Maintenance Calorie &amp; TDEE Calculator
+            </Link>{" "}
+            to estimate your maintenance calories and plan your daily calorie
+            intake more effectively.
+          </p>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Walking is one of the most clinically validated interventions for long-term weight loss and visceral fat reduction. Unlike extreme cardio sessions that often lead to exhaustion and subsequent binge eating, walking maintains steady blood glucose levels and keeps cortisol in check.
+            Walking is one of the most clinically validated interventions for
+            long-term weight loss and visceral fat reduction. Unlike extreme
+            cardio sessions that often lead to exhaustion and subsequent binge
+            eating, walking maintains steady blood glucose levels and keeps
+            cortisol in check.
           </p>
 
           <KeyTakeaways
@@ -620,7 +718,10 @@ export default function HomePage() {
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             Read our full evidence-based{" "}
-            <Link href="/walking-for-weight-loss" className="text-brand-700 dark:text-brand-400 font-semibold underline">
+            <Link
+              href="/walking-for-weight-loss"
+              className="text-brand-700 dark:text-brand-400 font-semibold underline"
+            >
               Walking for Weight Loss Guide
             </Link>{" "}
             for structured 4-week progression plans and nutrition strategies.
@@ -633,7 +734,8 @@ export default function HomePage() {
             6 Proven Strategies to Burn More Calories Walking
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            If you have limited time and want to maximize the caloric density of your walking workouts, implement these evidence-based techniques:
+            If you have limited time and want to maximize the caloric density of
+            your walking workouts, implement these evidence-based techniques:
           </p>
 
           <div className="space-y-3 mt-4">
@@ -642,7 +744,12 @@ export default function HomePage() {
                 1. The 12-3-30 Treadmill Protocol
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Set a treadmill to a <strong>12% incline</strong>, walk at <strong>3.0 mph</strong>, for <strong>30 minutes</strong>. This viral workout is backed by exercise physiology: walking on a steep 12% grade demands about 8.3 METs by the ACSM walking equation, burning roughly 310 calories in 30 minutes for a 160-lb adult.
+                Set a treadmill to a <strong>12% incline</strong>, walk at{" "}
+                <strong>3.0 mph</strong>, for <strong>30 minutes</strong>. This
+                viral workout is backed by exercise physiology: walking on a
+                steep 12% grade demands about 8.3 METs by the ACSM walking
+                equation, burning roughly 310 calories in 30 minutes for a
+                160-lb adult.
               </p>
             </div>
 
@@ -651,7 +758,10 @@ export default function HomePage() {
                 2. Practice Interval Walking (Fartlek Style)
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Alternate between 3 minutes of moderate walking (3.0 mph) and 1 minute of vigorous power walking (4.5 mph). Studies demonstrate that interval walking stimulates greater post-exercise oxygen consumption (EPOC) than steady-state walking.
+                Alternate between 3 minutes of moderate walking (3.0 mph) and 1
+                minute of vigorous power walking (4.5 mph). Studies demonstrate
+                that interval walking stimulates greater post-exercise oxygen
+                consumption (EPOC) than steady-state walking.
               </p>
             </div>
 
@@ -660,7 +770,9 @@ export default function HomePage() {
                 3. Engage a 90-Degree Arm Swing
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Bending your elbows to 90 degrees and actively driving your arms from the shoulder joint increases upper body muscle recruitment, boosting total calorie expenditure by an estimated 5% to 10%.
+                Bending your elbows to 90 degrees and actively driving your arms
+                from the shoulder joint increases upper body muscle recruitment,
+                boosting total calorie expenditure by an estimated 5% to 10%.
               </p>
             </div>
 
@@ -669,7 +781,9 @@ export default function HomePage() {
                 4. Add a Weighted Ruck or Backpack
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Carrying 10% to 15% of your body weight in a secure backpack challenges core stabilizers and lower-extremity musculature without putting excessive rotational shearing forces on joints.
+                Carrying 10% to 15% of your body weight in a secure backpack
+                challenges core stabilizers and lower-extremity musculature
+                without putting excessive rotational shearing forces on joints.
               </p>
             </div>
 
@@ -678,7 +792,10 @@ export default function HomePage() {
                 5. Seek Out Natural Hills &amp; Stairs
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Incorporating outdoor hill climbs or a flight of stairs engages the gluteal muscles intensely. Climbing stairs has a high MET value of 8.8 to 9.0â€”comparable to high-speed swimming or running.
+                Incorporating outdoor hill climbs or a flight of stairs engages
+                the gluteal muscles intensely. Climbing stairs has a high MET
+                value of 8.8 to 9.0â€”comparable to high-speed swimming or
+                running.
               </p>
             </div>
 
@@ -687,7 +804,9 @@ export default function HomePage() {
                 6. Walk in Nature / Mixed Terrain
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Trading manicured sidewalks for dirt trails, grass, or gravel forces your stabilizer muscles to compensate for subtle foot rolls, burning 10% to 20% more calories per mile.
+                Trading manicured sidewalks for dirt trails, grass, or gravel
+                forces your stabilizer muscles to compensate for subtle foot
+                rolls, burning 10% to 20% more calories per mile.
               </p>
             </div>
           </div>
@@ -699,29 +818,63 @@ export default function HomePage() {
             Smartwatch Accuracy: How Reliable Are Wearable Calorie Counts?
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Popular wearable devices have revolutionized how we monitor physical activity. However, when it comes to measuring <strong>active calories burned walking</strong>, consumers should treat watch outputs as estimates rather than laboratory calorimetry.
+            Popular wearable devices have revolutionized how we monitor physical
+            activity. However, when it comes to measuring{" "}
+            <strong>active calories burned walking</strong>, consumers should
+            treat watch outputs as estimates rather than laboratory calorimetry.
           </p>
 
-          <Callout type="warning" title="What the Clinical Research Shows" titleLevel={3}>
-            A laboratory study by Stanford University researchers tested seven wrist-worn devices (Apple Watch, Basis Peak, Fitbit Surge, Microsoft Band, Mio Alpha 2, PulseOn, and Samsung Gear S2) on 60 volunteers, using clinical-grade equipment as the reference. Heart rate was generally measured with acceptable accuracy, with walking showing slightly higher error (median 5.5%). However, none of the devices estimated energy expenditure within an acceptable error range: median calorie error ranged from about 27% (Fitbit Surge) to about 93% (PulseOn), and the Apple Watch had the lowest overall error. The devices tested were models available around 2016, so newer watches may perform differently.
+          <Callout
+            type="warning"
+            title="What the Clinical Research Shows"
+            titleLevel={3}
+          >
+            A laboratory study by Stanford University researchers tested seven
+            wrist-worn devices (Apple Watch, Basis Peak, Fitbit Surge, Microsoft
+            Band, Mio Alpha 2, PulseOn, and Samsung Gear S2) on 60 volunteers,
+            using clinical-grade equipment as the reference. Heart rate was
+            generally measured with acceptable accuracy, with walking showing
+            slightly higher error (median 5.5%). However, none of the devices
+            estimated energy expenditure within an acceptable error range:
+            median calorie error ranged from about 27% (Fitbit Surge) to about
+            93% (PulseOn), and the Apple Watch had the lowest overall error. The
+            devices tested were models available around 2016, so newer watches
+            may perform differently.
           </Callout>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             Why do wrist trackers struggle with calorie accuracy?
           </p>
           <ul className="list-disc list-inside space-y-1.5 text-slate-700 dark:text-slate-300 text-sm sm:text-base pl-2">
-            <li><strong>Heart rate variability artifacts:</strong> Factors such as caffeine intake, anxiety, hot weather, and dehydration elevate heart rate independently of muscle work.</li>
-            <li><strong>Arm movement discrepancies:</strong> Holding a stroller handle, pushing a grocery cart, walking with hands in pockets, or holding a smartphone dampens wrist accelerometer signals.</li>
-            <li><strong>Unknown individual metabolic efficiency:</strong> Two people of identical weight and speed can vary by 15% in oxygen cost due to differences in walking biomechanics and muscle fiber composition.</li>
+            <li>
+              <strong>Heart rate variability artifacts:</strong> Factors such as
+              caffeine intake, anxiety, hot weather, and dehydration elevate
+              heart rate independently of muscle work.
+            </li>
+            <li>
+              <strong>Arm movement discrepancies:</strong> Holding a stroller
+              handle, pushing a grocery cart, walking with hands in pockets, or
+              holding a smartphone dampens wrist accelerometer signals.
+            </li>
+            <li>
+              <strong>Unknown individual metabolic efficiency:</strong> Two
+              people of identical weight and speed can vary by 15% in oxygen
+              cost due to differences in walking biomechanics and muscle fiber
+              composition.
+            </li>
           </ul>
         </section>
 
-        <section id="why-use-calculator" className="my-12 scroll-mt-24 space-y-4">
+        <section
+          id="why-use-calculator"
+          className="my-12 scroll-mt-24 space-y-4"
+        >
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Why Use Our Walking Calorie Calculator?
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Get a useful estimate for your walk with a free, straightforward calculator designed to work across screen sizes.
+            Get a useful estimate for your walk with a free, straightforward
+            calculator designed to work across screen sizes.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -746,7 +899,8 @@ export default function HomePage() {
                 MET-Based Walking Calorie Estimates
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Walking estimates use 2024 Adult Compendium MET reference points.
+                Walking estimates use 2024 Adult Compendium MET reference
+                points.
               </p>
             </div>
             <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
@@ -754,7 +908,8 @@ export default function HomePage() {
                 Simple, Fast Calculations
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Choose a calculation method, enter your walking details, and get estimates for your activity.
+                Choose a calculation method, enter your walking details, and get
+                estimates for your activity.
               </p>
             </div>
           </div>
@@ -773,7 +928,10 @@ export default function HomePage() {
         <RelatedTools currentPath="/" limit={4} />
 
         {/* Section 11: Sources, Methodology & Disclaimer */}
-        <section id="references" className="my-12 pt-8 border-t border-slate-200 dark:border-slate-800 space-y-5">
+        <section
+          id="references"
+          className="my-12 pt-8 border-t border-slate-200 dark:border-slate-800 space-y-5"
+        >
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Sources, Methodology &amp; Disclaimer
           </h2>
@@ -783,7 +941,14 @@ export default function HomePage() {
               How We Calculate Walking Calories, Steps, and Pace
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Walking calorie estimates use 2024 Adult Compendium MET reference points, interpolated for speeds between listed benchmarks. Gross calories are estimated with MET Ã— body weight (kg) Ã— duration (hours); net calories subtract the resting 1-MET baseline. For eligible treadmill speeds, incline estimates use the ACSM walking equation. Distance and step estimates are derived from the entered activity details and estimated or custom stride length. Terrain and carried load are included where applicable.
+              Walking calorie estimates use 2024 Adult Compendium MET reference
+              points, interpolated for speeds between listed benchmarks. Gross
+              calories are estimated with MET Ã— body weight (kg) Ã— duration
+              (hours); net calories subtract the resting 1-MET baseline. For
+              eligible treadmill speeds, incline estimates use the ACSM walking
+              equation. Distance and step estimates are derived from the entered
+              activity details and estimated or custom stride length. Terrain
+              and carried load are included where applicable.
             </p>
           </div>
 
@@ -792,7 +957,13 @@ export default function HomePage() {
               Limits of Calorie and Weight-Loss Estimates
             </h3>
             <p className="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
-              All results are estimates, not exact measurements or medical advice. Actual energy use varies with individual physiology, walking conditions, and the accuracy of the information entered. Weight-loss projections are illustrative and are not guaranteed outcomes. Do not use this calculator to diagnose or treat a health condition; consult a qualified healthcare professional if you have health concerns or need personalized exercise guidance.
+              All results are estimates, not exact measurements or medical
+              advice. Actual energy use varies with individual physiology,
+              walking conditions, and the accuracy of the information entered.
+              Weight-loss projections are illustrative and are not guaranteed
+              outcomes. Do not use this calculator to diagnose or treat a health
+              condition; consult a qualified healthcare professional if you have
+              health concerns or need personalized exercise guidance.
             </p>
           </div>
 
@@ -802,46 +973,71 @@ export default function HomePage() {
             </h3>
             <ol className="list-decimal list-inside space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
               <li>
-                2024 Adult Compendium of Physical Activities, Walking. {" "}
+                2024 Adult Compendium of Physical Activities, Walking.{" "}
                 <a
                   href="https://pacompendium.com/walking/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-brand-700 inline-flex items-center gap-0.5"
                 >
-                  Official walking MET reference table <ExternalLink className="w-2.5 h-2.5" />
+                  Official walking MET reference table{" "}
+                  <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
               <li>
-                American College of Sports Medicine (ACSM). <em>ACSM&apos;s Guidelines for Exercise Testing and Prescription.</em> 11th Edition. Wolters Kluwer, 2021. Metabolic Calculation for Walking: VO2 = (0.1 Ã— S) + (1.8 Ã— S Ã— G) + 3.5.
+                American College of Sports Medicine (ACSM).{" "}
+                <em>
+                  ACSM&apos;s Guidelines for Exercise Testing and Prescription.
+                </em>{" "}
+                11th Edition. Wolters Kluwer, 2021. Metabolic Calculation for
+                Walking: VO2 = (0.1 Ã— S) + (1.8 Ã— S Ã— G) + 3.5.
               </li>
               <li>
-                Centers for Disease Control and Prevention (CDC). <em>Physical Activity for a Healthy Weight.</em> U.S. Department of Health and Human Services.{" "}
+                Centers for Disease Control and Prevention (CDC).{" "}
+                <em>Physical Activity for a Healthy Weight.</em> U.S. Department
+                of Health and Human Services.{" "}
                 <a
                   href="https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-brand-700 inline-flex items-center gap-0.5"
                 >
-                  CDC Walking Guidelines <ExternalLink className="w-2.5 h-2.5" />
+                  CDC Walking Guidelines{" "}
+                  <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
               <li>
-                Harvard Health Publishing. <em>Calories burned in 30 minutes for people of three different weights.</em> Harvard Medical School, 2021.
+                Harvard Health Publishing.{" "}
+                <em>
+                  Calories burned in 30 minutes for people of three different
+                  weights.
+                </em>{" "}
+                Harvard Medical School, 2021.
               </li>
               <li>
-                Shcherbina A, Mattsson CM, Waggott D, et al. <em>Accuracy in Wrist-Worn, Sensor-Based Measurements of Heart Rate and Energy Expenditure in a Diverse Cohort.</em> Journal of Personalized Medicine. 2017;7(2):3.{" "}
+                Shcherbina A, Mattsson CM, Waggott D, et al.{" "}
+                <em>
+                  Accuracy in Wrist-Worn, Sensor-Based Measurements of Heart
+                  Rate and Energy Expenditure in a Diverse Cohort.
+                </em>{" "}
+                Journal of Personalized Medicine. 2017;7(2):3.{" "}
                 <a
                   href="https://pubmed.ncbi.nlm.nih.gov/28538107/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-brand-700 inline-flex items-center gap-0.5"
                 >
-                  Stanford Validation Study <ExternalLink className="w-2.5 h-2.5" />
+                  Stanford Validation Study{" "}
+                  <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
               <li>
-                Hall KD, Sacks G, Chandramohan D, et al. <em>Quantification of the effect of energy imbalance on bodyweight.</em> The Lancet. 2011;378(9793):826-837.
+                Hall KD, Sacks G, Chandramohan D, et al.{" "}
+                <em>
+                  Quantification of the effect of energy imbalance on
+                  bodyweight.
+                </em>{" "}
+                The Lancet. 2011;378(9793):826-837.
               </li>
             </ol>
           </div>
