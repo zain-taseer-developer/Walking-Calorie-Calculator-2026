@@ -450,11 +450,17 @@ export default function HomePage() {
           <p>
             Your walking pace also affects how many calories you burn. You can
             use our{" "}
-            <a href="https://www.walkingcaloriecalc.com/walking-pace-calculator">
+            <a
+              href="https://www.walkingcaloriecalc.com/walking-pace-calculator"
+              className="text-primary underline underline-offset-2 hover:opacity-80"
+            >
               walking pace calculator
             </a>{" "}
             to estimate your walking speed and pace, or explore our detailed{" "}
-            <a href="https://www.walkingcaloriecalc.com/walking-calories-burned-chart">
+            <a
+              href="https://www.walkingcaloriecalc.com/walking-calories-burned-chart"
+              className="text-primary underline underline-offset-2 hover:opacity-80"
+            >
               calories burned walking chart
             </a>{" "}
             to compare estimates across different body weights, speeds, and
