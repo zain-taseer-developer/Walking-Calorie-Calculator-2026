@@ -473,7 +473,9 @@ export default function HomePage() {
 
         {/* Section 3: Calories Burned by Steps */}
         <section>
-          <h2>How Do Steps Affect Calories Burned While Walking?</h2>
+          <h2 className="font-bold">
+            How Do Steps Affect Calories Burned While Walking?
+          </h2>
 
           <p>
             Yes, your step count matters when estimating calories burned, but it
@@ -498,7 +500,6 @@ export default function HomePage() {
             covered, and walking time.
           </p>
         </section>
-
         {/* Section 4: Key Factors Influencing Caloric Expenditure */}
         <section id="key-factors" className="my-12 scroll-mt-24 space-y-4">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
