@@ -440,9 +440,27 @@ export default function HomePage() {
             interpolation between speeds so you receive smooth, scientifically
             rigorous numbers whether you walk at 2.8 mph, 3.3 mph, or 4.2 mph.
           </p>
-        </section>
+          <p>
+            Walking calorie burn depends on your body weight, walking speed, and
+            duration. For example, a person weighing 155 lbs can burn
+            approximately 169 calories in 30 minutes or 337 calories in one hour
+            at 3.5 mph.
+          </p>
 
-        {/* Section 2: Walking Calories Examples and Charts */}
+          <p>
+            Your walking pace also affects how many calories you burn. You can
+            use our{" "}
+            <a href="https://www.walkingcaloriecalc.com/walking-pace-calculator">
+              walking pace calculator
+            </a>{" "}
+            to estimate your walking speed and pace, or explore our detailed{" "}
+            <a href="https://www.walkingcaloriecalc.com/walking-calories-burned-chart">
+              calories burned walking chart
+            </a>{" "}
+            to compare estimates across different body weights, speeds, and
+            durations.
+          </p>
+        </section>
 
         {/* Mid-Content In-Article Ad Slot */}
         <AdSlot
