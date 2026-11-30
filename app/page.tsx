@@ -49,10 +49,6 @@ export default function HomePage() {
       label: "How the Walking Calorie Calculator Works (The Science & Math)",
     },
     {
-      id: "calorie-tables-duration",
-      label: "Walking Calories Examples & Charts (30 Min & 1 Hour)",
-    },
-    {
       id: "calorie-tables-steps",
       label: "Calories Burned by Steps Table (1k to 20,000 Steps)",
     },
