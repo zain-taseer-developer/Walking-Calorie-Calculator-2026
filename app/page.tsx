@@ -474,7 +474,7 @@ export default function HomePage() {
         {/* Section 3: Calories Burned by Steps */}
         <section id="calorie-tables-steps">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            How Do Steps Affect Calories Burned While Walking?
+            Do Steps Affect Calories Burned While Walking?
           </h2>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mt-4">
