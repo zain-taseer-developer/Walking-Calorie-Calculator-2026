@@ -436,32 +436,6 @@ export default function HomePage() {
             interpolation between speeds so you receive smooth, scientifically
             rigorous numbers whether you walk at 2.8 mph, 3.3 mph, or 4.2 mph.
           </p>
-          <p>
-            Walking calorie burn depends on your body weight, walking speed, and
-            duration. For example, a person weighing 155 lbs can burn
-            approximately 169 calories in 30 minutes or 337 calories in one hour
-            at 3.5 mph.
-          </p>
-
-          <p>
-            Your walking pace also affects how many calories you burn. You can
-            use our{" "}
-            <a
-              href="https://www.walkingcaloriecalc.com/walking-pace-calculator"
-              className="text-primary underline underline-offset-2 hover:opacity-80"
-            >
-              walking pace calculator
-            </a>{" "}
-            to estimate your walking speed and pace, or explore our detailed{" "}
-            <a
-              href="https://www.walkingcaloriecalc.com/walking-calories-burned-chart"
-              className="text-primary underline underline-offset-2 hover:opacity-80"
-            >
-              calories burned walking chart
-            </a>{" "}
-            to compare estimates across different body weights, speeds, and
-            durations.
-          </p>
         </section>
 
         {/* Mid-Content In-Article Ad Slot */}
@@ -471,137 +445,20 @@ export default function HomePage() {
           label="Sponsored Partner"
         />
 
-        {/* Section 3: Calories Burned by Steps */}
-        <section id="calorie-tables-steps">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Do Steps Affect Calories Burned While Walking?
-          </h2>
-
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mt-4">
-            Yes, your step count matters when estimating calories burned, but it
-            doesn't tell the whole story. Body weight, height, and walking
-            intensity all play a part. A heavier person generally uses more
-            energy to cover the same distance. Height affects stride length, so
-            two people taking 10,000 steps may cover different distances and
-            burn different amounts of calories. Walking at a faster pace also
-            raises energy expenditure.
-          </p>
-
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Because these factors work together, your daily step count gives a
-            more useful estimate when combined with your body measurements. Our{" "}
-            <a
-              href="https://www.walkingcaloriecalc.com/steps-to-calories-calculator"
-              className="text-primary underline underline-offset-2 hover:opacity-80"
-            >
-              steps to calories calculator
-            </a>{" "}
-            brings these details together to estimate calories burned, distance
-            covered, and walking time.
-          </p>
-        </section>
-        {/* Section 4: Key Factors Influencing Caloric Expenditure */}
+        {/* Section 3: Calories Burned Effects Steps */}
         <section id="key-factors" className="my-12 scroll-mt-24 space-y-4">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            6 Key Factors That Determine Your Caloric Burn
+            Factors That Influence Calories Burned While Walking
           </h2>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            While generic charts provide useful baselines, your actual caloric
-            burn during any walk is dictated by six physiological and
-            environmental variables:
+            The number of calories you burn while walking depends on several
+            factors, not just how far you travel. Your body uses energy to move,
+            maintain balance, and support your muscles throughout the activity.
+            Body weight, walking time, exercise intensity, and individual
+            metabolic differences all contribute to total energy expenditure.
+            Understanding these factors helps explain why two people can walk
+            the same distance but burn different amounts of calories.
           </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  1
-                </span>
-                Body Mass (Total Weight)
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Weight is the primary multiplier in human locomotion. Moving a
-                220-pound body across a 3-mile route demands nearly double the
-                gravitational mechanical energy than moving a 110-pound body
-                across that exact same route.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  2
-                </span>
-                Walking Velocity (Pace)
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                As velocity increases from 2.5 to 4.5 mph, biomechanical
-                efficiency decreases. At higher speeds, your body expends
-                disproportionately more energy overcoming internal muscular
-                resistance and stabilizing the torso.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  3
-                </span>
-                Incline &amp; Elevation Grade
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                According to the American College of Sports Medicine (ACSM),
-                walking uphill forces your lower body to overcome gravity
-                vertically. A modest 5% incline elevates calorie burn by over
-                50%, while a 12% grade more than doubles it.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  4
-                </span>
-                Terrain &amp; Surface Resistance
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Hard surfaces like asphalt or treadmills provide high elastic
-                energy return. Walking on loose beach sand requires up to 1.8x
-                more energy due to foot slippage, while uneven dirt trails
-                demand 1.2x more stabilization work.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  5
-                </span>
-                Carried Load (Backpack or Rucking)
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Wearing a 20-pound backpack effectively increases your total
-                system mass to body weight + 20 lbs. This exercise, known as
-                &quot;rucking,&quot; significantly increases aerobic workload
-                without joint pounding.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2 mb-2">
-                <span className="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 flex items-center justify-center text-xs font-bold">
-                  6
-                </span>
-                Age &amp; Body Composition
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Lean muscle tissue consumes more oxygen at rest and during
-                locomotion than adipose tissue. Older individuals with lower
-                skeletal muscle mass experience slightly lower total metabolic
-                burns for identical work.
-              </p>
-            </div>
-          </div>
         </section>
 
         {/* Section 5: Gross vs Net Calories */}
