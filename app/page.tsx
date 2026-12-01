@@ -802,56 +802,6 @@ export default function HomePage() {
           rather than an exact measurement of your personal calorie expenditure.
         </p>
 
-        <section
-          id="why-use-calculator"
-          className="my-12 scroll-mt-24 space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Why Use Our Walking Calorie Calculator?
-          </h2>
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Get a useful estimate for your walk with a free, straightforward
-            calculator designed to work across screen sizes.
-          </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base mb-2">
-                Free to Use
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Calculate walking estimates without a subscription or payment.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base mb-2">
-                Mobile-Friendly Walking Calculator for Any Device
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Use the calculator on a phone, tablet, or desktop.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base mb-2">
-                MET-Based Walking Calorie Estimates
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Walking estimates use 2024 Adult Compendium MET reference
-                points.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
-              <h3 className="font-bold text-slate-900 dark:text-white text-base mb-2">
-                Simple, Fast Calculations
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Choose a calculation method, enter your walking details, and get
-                estimates for your activity.
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* Section 9: FAQ Accordion */}
         <div id="faq" className="scroll-mt-24">
           <FAQSection
@@ -860,9 +810,6 @@ export default function HomePage() {
             faqs={faqs}
           />
         </div>
-
-        {/* Section 10: Connected Fitness Suite */}
-        <RelatedTools currentPath="/" limit={4} />
 
         {/* Section 11: Sources, Methodology & Disclaimer */}
 
@@ -986,6 +933,9 @@ export default function HomePage() {
 
         {/* Editorial & Author Box */}
         <AuthorBox updatedAt="November 2026" />
+
+        {/* Section 10: Connected Fitness Suite */}
+        <RelatedTools currentPath="/" limit={4} />
       </div>
     </div>
   );
