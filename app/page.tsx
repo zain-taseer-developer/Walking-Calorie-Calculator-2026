@@ -460,7 +460,7 @@ export default function HomePage() {
             the same distance but burn different amounts of calories.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             How Body Weight and Walking Duration Affect Calorie Burn
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
