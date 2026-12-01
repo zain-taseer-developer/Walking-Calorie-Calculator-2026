@@ -483,7 +483,7 @@ export default function HomePage() {
             .
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Why Walking Intensity Changes Energy Expenditure
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -503,7 +503,7 @@ export default function HomePage() {
             expenditure varies between individuals.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             How Age, Body Composition, and Lifestyle Affect Calorie Burn
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -530,7 +530,7 @@ export default function HomePage() {
             and exercise performance.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Does Your Step Count Affect Calories Burned?
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
