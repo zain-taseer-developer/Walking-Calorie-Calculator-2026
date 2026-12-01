@@ -751,57 +751,56 @@ export default function HomePage() {
         </section>
 
         {/* Section 8: Smartwatch & Fitness Tracker Accuracy */}
-        <section id="tracker-accuracy" className="my-12 scroll-mt-24 space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Smartwatch Accuracy: How Reliable Are Wearable Calorie Counts?
-          </h2>
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Popular wearable devices have revolutionized how we monitor physical
-            activity. However, when it comes to measuring{" "}
-            <strong>active calories burned walking</strong>, consumers should
-            treat watch outputs as estimates rather than laboratory calorimetry.
-          </p>
+        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Accuracy of Our Walking Calorie Estimates
+        </h2>
 
-          <Callout
-            type="warning"
-            title="What the Clinical Research Shows"
-            titleLevel={3}
+        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          Our walking calorie calculator uses established exercise-science
+          references to provide practical estimates, but no formula can
+          determine the exact number of calories burned by every individual. The
+          2024 Adult Compendium provides standardized MET values for walking
+          activities, while speed interpolation helps estimate energy
+          expenditure at speeds between its listed reference points. For
+          eligible treadmill speeds, incline calculations also use the American
+          College of Sports Medicine (ACSM) walking equation.
+        </p>
+
+        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          However, MET values represent standardized estimates rather than
+          measurements of your personal metabolism. People with the same body
+          weight and walking speed may burn different amounts of energy because
+          of differences in body composition, fitness level, walking mechanics,
+          and metabolic efficiency. Terrain, carried weight, and stride length
+          can also influence the result, depending on the selected calculation
+          method and settings.
+        </p>
+
+        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          The accuracy of your result also depends on the information you enter.
+          Incorrect body weight, walking speed, duration, incline, or stride
+          length can affect the estimate. If your entered duration includes long
+          breaks or periods when you are not actually walking, the calculated
+          calorie expenditure may be higher than your actual activity burn. For
+          a broader comparison of how fitness devices and tracking apps estimate
+          activity, explore our{" "}
+          <a
+            href="/fitness-apps-and-trackers"
+            className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
           >
-            A laboratory study by Stanford University researchers tested seven
-            wrist-worn devices (Apple Watch, Basis Peak, Fitbit Surge, Microsoft
-            Band, Mio Alpha 2, PulseOn, and Samsung Gear S2) on 60 volunteers,
-            using clinical-grade equipment as the reference. Heart rate was
-            generally measured with acceptable accuracy, with walking showing
-            slightly higher error (median 5.5%). However, none of the devices
-            estimated energy expenditure within an acceptable error range:
-            median calorie error ranged from about 27% (Fitbit Surge) to about
-            93% (PulseOn), and the Apple Watch had the lowest overall error. The
-            devices tested were models available around 2016, so newer watches
-            may perform differently.
-          </Callout>
+            fitness apps and trackers guide
+          </a>
+          .
+        </p>
 
-          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Why do wrist trackers struggle with calorie accuracy?
-          </p>
-          <ul className="list-disc list-inside space-y-1.5 text-slate-700 dark:text-slate-300 text-sm sm:text-base pl-2">
-            <li>
-              <strong>Heart rate variability artifacts:</strong> Factors such as
-              caffeine intake, anxiety, hot weather, and dehydration elevate
-              heart rate independently of muscle work.
-            </li>
-            <li>
-              <strong>Arm movement discrepancies:</strong> Holding a stroller
-              handle, pushing a grocery cart, walking with hands in pockets, or
-              holding a smartphone dampens wrist accelerometer signals.
-            </li>
-            <li>
-              <strong>Unknown individual metabolic efficiency:</strong> Two
-              people of identical weight and speed can vary by 15% in oxygen
-              cost due to differences in walking biomechanics and muscle fiber
-              composition.
-            </li>
-          </ul>
-        </section>
+        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          For an individual measurement, laboratory testing such as indirect
+          calorimetry can assess oxygen consumption during exercise. Since this
+          type of testing is not practical for everyday walking, our calculator
+          provides a science-based estimate to help you understand and compare
+          walking activity. Use the results as a helpful fitness reference
+          rather than an exact measurement of your personal calorie expenditure.
+        </p>
 
         <section
           id="why-use-calculator"
