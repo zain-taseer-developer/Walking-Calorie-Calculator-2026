@@ -167,17 +167,6 @@ export default function HomePage() {
 
   const faqs: FAQItem[] = [
     {
-      question: "How many calories do you burn walking a mile?",
-      answer:
-        "On average, a person burns roughly 65 to 100 calories per mile of walking on flat ground, depending primarily on their body weight and walking velocity. A 140-pound individual typically burns approximately 65 to 75 calories per mile, whereas a 200-pound individual expends between 95 and 110 calories over the same distance. The energy required to move your physical body mass across space remains relatively consistent per mile regardless of whether you walk moderately or briskly, although faster paces recruit additional muscle mass and elevate post-exercise oxygen consumption.",
-    },
-    {
-      question: "How does the calculator turn 10,000 steps into calories?",
-      answer:
-        "The calculator converts your step count into distance using a stride length estimated from your height, then converts that distance into walking time at your chosen pace, and finally applies the MET formula to your body weight. For a typical adult, 10,000 steps falls in the 300 to 550 calorie range, but the exact estimate depends on your height, weight, and pace. Enter your own numbers above for a personalized result.",
-    },
-
-    {
       question: "Can you realistically lose weight by walking?",
       answer:
         "Yes, walking is one of the most sustainable, low-impact, and medically supported exercise modalities for fat reduction and long-term weight management. Creating an energy deficit of 300 to 500 calories per day through a combination of daily brisk walking (45 to 60 minutes) and balanced nutrition leads to safe fat loss of about 0.5 to 1.0 pound per week. Because walking produces minimal central nervous system fatigue and lower cortisol spikes than high-intensity sprints, it rarely triggers the voracious rebound hunger often associated with grueling workouts.",
