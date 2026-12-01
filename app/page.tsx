@@ -564,7 +564,7 @@ export default function HomePage() {
             walks and treadmill workouts.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Walking Speed and Pace
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -574,12 +574,18 @@ export default function HomePage() {
             your muscles work harder to move and stabilize your body, which can
             raise metabolic demand. However, calorie expenditure does not
             increase at exactly the same rate as speed because walking mechanics
-            and biomechanical efficiency change at different velocities. This is
-            why including your actual walking pace can make a calorie estimate
-            more relevant to your workout.
+            and biomechanical efficiency change at different velocities. To find
+            out how fast you are walking, use our{" "}
+            <a
+              href="/walking-pace-calculator"
+              className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+            >
+              walking pace calculator
+            </a>{" "}
+            to calculate your pace based on distance and time.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Uphill Walking and Treadmill Incline
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -590,12 +596,20 @@ export default function HomePage() {
             surface, while a 12% grade creates an even greater challenge. The
             American College of Sports Medicine (ACSM) uses walking speed and
             treadmill grade in its exercise equations to estimate oxygen
-            consumption and energy requirements. This makes incline an important
-            variable when calculating calories burned during uphill walking or
-            treadmill workouts.
+            consumption and energy requirements. If you want to estimate
+            calories burned using different treadmill speeds, incline levels,
+            workout durations, and body weights, try our{" "}
+            <a
+              href="/treadmill-incline-calculator"
+              className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+            >
+              treadmill incline calculator
+            </a>
+            . This can help you compare how changing the incline affects your
+            treadmill workout.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Walking on Different Terrains and Surfaces
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -610,7 +624,7 @@ export default function HomePage() {
             require more energy than a similar walk on a smooth, level surface.
           </p>
 
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          <h3 className="font-bold text-slate-900 dark:text-white text-base">
             Carrying Extra Weight While Walking
           </h3>
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
