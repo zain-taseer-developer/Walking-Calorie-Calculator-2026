@@ -459,6 +459,171 @@ export default function HomePage() {
             Understanding these factors helps explain why two people can walk
             the same distance but burn different amounts of calories.
           </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            How Body Weight and Walking Duration Affect Calorie Burn
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Body weight plays an important role in determining how much energy
+            walking requires. A person weighing 200 pounds generally burns more
+            calories covering the same distance than someone weighing 100 pounds
+            because moving a heavier body requires more physical effort. Walking
+            duration also matters. Spending 60 minutes walking typically results
+            in more total energy expenditure than walking for 20 minutes at a
+            similar pace. For example, walking one mile and five miles will
+            create different energy demands depending on your body mass, speed,
+            and time spent exercising. To compare calorie estimates across
+            different body weights and walking speeds, explore our{" "}
+            <a
+              href="/walking-calories-burned-chart"
+              className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+            >
+              walking calories burned chart
+            </a>
+            .
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Why Walking Intensity Changes Energy Expenditure
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Your walking intensity determines how hard your body works during
+            exercise. A relaxed walk requires less energy than maintaining a
+            brisk pace because faster movement generally increases muscular
+            effort and oxygen requirements. Exercise scientists use Metabolic
+            Equivalent of Task (MET) values to describe the energy demands of
+            different activities. One MET represents the approximate energy used
+            while resting quietly, based on a standard oxygen consumption of 3.5
+            mL per kilogram of body weight per minute. Light activities may
+            require around 2 METs, while more demanding exercise can reach 8 or
+            11 METs. For comparison, slow walking requires less effort than
+            brisk walking, while activities such as tennis or jumping rope
+            involve substantially greater intensity. MET values provide useful
+            reference points for calorie calculations, although actual energy
+            expenditure varies between individuals.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            How Age, Body Composition, and Lifestyle Affect Calorie Burn
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Other personal factors can influence metabolic rate and overall
+            calorie expenditure. As people age, changes in lean body mass and
+            muscle tissue can affect resting energy requirements. Muscle
+            generally uses more energy at rest than an equal amount of fat
+            tissue, so people with different body compositions may have
+            different metabolic rates even at the same weight. Fitness level
+            also influences exercise efficiency because regular training helps
+            the body adapt to physical activity. Environmental temperature can
+            affect energy use through thermoregulation, although normal
+            temperature changes usually have a modest effect during everyday
+            walking. Your diet and nutritional intake also play a role in energy
+            balance and overall calorie requirements. Explore our{" "}
+            <a
+              href="/blog/category/calories-and-nutrition"
+              className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+            >
+              calories and nutrition articles
+            </a>{" "}
+            for more information about how food intake relates to energy and
+            metabolism. Adequate sleep also supports recovery, energy levels,
+            and exercise performance.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Does Your Step Count Affect Calories Burned?
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Yes, your step count can help estimate walking calories, but steps
+            alone do not provide a complete picture. Your height, stride length,
+            body weight, and walking pace all influence how much distance you
+            cover and how much energy you use. For example, two people taking
+            10,000 steps may travel different distances because one has a longer
+            stride. Similarly, walking faster can increase energy expenditure
+            compared with taking the same number of steps at a slower pace. Our{" "}
+            <a
+              href="/steps-to-calories-calculator"
+              className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+            >
+              steps to calories calculator
+            </a>{" "}
+            provides an estimate based on your step count and relevant body
+            measurements rather than assuming every step burns the same amount
+            of energy.
+          </p>
+
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Walking Conditions That Can Change Your Calorie Burn
+          </h2>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Apart from your body measurements and general activity level, the
+            conditions in which you walk can change the physical workload.
+            Walking speed, elevation, surface resistance, and additional weight
+            can all affect how much effort your muscles require. These factors
+            are particularly important when estimating calories for outdoor
+            walks and treadmill workouts.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Walking Speed and Pace
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Walking speed affects the amount of energy your body uses to cover a
+            given distance. A comfortable pace of 2.5 mph generally requires
+            less effort than a faster pace of 4.5 mph. As velocity increases,
+            your muscles work harder to move and stabilize your body, which can
+            raise metabolic demand. However, calorie expenditure does not
+            increase at exactly the same rate as speed because walking mechanics
+            and biomechanical efficiency change at different velocities. This is
+            why including your actual walking pace can make a calorie estimate
+            more relevant to your workout.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Uphill Walking and Treadmill Incline
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Walking uphill requires additional effort because your legs must
+            move your body against gravity. The steeper the elevation grade, the
+            greater the workload placed on your lower-body muscles. For example,
+            a 5% incline generally requires more energy than walking on a flat
+            surface, while a 12% grade creates an even greater challenge. The
+            American College of Sports Medicine (ACSM) uses walking speed and
+            treadmill grade in its exercise equations to estimate oxygen
+            consumption and energy requirements. This makes incline an important
+            variable when calculating calories burned during uphill walking or
+            treadmill workouts.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Walking on Different Terrains and Surfaces
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            The surface you walk on can also influence energy expenditure. Firm
+            surfaces such as asphalt and treadmill belts usually provide more
+            consistent footing than loose beach sand or uneven dirt trails.
+            Walking on sand can increase resistance, while irregular trails
+            require additional balance and muscular stabilization to prevent
+            slipping or losing footing. These differences affect walking
+            efficiency and physical effort, even when your speed and distance
+            remain unchanged. As a result, a walk on challenging terrain may
+            require more energy than a similar walk on a smooth, level surface.
+          </p>
+
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Carrying Extra Weight While Walking
+          </h3>
+          <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Carrying a backpack or other additional load increases the total
+            weight your body has to move. This activity, commonly known as
+            rucking or weighted walking, adds resistance and can increase
+            muscular effort and cardiovascular demand. For example, carrying a
+            20-pound backpack during a walk generally requires more energy than
+            walking the same route without extra weight. However, heavier loads
+            also place additional stress on your joints and muscles. Choosing a
+            manageable load and gradually increasing it can help make weighted
+            walking more comfortable and sustainable.
+          </p>
         </section>
 
         {/* Section 5: Gross vs Net Calories */}
