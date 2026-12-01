@@ -49,12 +49,8 @@ export default function HomePage() {
       label: "How the Walking Calorie Calculator Works (The Science & Math)",
     },
     {
-      id: "calorie-tables-steps",
-      label: "Do Steps Affect Calories Burned While Walking?",
-    },
-    {
       id: "key-factors",
-      label: "6 Key Factors That Determine Your Caloric Burn",
+      label: "Factors That Influence Calories Burned While Walking",
     },
     {
       id: "gross-vs-net",
@@ -65,16 +61,8 @@ export default function HomePage() {
       label: "Walking for Weight Loss: Realistic Caloric Deficits",
     },
     {
-      id: "tips-burn-more",
-      label: "6 Proven Strategies to Burn More Calories Walking",
-    },
-    {
-      id: "tracker-accuracy",
-      label: "Smartwatch Accuracy: How Reliable Are Wearable Calorie Counts?",
-    },
-    {
-      id: "why-use-calculator",
-      label: "Why Use Our Walking Calorie Calculator?",
+      id: "accuracy",
+      label: "Accuracy of Our Walking Calorie Estimates",
     },
     { id: "faq", label: "Frequently Asked Questions" },
     { id: "references", label: "Sources, Methodology & Disclaimer" },
@@ -645,10 +633,13 @@ export default function HomePage() {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Gross vs. Net Calories: Why the Difference Matters
           </h2>
+
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            One of the most frequent sources of confusion in fitness tracking is
-            the distinction between <strong>Gross Calories</strong> and{" "}
-            <strong>Net Calories</strong>:
+            Fitness calculators and tracking devices may report calories burned
+            in two different ways: <strong>Gross Calories</strong> and{" "}
+            <strong>Net Calories</strong>. Understanding this distinction helps
+            you interpret your walking results and compare estimates across
+            different devices.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
@@ -657,41 +648,34 @@ export default function HomePage() {
                 Gross Calories (Total Energy)
               </h3>
               <p className="text-xs sm:text-sm text-teal-800 dark:text-teal-300 leading-relaxed">
-                Gross expenditure represents every single calorie burned while
-                walking. This includes both the energy required to move your
-                legs <em>plus</em> the baseline calories your body would have
-                burned anyway just keeping your heart beating and lungs
-                breathing.
+                Gross calories include the estimated energy used during walking
+                as well as the energy your body would have used at rest during
+                the same period. This represents the total energy expenditure
+                for your walk.
               </p>
-              <div className="mt-3 font-mono text-xs font-semibold text-teal-900 dark:text-teal-200">
-                Formula: MET Ã— Weight (kg) Ã— Hours
-              </div>
             </div>
 
             <div className="p-5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/60">
               <h3 className="font-bold text-amber-900 dark:text-amber-200 text-base mb-1">
-                Net Calories (Active Exercise Burn)
+                Net Calories (Active Energy)
               </h3>
               <p className="text-xs sm:text-sm text-amber-800 dark:text-amber-300 leading-relaxed">
-                Net expenditure subtracts your resting metabolic rate (1.0 MET).
-                It answers the precise question:{" "}
-                <em>
-                  &quot;How many extra calories did I burn specifically by
-                  choosing to walk rather than resting on the couch?&quot;
-                </em>
+                Net calories subtract the estimated resting energy expenditure
+                (1 MET) from gross calories. This represents the additional
+                energy used above the resting baseline.
               </p>
               <div className="mt-3 font-mono text-xs font-semibold text-amber-900 dark:text-amber-200">
-                Formula: (MET âˆ’ 1) Ã— Weight (kg) Ã— Hours
+                Formula: (MET − 1) × Weight (kg) × Duration (hours)
               </div>
             </div>
           </div>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            If you are tracking macros or balancing your daily food intake
-            against a calorie deficit goal, using <strong>Net Calories</strong>{" "}
-            prevents &quot;double-counting&quot; your baseline basal metabolic
-            rate (BMR). Our calculator allows you to toggle between Gross and
-            Net outputs with a single click.
+            Our calculator lets you switch between gross and net estimates using
+            the <strong>Show Net Calories</strong> toggle. When comparing
+            results with fitness trackers or using exercise calories in your
+            daily calorie budget, check whether the reported value represents
+            total or active calories.
           </p>
         </section>
 
@@ -751,7 +735,10 @@ export default function HomePage() {
         </section>
 
         {/* Section 8: Smartwatch & Fitness Tracker Accuracy */}
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <h2
+          id="accuracy"
+          className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight scroll-mt-24"
+        >
           Accuracy of Our Walking Calorie Estimates
         </h2>
 
