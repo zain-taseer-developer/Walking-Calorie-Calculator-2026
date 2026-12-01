@@ -755,7 +755,7 @@ export default function HomePage() {
           Accuracy of Our Walking Calorie Estimates
         </h2>
 
-        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+        <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mt-4">
           Our walking calorie calculator uses established exercise-science
           references to provide practical estimates, but no formula can
           determine the exact number of calories burned by every individual. The
