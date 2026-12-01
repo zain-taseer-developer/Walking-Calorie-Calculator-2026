@@ -176,11 +176,7 @@ export default function HomePage() {
       answer:
         "The calculator converts your step count into distance using a stride length estimated from your height, then converts that distance into walking time at your chosen pace, and finally applies the MET formula to your body weight. For a typical adult, 10,000 steps falls in the 300 to 550 calorie range, but the exact estimate depends on your height, weight, and pace. Enter your own numbers above for a personalized result.",
     },
-    {
-      question: "How many calories can I burn walking for an hour?",
-      answer:
-        "Walking for one hour burns anywhere from 200 to 500 calories depending on your walking pace, body weight, and incline. A 160-pound adult walking at a casual 2.5 mph pace expends roughly 218 calories in 60 minutes. Increasing speed to a brisk 3.5 mph estimates about 348 calories, while walking on a 5% treadmill incline or steep outdoor hills can push the one-hour burn past 480 calories.",
-    },
+
     {
       question: "Can you realistically lose weight by walking?",
       answer:
