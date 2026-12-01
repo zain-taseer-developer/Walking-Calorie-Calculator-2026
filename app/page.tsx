@@ -865,6 +865,7 @@ export default function HomePage() {
         <RelatedTools currentPath="/" limit={4} />
 
         {/* Section 11: Sources, Methodology & Disclaimer */}
+
         <section
           id="references"
           className="my-12 pt-8 border-t border-slate-200 dark:border-slate-800 space-y-5"
@@ -875,32 +876,30 @@ export default function HomePage() {
 
           <div className="space-y-2">
             <h3 className="font-bold text-slate-900 dark:text-white text-base">
-              How We Calculate Walking Calories, Steps, and Pace
+              Methodology
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Walking calorie estimates use 2024 Adult Compendium MET reference
-              points, interpolated for speeds between listed benchmarks. Gross
-              calories are estimated with MET Ã— body weight (kg) Ã— duration
-              (hours); net calories subtract the resting 1-MET baseline. For
-              eligible treadmill speeds, incline estimates use the ACSM walking
-              equation. Distance and step estimates are derived from the entered
-              activity details and estimated or custom stride length. Terrain
-              and carried load are included where applicable.
+              This calculator uses walking MET reference values from the 2024
+              Adult Compendium, with speed interpolation between listed
+              reference points. Eligible treadmill incline estimates use the
+              ACSM walking equation. Distance and step estimates are based on
+              entered activity details and estimated or custom stride length.
+              Terrain and carried load are incorporated where supported by the
+              selected calculation method.
             </p>
           </div>
 
           <div className="space-y-2 rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/70 dark:bg-amber-950/30 p-4">
             <h3 className="font-bold text-amber-900 dark:text-amber-200 text-base">
-              Limits of Calorie and Weight-Loss Estimates
+              Disclaimer
             </h3>
             <p className="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
-              All results are estimates, not exact measurements or medical
-              advice. Actual energy use varies with individual physiology,
-              walking conditions, and the accuracy of the information entered.
-              Weight-loss projections are illustrative and are not guaranteed
-              outcomes. Do not use this calculator to diagnose or treat a health
-              condition; consult a qualified healthcare professional if you have
-              health concerns or need personalized exercise guidance.
+              Results are intended for general fitness information and should
+              not be considered exact measurements or medical advice.
+              Weight-loss projections are illustrative, not guaranteed outcomes.
+              This calculator is not intended to diagnose or treat any health
+              condition. Consult a qualified healthcare professional for
+              personalized medical or exercise guidance.
             </p>
           </div>
 
@@ -921,14 +920,17 @@ export default function HomePage() {
                   <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
+
               <li>
                 American College of Sports Medicine (ACSM).{" "}
                 <em>
                   ACSM&apos;s Guidelines for Exercise Testing and Prescription.
                 </em>{" "}
-                11th Edition. Wolters Kluwer, 2021. Metabolic Calculation for
-                Walking: VO2 = (0.1 Ã— S) + (1.8 Ã— S Ã— G) + 3.5.
+                11th Edition. Wolters Kluwer, 2021. Walking metabolic equation:
+                VO₂ = (0.1 × S) + (1.8 × S × G) + 3.5, where S is speed in
+                meters per minute and G is grade expressed as a decimal.
               </li>
+
               <li>
                 Centers for Disease Control and Prevention (CDC).{" "}
                 <em>Physical Activity for a Healthy Weight.</em> U.S. Department
@@ -939,10 +941,11 @@ export default function HomePage() {
                   rel="noopener noreferrer"
                   className="underline hover:text-brand-700 inline-flex items-center gap-0.5"
                 >
-                  CDC Walking Guidelines{" "}
+                  CDC Physical Activity Guidance{" "}
                   <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
+
               <li>
                 Harvard Health Publishing.{" "}
                 <em>
@@ -951,6 +954,7 @@ export default function HomePage() {
                 </em>{" "}
                 Harvard Medical School, 2021.
               </li>
+
               <li>
                 Shcherbina A, Mattsson CM, Waggott D, et al.{" "}
                 <em>
@@ -959,15 +963,15 @@ export default function HomePage() {
                 </em>{" "}
                 Journal of Personalized Medicine. 2017;7(2):3.{" "}
                 <a
-                  href="https://pubmed.ncbi.nlm.nih.gov/28538107/"
+                  href="https://pubmed.ncbi.nlm.nih.gov/28538708/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-brand-700 inline-flex items-center gap-0.5"
                 >
-                  Stanford Validation Study{" "}
-                  <ExternalLink className="w-2.5 h-2.5" />
+                  View Research Study <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               </li>
+
               <li>
                 Hall KD, Sacks G, Chandramohan D, et al.{" "}
                 <em>
