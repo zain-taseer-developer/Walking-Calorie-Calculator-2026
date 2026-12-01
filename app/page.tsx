@@ -177,11 +177,6 @@ export default function HomePage() {
         "The calculator converts your step count into distance using a stride length estimated from your height, then converts that distance into walking time at your chosen pace, and finally applies the MET formula to your body weight. For a typical adult, 10,000 steps falls in the 300 to 550 calorie range, but the exact estimate depends on your height, weight, and pace. Enter your own numbers above for a personalized result.",
     },
     {
-      question: "Does 20,000 steps burn a lot more calories?",
-      answer:
-        "Yes, walking 20,000 steps literally doubles the mechanical work performed by your lower limbs, yielding an estimated burn of 650 to 1,100 calories. Covering approximately 8.5 to 10 miles in a single day creates a massive non-exercise activity thermogenesis (NEAT) deficit. However, walking 20,000 steps daily can trigger noticeable appetite compensation and requires proper footwear, arch support, and progressive volume increases to prevent plantar fasciitis or patellofemoral inflammation.",
-    },
-    {
       question: "How many calories can I burn walking for an hour?",
       answer:
         "Walking for one hour burns anywhere from 200 to 500 calories depending on your walking pace, body weight, and incline. A 160-pound adult walking at a casual 2.5 mph pace expends roughly 218 calories in 60 minutes. Increasing speed to a brisk 3.5 mph estimates about 348 calories, while walking on a 5% treadmill incline or steep outdoor hills can push the one-hour burn past 480 calories.",
@@ -190,11 +185,6 @@ export default function HomePage() {
       question: "Can you realistically lose weight by walking?",
       answer:
         "Yes, walking is one of the most sustainable, low-impact, and medically supported exercise modalities for fat reduction and long-term weight management. Creating an energy deficit of 300 to 500 calories per day through a combination of daily brisk walking (45 to 60 minutes) and balanced nutrition leads to safe fat loss of about 0.5 to 1.0 pound per week. Because walking produces minimal central nervous system fatigue and lower cortisol spikes than high-intensity sprints, it rarely triggers the voracious rebound hunger often associated with grueling workouts.",
-    },
-    {
-      question: "How many steps does it take to lose one pound of fat?",
-      answer:
-        "Because one pound of stored human adipose tissue equates to roughly 3,500 dietary calories, and each walking step burns approximately 0.04 to 0.055 calories (varying with body mass), it takes approximately 70,000 to 90,000 steps to burn one pound of fat if your caloric intake remains strictly at your baseline maintenance level. Accumulating 10,000 steps every day creates that 3,500-calorie deficit in approximately 7 to 9 days.",
     },
     {
       question: "How long does it take to walk a mile?",
@@ -216,17 +206,6 @@ export default function HomePage() {
           for a detailed breakdown.
         </>
       ),
-    },
-    {
-      question: "How does my walking pace change the calorie estimate?",
-      answer:
-        "Pace is one of the six inputs this calculator weights most heavily. A leisurely 2.5 mph stroll sits near 3.0 MET, a moderate 3.0 mph walk near 3.8 MET, and a brisk 3.5 mph walk near 4.8 MET â€” so moving from a stroll to a brisk walk can raise your estimated burn by around 60% at the same weight and duration. Pace also shortens the time needed to cover a set distance, which is why the calculator asks for both when you use the time-speed mode.",
-    },
-    {
-      question:
-        "How close are smartwatch calorie estimates to this calculator?",
-      answer:
-        "Expect the numbers to differ. Smartwatches estimate calories from heart-rate signals and arm motion, so their walking estimates can land well above or below a standardized MET-based calculation like this one. Both approaches are estimates â€” use your watch for day-to-day trends and this calculator for a consistent benchmark tied to your weight, speed, and duration. We review the research behind wearable accuracy in more detail in our fitness trackers guide.",
     },
     //
 
@@ -276,12 +255,6 @@ export default function HomePage() {
           to compare specific incline levels side by side.
         </>
       ),
-    },
-
-    {
-      question: "Is walking on an incline worth it for burning calories?",
-      answer:
-        "Absolutely. Walking on an incline dramatically amplifies the mechanical work demanded from your calves, hamstrings, gluteus maximus, and cardiovascular system. According to the ACSM metabolic equations, each 1% increase in treadmill incline increases energy expenditure by roughly 10% to 12% at the same walking speed. Walking at 3.0 mph on a 10% incline burns nearly the same amount of calories as jogging flat at 5.5 mph, with significantly less orthopedic impact on your knee and hip joints.",
     },
   ];
 
