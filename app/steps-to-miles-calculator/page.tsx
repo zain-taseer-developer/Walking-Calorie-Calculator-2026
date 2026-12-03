@@ -178,11 +178,6 @@ export default function StepsToMilesPage() {
 
   const faqs: FAQItem[] = [
     {
-      question: "How many steps are in a single mile?",
-      answer:
-        "For an average adult with a standard walking stride length of 2.2 to 2.5 feet, there are approximately 2,000 to 2,500 steps in one mile. Taller individuals (over 6 feet) take longer strides and average around 1,900 to 2,100 steps per mile, whereas shorter individuals (under 5'4) average roughly 2,300 to 2,600 steps per mile.",
-    },
-    {
       question: "How many steps is 3 miles?",
       answer:
         "Walking 3 miles equals approximately 6,000 to 7,500 steps for an average adult. At a standard walking pace of 3.0 mph, this takes roughly 60 minutes to complete.",
