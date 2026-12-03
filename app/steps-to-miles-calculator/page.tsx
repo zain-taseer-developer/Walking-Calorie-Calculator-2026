@@ -144,12 +144,10 @@ export default function StepsToMilesPage() {
   const milestoneRows = stepMilestones.map((s) => {
     const mi = (s * stepLengthInches) / INCHES_PER_MILE;
     const km = mi * KM_PER_MILE;
-    const approxTimeMins = Math.round((mi / 3.0) * 60); // at moderate 3.0 mph
     return [
       s.toLocaleString(),
       `${mi.toFixed(2)} miles`,
       `${km.toFixed(2)} km`,
-      `~${approxTimeMins} mins`,
     ];
   });
 
@@ -667,12 +665,7 @@ export default function StepsToMilesPage() {
           title="Steps to Miles & Kilometers Quick Reference"
           titleLevel={3}
           caption="Based on average adult stride length (~2.38 feet / 0.725 meters)."
-          headers={[
-            "Steps",
-            "Distance (Miles)",
-            "Distance (Kilometers)",
-            "Est. Walking Time (3.0 mph)",
-          ]}
+          headers={["Steps", "Distance (Miles)", "Distance (Kilometers)"]}
           rows={milestoneRows}
           highlightColumnIndex={1}
         />
