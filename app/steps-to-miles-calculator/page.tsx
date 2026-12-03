@@ -882,7 +882,16 @@ export default function StepsToMilesPage() {
           <strong>how many steps do i need to lose weight</strong>? Accumulating
           10,000 to 12,000 steps consistently burns 350 to 500 extra calories
           per day, supporting a safe, steady fat-loss rate of roughly 1 pound
-          per week without restrictive diets.
+          per week without restrictive diets. If you want to learn more about
+          how walking can support your weight-loss goals, how many steps to aim
+          for, and how to build an effective walking routine, check out our{" "}
+          <Link
+            href="/walking-for-weight-loss"
+            className="text-brand-700 dark:text-brand-400 font-semibold underline"
+          >
+            Walking for Weight Loss Guide
+          </Link>
+          .
         </p>
       </div>
 
