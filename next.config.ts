@@ -49,10 +49,15 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-  source: "/10-000-steps-guide",
-  destination: "/how-many-miles-is-10000-steps",
-  permanent: true,
-},
+        source: "/how-many-miles-is-10000-steps",
+        destination: "/steps-to-miles-calculator",
+        permanent: true,
+      },
+      {
+        source: "/10-000-steps-guide",
+        destination: "/steps-to-miles-calculator",
+        permanent: true,
+      },
     ];
   },
 };

@@ -39,7 +39,6 @@ export const siteConfig = {
   navLinks: [
     { label: "Calculator", href: "/" },
     { label: "Steps to Miles", href: "/steps-to-miles-calculator" },
-    { label: "10,000 Steps Guide", href: "/how-many-miles-is-10000-steps" },
     { label: "Pace Calculator", href: "/walking-pace-calculator" },
     { label: "Calorie Chart", href: "/walking-calories-burned-chart" },
     { label: "Blog & Guides", href: "/blog" },
@@ -58,11 +57,7 @@ export const siteConfig = {
       description: "Convert any step count to miles and kilometers with personalized stride lengths.",
       href: "/steps-to-miles-calculator",
     },
-    {
-      title: "How Many Miles is 10,000 Steps?",
-      description: "Comprehensive step-distance breakdown for 1k to 30k steps by height.",
-      href: "/how-many-miles-is-10000-steps",
-    },
+
     {
       title: "Steps to Calories Calculator",
       description: "Calculate exact calories burned purely from pedometer or smartwatch steps.",
