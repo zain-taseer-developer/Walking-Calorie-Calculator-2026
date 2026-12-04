@@ -10,12 +10,6 @@ export function TreadmillInclineTool() {
   const [weightKg, setWeightKg] = useState<number>(70);
   const [unit, setUnit] = useState<"imperial" | "metric">("imperial");
 
-  // Treadmill speed to pace calculation
-  // pace min/mile = 60 / speedMph
-  const paceTotalMinutes = speedMph > 0 ? 60 / speedMph : 0;
-  const paceMinutes = Math.floor(paceTotalMinutes);
-  const paceSeconds = Math.round((paceTotalMinutes - paceMinutes) * 60);
-
   // ACSM Metabolic Walking Incline Equation:
   // VO2 (ml/kg/min) = 0.1 * speed(m/min) + 1.8 * speed(m/min) * grade + 3.5
   // speed m/min = speedMph * 26.8224
@@ -37,7 +31,7 @@ export function TreadmillInclineTool() {
       <div className="flex items-center justify-between border-b border-slate-100 pb-4 dark:border-slate-800">
         <div>
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            Treadmill Incline & Pace Calculator
+            Treadmill Incline Calculator
           </h2>
           <p className="text-xs text-slate-600 dark:text-slate-400">Live ACSM metabolic incline equation</p>
         </div>
@@ -79,7 +73,7 @@ export function TreadmillInclineTool() {
             className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-lg font-bold text-slate-900 outline-none focus:border-emerald-600 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           />
           <span className="text-[11px] text-slate-600 dark:text-slate-400">
-            Pace: {paceMinutes}:{paceSeconds < 10 ? `0${paceSeconds}` : paceSeconds} /mi
+            {(speedMph * 1.60934).toFixed(1)} km/h belt speed
           </span>
         </div>
 
@@ -187,12 +181,10 @@ export function TreadmillInclineTool() {
 
         <div>
           <span className="text-xs font-semibold uppercase tracking-wider text-white">
-            Pace & Speed
+            Treadmill Speed
           </span>
-          <div className="mt-1 text-2xl font-bold">
-            {paceMinutes}:{paceSeconds < 10 ? `0${paceSeconds}` : paceSeconds} /mi
-          </div>
-          <span className="text-xs text-white">{speedMph.toFixed(1)} mph ({ (speedMph * 1.60934).toFixed(1) } km/h)</span>
+          <div className="mt-1 text-2xl font-bold">{speedMph.toFixed(1)} mph</div>
+          <span className="text-xs text-white">{(speedMph * 1.60934).toFixed(1)} km/h belt speed</span>
         </div>
       </div>
     </div>
