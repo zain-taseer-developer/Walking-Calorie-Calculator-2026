@@ -1,4 +1,3 @@
-
 import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
@@ -74,7 +73,7 @@ const activityTable = [
 function estimateCalories(
   met: number,
   weightKg: number,
-  durationMinutes: number
+  durationMinutes: number,
 ) {
   return Math.round(met * weightKg * (durationMinutes / 60));
 }
@@ -105,7 +104,8 @@ const faqs = [
       "There is no single value for a set of repetitions because pace and rest vary. This calculator uses 5.0 MET for vigorous calisthenics; for a 154 lb (about 70 kg) person, 15 minutes estimates about 88 kcal. Intermittent sets may average less intensity than continuous vigorous exercise.",
   },
   {
-    question: "What is the relationship between weight lifting and calories burned?",
+    question:
+      "What is the relationship between weight lifting and calories burned?",
     answer:
       "The calculator uses 3.5 MET for general strength training, but calories during a session vary with load, exercise selection, rest periods, and pace. Its estimate covers the activity period and does not add a separate afterburn or future increase in resting metabolism.",
   },
@@ -135,7 +135,8 @@ const faqs = [
       "MET stands for metabolic equivalent of task. It expresses an activity's energy cost relative to resting; a higher MET represents greater energy demand per unit of time for the same body weight.",
   },
   {
-    question: "Are calories burned during exercise the same as active calories?",
+    question:
+      "Are calories burned during exercise the same as active calories?",
     answer:
       "Not always. Devices may define active calories as energy above resting, while this calculator reports gross activity energy from MET × weight × time, which includes the resting component represented by the MET value.",
   },
@@ -156,7 +157,7 @@ export default function CaloriesBurnedCalculatorPage() {
 
       <header className="mb-8">
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-          Calories Burned Calculator: Multi-Exercise & Activity Burn
+          Multi-Exercise & Activity Calories Burned Calculator
         </h1>
         <p className="mt-3 text-lg text-slate-600 dark:text-slate-300">
           Estimate calories burned across cycling, swimming, jumping rope,
@@ -170,7 +171,7 @@ export default function CaloriesBurnedCalculatorPage() {
       </div>
 
       <section className="prose prose-slate mb-10 max-w-none dark:prose-invert">
-        <h2>How to Use the Calories Burned Calculator</h2>
+        <h2>How to Use the Multi-Exercise Calories Calculator</h2>
         <p>
           Choose an activity, enter your weight and workout time, and the
           estimates update as you change the inputs. The control in the
@@ -198,8 +199,8 @@ export default function CaloriesBurnedCalculatorPage() {
             45m, or 60m to set the workout time.
           </li>
           <li>
-            <strong>Total Calories Burned:</strong> This is the estimated
-            gross energy for the selected activity, weight, and duration.
+            <strong>Total Calories Burned:</strong> This is the estimated gross
+            energy for the selected activity, weight, and duration.
           </li>
           <li>
             <strong>Burn Rate &amp; MET:</strong> The rate is the estimated kcal
@@ -207,31 +208,31 @@ export default function CaloriesBurnedCalculatorPage() {
             intensity value used by the calculator.
           </li>
           <li>
-            <strong>Walking Equivalent:</strong> This estimates how many
-            minutes of brisk walking at 3.5 mph (4.8 MET) have the same
-            MET-based energy estimate at the same weight.
+            <strong>Walking Equivalent:</strong> This estimates how many minutes
+            of brisk walking at 3.5 mph (4.8 MET) have the same MET-based energy
+            estimate at the same weight.
           </li>
         </ul>
         <p>
-          To keep a calculation, select <strong>Save to History</strong>.
-          Saved entries appear in Saved History on this device for 28 days;
-          use Load to restore an entry, Delete to remove one, or Clear All to
-          remove the listed history. This tool stores history in the browser,
-          so it is not a synced account or cross-device record.
+          To keep a calculation, select <strong>Save to History</strong>. Saved
+          entries appear in Saved History on this device for 28 days; use Load
+          to restore an entry, Delete to remove one, or Clear All to remove the
+          listed history. This tool stores history in the browser, so it is not
+          a synced account or cross-device record.
         </p>
       </section>
 
       <AdSlot slotId="activity-top" format="horizontal" />
 
       <section className="prose prose-slate mt-10 max-w-none dark:prose-invert">
-        <h2>Exercise Energy Expenditure Reference Table</h2>
+        <h2>Calories Burned by Exercise and Activity</h2>
         <p>
-          Compare estimated gross calories for nine common activities over
-          30 minutes at three body weights. The estimates use each activity's
-          MET value and the calculator's formula. Pounds are converted to
-          kilograms before calculating, and results are rounded to the nearest
-          kcal. MET values describe standardized activity categories; actual
-          effort can differ.
+          Compare estimated gross calories for nine common activities over 30
+          minutes at three body weights. The estimates use each activity's MET
+          value and the calculator's formula. Pounds are converted to kilograms
+          before calculating, and results are rounded to the nearest kcal. MET
+          values describe standardized activity categories; actual effort can
+          differ.
         </p>
 
         <div className="not-prose my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
@@ -288,13 +289,13 @@ export default function CaloriesBurnedCalculatorPage() {
           </table>
         </div>
 
-        <h2>How Are Calories Burned Calculated?</h2>
+        <h2>How This Activity Calories Calculator Estimates Calories</h2>
         <p>
           MET means metabolic equivalent of task. It is a standardized way to
-          describe the energy demand of an activity relative to resting;
-          higher MET values represent more energy used per minute at the same
-          body weight. Listed non-walking activities use 2011 Compendium MET
-          values; the walking comparison uses the 2024 Adult Compendium.
+          describe the energy demand of an activity relative to resting; higher
+          MET values represent more energy used per minute at the same body
+          weight. Listed non-walking activities use 2011 Compendium MET values;
+          the walking comparison uses the 2024 Adult Compendium.
         </p>
 
         <div className="not-prose my-4 rounded-xl border border-slate-200 bg-slate-50 p-4 font-mono text-sm text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200">
@@ -302,42 +303,37 @@ export default function CaloriesBurnedCalculatorPage() {
         </div>
 
         <p>
-          For the calculator's cycling example, 45 minutes is 0.75 hours. At
-          6.8 MET and 70 kg:{" "}
-          <strong>
-            6.8 MET × 70 kg × 0.75 hours = 357 estimated kcal.
-          </strong>{" "}
-          In this simplified formula, more body weight or more time increases
-          the estimate in direct proportion when MET stays constant.
+          For the calculator's cycling example, 45 minutes is 0.75 hours. At 6.8
+          MET and 70 kg:{" "}
+          <strong>6.8 MET × 70 kg × 0.75 hours = 357 estimated kcal.</strong> In
+          this simplified formula, more body weight or more time increases the
+          estimate in direct proportion when MET stays constant.
         </p>
         <p>
-          The result is a gross estimate: the standard MET value includes
-          energy expenditure associated with resting during that time. A
-          rough net-above-rest estimate would use{" "}
-          <strong>
-            (MET − 1) × weight (kg) × duration (hours)
-          </strong>
-          , but this calculator does not report net calories or add a separate
+          The result is a gross estimate: the standard MET value includes energy
+          expenditure associated with resting during that time. A rough
+          net-above-rest estimate would use{" "}
+          <strong>(MET − 1) × weight (kg) × duration (hours)</strong>, but this
+          calculator does not report net calories or add a separate
           after-workout estimate. MET values describe averages and do not
           capture every person's physiology or exact effort.
         </p>
 
-        <h2>Which Exercise Burns the Most Calories?</h2>
+        <h2>Which Activities Have Higher Estimated Calorie Burn?</h2>
         <p>
           The calculator's MET values provide one way to compare activity
-          intensity, not a ranking of what every person will burn. Its
-          selected values range from 4.8 MET for brisk walking to 11.0 MET
-          for moderate jump rope. Running is 8.3 MET; swimming and rowing are
-          7.0; cycling is 6.8; hiking is 6.0; and general weight lifting is
-          3.5. A higher MET can mean a higher estimate per minute at a given
-          weight, but actual expenditure also depends on duration and personal
-          effort.
+          intensity, not a ranking of what every person will burn. Its selected
+          values range from 4.8 MET for brisk walking to 11.0 MET for moderate
+          jump rope. Running is 8.3 MET; swimming and rowing are 7.0; cycling is
+          6.8; hiking is 6.0; and general weight lifting is 3.5. A higher MET
+          can mean a higher estimate per minute at a given weight, but actual
+          expenditure also depends on duration and personal effort.
         </p>
         <ul>
           <li>
             <strong>Jumping rope and running</strong> can provide vigorous
-            cardio, but involve repetitive impact and may not feel accessible
-            to everyone.
+            cardio, but involve repetitive impact and may not feel accessible to
+            everyone.
           </li>
           <li>
             <strong>Swimming and cycling</strong> can be lower-impact options
@@ -349,8 +345,8 @@ export default function CaloriesBurnedCalculatorPage() {
             on technique and resistance.
           </li>
           <li>
-            <strong>Hiking and brisk walking</strong> can be adapted by
-            changing pace or route; hills and terrain change the effort.
+            <strong>Hiking and brisk walking</strong> can be adapted by changing
+            pace or route; hills and terrain change the effort.
           </li>
           <li>
             <strong>Weight lifting</strong> supports strength and muscular
@@ -359,17 +355,18 @@ export default function CaloriesBurnedCalculatorPage() {
           </li>
         </ul>
         <p>
-          The activity with the highest estimate for you is not necessarily
-          the most useful choice. Comfort, ability, actual pace, and
-          consistency all matter. For a more detailed walking estimate, use
-          the <Link href="/">Walking Calorie Calculator</Link> or compare
-          walking reference values in the{" "}
+          The activity with the highest estimate for you is not necessarily the
+          most useful choice. Comfort, ability, actual pace, and consistency all
+          matter. For a more detailed walking estimate, use the{" "}
+          <Link href="/">Walking Calorie Calculator</Link> or compare walking
+          reference values in the{" "}
           <Link href="/walking-calories-burned-chart">
             Walking Calories Burned Chart
-          </Link>.
+          </Link>
+          .
         </p>
 
-        <h2>Factors That Affect Calories Burned</h2>
+        <h2>Factors That Affect Calories Burned Across Activities</h2>
         <ul>
           <li>
             <strong>Body weight:</strong> The MET estimate increases with body
@@ -377,8 +374,7 @@ export default function CaloriesBurnedCalculatorPage() {
           </li>
           <li>
             <strong>Exercise intensity:</strong> Faster pace, greater
-            resistance, or more vigorous effort generally raises energy
-            demand.
+            resistance, or more vigorous effort generally raises energy demand.
           </li>
           <li>
             <strong>Workout duration:</strong> More time at the same intensity
@@ -389,116 +385,107 @@ export default function CaloriesBurnedCalculatorPage() {
             physiological responses to the same external workload.
           </li>
           <li>
-            <strong>Terrain and elevation:</strong> Hills, uneven surfaces,
-            and elevation gain can increase the work of outdoor activities.
-            For treadmill-specific incline estimates, see the{" "}
+            <strong>Terrain and elevation:</strong> Hills, uneven surfaces, and
+            elevation gain can increase the work of outdoor activities. For
+            treadmill-specific incline estimates, see the{" "}
             <Link href="/treadmill-incline-calculator">
               Treadmill Incline Calculator
-            </Link>.
+            </Link>
+            .
           </li>
           <li>
-            <strong>Technique:</strong> Movement efficiency and form can
-            change the energy cost of performing an activity.
+            <strong>Technique:</strong> Movement efficiency and form can change
+            the energy cost of performing an activity.
           </li>
           <li>
-            <strong>Rest and workout structure:</strong> Intervals, breaks,
-            and recovery periods change average effort over the full session.
+            <strong>Rest and workout structure:</strong> Intervals, breaks, and
+            recovery periods change average effort over the full session.
           </li>
         </ul>
         <p>
-          Two people can therefore perform the same named activity for the
-          same time and still use different amounts of energy. A calculator
-          using a standard MET is a useful comparison tool, not a personalized
-          lab measurement.
+          Two people can therefore perform the same named activity for the same
+          time and still use different amounts of energy. A calculator using a
+          standard MET is a useful comparison tool, not a personalized lab
+          measurement.
         </p>
 
-        <h2>Active Calories vs. Total Calories</h2>
+        <h2>Active Calories vs. Total Calories During Exercise</h2>
         <p>
           Active calories usually refer to energy used above what your body
-          would have used at rest. Total calories during a period include
-          both activity and resting energy expenditure. Because this
-          calculator uses <strong>MET × weight × time</strong>, its total is
-          a gross activity estimate that includes the resting component
-          represented by the MET value; it does not display net active
-          calories.
+          would have used at rest. Total calories during a period include both
+          activity and resting energy expenditure. Because this calculator uses{" "}
+          <strong>MET × weight × time</strong>, its total is a gross activity
+          estimate that includes the resting component represented by the MET
+          value; it does not display net active calories.
         </p>
         <p>
           Watches and calculators may use different activity categories,
           equations, personal data, and definitions of "active" or "total."
-          Their numbers can differ without either being a direct measurement
-          of your exact energy use.
+          Their numbers can differ without either being a direct measurement of
+          your exact energy use.
         </p>
 
-        <h2>How to Choose the Right Exercise</h2>
+        <h2>Choosing an Exercise That Fits Your Goals</h2>
         <p>
-          Choose an activity that fits your ability, access, and preferences.
-          A mix of cardiovascular exercise and strength work can support
-          different aspects of fitness. Start at a manageable level and
-          increase duration or intensity gradually.
+          Choose an activity that fits your ability, access, and preferences. A
+          mix of cardiovascular exercise and strength work can support different
+          aspects of fitness. Start at a manageable level and increase duration
+          or intensity gradually.
         </p>
         <ul>
           <li>
-            <strong>Cardiovascular fitness:</strong> Walking, running,
-            cycling, swimming, rowing, and jump rope can raise heart and
-            breathing rate at an appropriate effort.
+            <strong>Cardiovascular fitness:</strong> Walking, running, cycling,
+            swimming, rowing, and jump rope can raise heart and breathing rate
+            at an appropriate effort.
           </li>
           <li>
             <strong>Strength and endurance:</strong> Resistance training and
-            calisthenics emphasize muscular work; cardio can complement,
-            rather than replace, strength work.
+            calisthenics emphasize muscular work; cardio can complement, rather
+            than replace, strength work.
           </li>
           <li>
-            <strong>Joint comfort and impact:</strong> Consider how an
-            activity feels for you. Swimming and cycling are lower-impact
-            for many participants, but no activity is automatically right
-            for every joint or condition.
+            <strong>Joint comfort and impact:</strong> Consider how an activity
+            feels for you. Swimming and cycling are lower-impact for many
+            participants, but no activity is automatically right for every joint
+            or condition.
           </li>
           <li>
             <strong>Equipment and access:</strong> Consider what is available,
-            from outdoor routes to a treadmill, bike, pool, weights, or
-            rowing machine.
+            from outdoor routes to a treadmill, bike, pool, weights, or rowing
+            machine.
           </li>
           <li>
-            <strong>Fitness and consistency:</strong> A sustainable routine
-            is more useful than choosing an activity only because its MET
-            value is high.
+            <strong>Fitness and consistency:</strong> A sustainable routine is
+            more useful than choosing an activity only because its MET value is
+            high.
           </li>
         </ul>
 
-        <h2>Hiking Calorie Estimates & Mountain Walking</h2>
+        <h2>Hiking Calories: How Terrain and Elevation Affect Energy Use</h2>
         <p>
-          This calculator uses 6.0 MET as a reference for cross-country or
-          hilly hiking, but trail energy needs vary. Uneven or soft ground,
-          steepness and total elevation gain, hiking speed, and the weight of
-          a backpack can all increase effort. The selected hiking MET is a
-          general category, not a trail-specific measurement; use the
-          estimate as a rough comparison rather than an exact hiking calorie
-          count.
+          This calculator uses 6.0 MET as a reference for cross-country or hilly
+          hiking, but trail energy needs vary. Uneven or soft ground, steepness
+          and total elevation gain, hiking speed, and the weight of a backpack
+          can all increase effort. The selected hiking MET is a general
+          category, not a trail-specific measurement; use the estimate as a
+          rough comparison rather than an exact hiking calorie count.
         </p>
 
-        <h2>Cycling & Swimming Calorie Estimates</h2>
+        <h2>Cycling and Swimming: Activity Calorie Estimates</h2>
         <p>
           Cycling and swimming offer different ways to build cardiovascular
-          activity. For cycling, speed, resistance or gearing, hills, wind,
-          and pedaling effort affect the workload; speed alone cannot
-          precisely determine energy use. The calculator's 6.8-MET cycling
-          option is a general moderate-pace estimate.
+          activity. For cycling, speed, resistance or gearing, hills, wind, and
+          pedaling effort affect the workload; speed alone cannot precisely
+          determine energy use. The calculator's 6.8-MET cycling option is a
+          general moderate-pace estimate.
         </p>
         <p>
-          Swimming energy expenditure varies with stroke, pace, technique,
-          and time spent resting between lengths. Water supports body weight,
-          so swimming is lower-impact for many people, but it is not accurate
-          to describe it as completely impact-free or appropriate for every
-          person. The calculator's 7.0-MET freestyle value is a broad
-          estimate, not a measure of an individual swim.
-        </p>
-
-        <p>
-          Walking speed also affects energy estimates. If you want to
-          understand walking pace in minutes per mile or kilometer, use the{" "}
-          <Link href="/walking-pace-calculator">
-            Walking Pace Calculator
-          </Link>.
+          Swimming energy expenditure varies with stroke, pace, technique, and
+          time spent resting between lengths. Water supports body weight, so
+          swimming is lower-impact for many people, but it is not accurate to
+          describe it as completely impact-free or appropriate for every person.
+          The calculator's 7.0-MET freestyle value is a broad estimate, not a
+          measure of an individual swim.
         </p>
       </section>
 
@@ -512,11 +499,12 @@ export default function CaloriesBurnedCalculatorPage() {
 
       <div className="mt-12 rounded-2xl bg-gradient-to-r from-emerald-700 to-teal-800 p-8 text-white shadow-lg">
         <h2 className="text-2xl font-bold">
-          Looking to Calculate Walking Calories?
+          Need a Walking-Specific Calorie Estimate?
         </h2>
         <p className="mt-2 text-white">
-          Return to our dedicated homepage calculator to model walking
-          speeds, incline percentages, stride lengths, and step counts.
+          This page covers multiple exercises and activities. For estimates
+          focused on walking speed, incline, stride length, and step count, use
+          our dedicated Walking Calorie Calculator.
         </p>
         <div className="mt-6">
           <Link
