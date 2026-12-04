@@ -427,7 +427,7 @@ export default function HowManyStepsADayPage() {
         </ul>
       </div>
 
-      <FAQSection faqs={faqs} />
+      {/* <FAQSection faqs={faqs} /> */}
 
       <RelatedTools currentPath="/how-many-steps-a-day" />
 
