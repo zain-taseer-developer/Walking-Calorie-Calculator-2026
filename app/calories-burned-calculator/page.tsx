@@ -213,13 +213,6 @@ export default function CaloriesBurnedCalculatorPage() {
             estimate at the same weight.
           </li>
         </ul>
-        <p>
-          To keep a calculation, select <strong>Save to History</strong>. Saved
-          entries appear in Saved History on this device for 28 days; use Load
-          to restore an entry, Delete to remove one, or Clear All to remove the
-          listed history. This tool stores history in the browser, so it is not
-          a synced account or cross-device record.
-        </p>
       </section>
 
       <AdSlot slotId="activity-top" format="horizontal" />
