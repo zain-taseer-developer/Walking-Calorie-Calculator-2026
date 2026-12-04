@@ -58,13 +58,7 @@ export default function HowManyStepsADayPage() {
     ],
   ];
 
-  const faqs: FAQItem[] = [
-    {
-      question: "How can I start increasing my daily steps?",
-      answer:
-        "First track your usual steps for several days, then choose a small, manageable increase, such as an extra 500 steps a day for a week. If that feels comfortable, add another small amount. Adjust the pace to your health and mobility, and pause or seek professional advice if activity causes concerning symptoms.",
-    },
-  ];
+  const faqs: FAQItem[] = [];
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
