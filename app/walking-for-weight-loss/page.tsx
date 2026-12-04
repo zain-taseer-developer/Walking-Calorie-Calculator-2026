@@ -1,4 +1,3 @@
-
 import { Metadata } from "next";
 import Link from "next/link";
 import { constructMetadata } from "@/lib/seo";
@@ -38,12 +37,14 @@ export default function WalkingForWeightLossPage() {
         "There is no step count that guarantees weight loss. Start from your usual daily activity and add a manageable amount of walking. Weight change depends on overall energy intake and expenditure, as well as individual health and other factors.",
     },
     {
-      question: "Why is walking often better than running for sustainable weight loss?",
+      question:
+        "Why is walking often better than running for sustainable weight loss?",
       answer:
         "Walking may feel more comfortable, accessible, and easier to repeat for some people, while running may suit others. Neither is inherently better for everyone; the useful activity is one that fits your ability and routine. Running is not required for weight loss.",
     },
     {
-      question: "How long does it take to see weight loss results from walking?",
+      question:
+        "How long does it take to see weight loss results from walking?",
       answer:
         "There is no fixed timeline. Scale weight can fluctuate from day to day, and changes depend on activity, eating patterns, health, and other factors. Look at trends over several weeks rather than expecting a particular result by a set date.",
     },
@@ -94,36 +95,10 @@ export default function WalkingForWeightLossPage() {
 
         <p>
           During exercise, the body uses a mix of fuels, including fat and
-          carbohydrate. The proportion of fat used during a walk (fat
-          oxidation) is not the same as long-term body-fat loss. Long-term
-          change depends on overall energy balance and other individual factors.
+          carbohydrate. The proportion of fat used during a walk (fat oxidation)
+          is not the same as long-term body-fat loss. Long-term change depends
+          on overall energy balance and other individual factors.
         </p>
-
-        <h2>Calorie Estimates and the 3,500-Calorie Rule</h2>
-
-        <p>
-          The traditional 3,500-calorie-per-pound rule is a rough estimate
-          sometimes used to explain energy balance. It is not an exact
-          biological formula: the body adapts as weight and habits change, and
-          calorie expenditure varies. Steps do not have a universal calorie
-          value; body size, pace, terrain, and walking duration all matter.
-        </p>
-
-        <p>
-          A walking calorie estimate can help compare activities, but it cannot
-          predict exactly how much body fat someone will lose. Use our{" "}
-          <Link href="/" className="font-bold text-brand-600 underline">
-            Walking Calorie Calculator
-          </Link>{" "}
-          to estimate energy use based on your walking details.
-        </p>
-
-        <Callout type="tip" title="Beware of Compensatory Eating">
-          Activity trackers and calculators estimate energy use and may be
-          inaccurate. Avoid automatically adding all estimated exercise
-          calories back to your food intake; pay attention to longer-term trends
-          and your overall nutrition.
-        </Callout>
 
         <h2>How Much Should You Walk a Day to Lose Weight?</h2>
 
@@ -171,8 +146,8 @@ export default function WalkingForWeightLossPage() {
 
         <p>
           U.S. guidance for adults recommends at least 150 minutes of
-          moderate-intensity aerobic activity per week. This is a general
-          health guideline, not an individual weight-loss prescription. See the{" "}
+          moderate-intensity aerobic activity per week. This is a general health
+          guideline, not an individual weight-loss prescription. See the{" "}
           <a
             href="https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"
             target="_blank"
@@ -186,9 +161,9 @@ export default function WalkingForWeightLossPage() {
         <h2>Best Walking Speed for Weight Loss</h2>
 
         <p>
-          The best pace is one you can do consistently and comfortably.
-          Walking intensity depends on your fitness, health, and terrain, so the
-          same speed may feel different to different people.
+          The best pace is one you can do consistently and comfortably. Walking
+          intensity depends on your fitness, health, and terrain, so the same
+          speed may feel different to different people.
         </p>
 
         <p>
@@ -222,8 +197,8 @@ export default function WalkingForWeightLossPage() {
 
         <ul>
           <li>
-            Build balanced meals with vegetables or fruit, fiber-rich foods,
-            and protein sources.
+            Build balanced meals with vegetables or fruit, fiber-rich foods, and
+            protein sources.
           </li>
           <li>
             Pay attention to portions and drinks without labeling foods as
@@ -359,8 +334,8 @@ export default function WalkingForWeightLossPage() {
 
         <p>
           Outdoor walking offers changing scenery and natural terrain, but
-          weather, uneven surfaces, and crossings can affect comfort and pace.
-          A treadmill provides a predictable surface and makes it easier to
+          weather, uneven surfaces, and crossings can affect comfort and pace. A
+          treadmill provides a predictable surface and makes it easier to
           control speed or incline, though it may feel repetitive. Flat walking
           is a good starting point; incline changes effort and should be
           introduced gradually. Choose the option you enjoy and can do
@@ -399,8 +374,8 @@ export default function WalkingForWeightLossPage() {
           averages rather than reacting to daily changes. You can also record
           waist measurements periodically, walking time, and step-count trends.
           Review several weeks of information before deciding whether your
-          routine needs adjustment. Progress may be uneven, and no specific
-          rate is guaranteed.
+          routine needs adjustment. Progress may be uneven, and no specific rate
+          is guaranteed.
         </p>
 
         <p>
