@@ -210,52 +210,6 @@ export default function HowManyStepsADayPage() {
           for practical guidance and research-based information.
         </p>
 
-        <h2>Walking Speed vs. Daily Step Count</h2>
-
-        <p>
-          Daily steps measure how much you move throughout the day, while
-          walking intensity describes how hard you are working. Your daily total
-          may include short, slow movements as well as dedicated walks. This
-          means two people with the same step count may have different activity
-          patterns.
-        </p>
-
-        <ul>
-          <li>
-            <strong>Easy intensity:</strong> Comfortable movement that requires
-            little effort.
-          </li>
-          <li>
-            <strong>Moderate intensity:</strong> You breathe faster but can
-            still talk while walking.
-          </li>
-          <li>
-            <strong>Vigorous intensity:</strong> The effort is more challenging,
-            and holding a conversation becomes harder.
-          </li>
-        </ul>
-
-        <p>
-          Cadence means the number of steps taken per minute. It can help
-          describe walking intensity, but a threshold such as 100 steps per
-          minute is not necessary or appropriate for everyone. The CDC's talk
-          test is another practical guide: during moderate activity, you should
-          be able to talk but not sing.
-        </p>
-
-        <p>
-          Your walking speed and pace can vary with fitness, stride, terrain,
-          and ability. Use our{" "}
-          <Link
-            href="/walking-pace-calculator"
-            className="font-bold text-brand-600 underline"
-          >
-            Walking Pace Calculator
-          </Link>{" "}
-          to estimate your pace and understand how speed relates to walking
-          time.
-        </p>
-
         <h2>How to Increase Your Daily Steps</h2>
 
         <p>
