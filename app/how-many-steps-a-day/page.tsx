@@ -304,20 +304,7 @@ export default function HowManyStepsADayPage() {
             </a>{" "}
             Intensity guidance and the talk test.
           </li>
-          <li>
-            <a
-              href="https://doi.org/10.1123/jpah.2016-0366"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Brocklebank et al., "The Acute Effects of Breaking Up Seated
-              Office Work With Standing or Light-Intensity Walking on
-              Interstitial Glucose Concentration," Journal of Physical Activity
-              and Health (2017).
-            </a>{" "}
-            An acute randomized crossover study; its findings should not be
-            generalized as a guaranteed result for everyone.
-          </li>
+       
         </ul>
       </div>
 
