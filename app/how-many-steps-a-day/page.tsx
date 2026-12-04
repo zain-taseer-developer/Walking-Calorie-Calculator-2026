@@ -60,26 +60,6 @@ export default function HowManyStepsADayPage() {
 
   const faqs: FAQItem[] = [
     {
-      question: "What is the average number of steps per day for adults?",
-      answer:
-        "There is no single average that applies to all U.S. adults. Daily step counts vary by age, occupation, health, and how steps are measured. Tracking your own activity over several typical days can provide a more useful starting point than comparing yourself with a population average.",
-    },
-    {
-      question: "Is 7,000 steps a day enough for longevity?",
-      answer:
-        "Around 7,000 daily steps is a reasonable activity level associated with lower mortality risk in observational research compared with lower daily counts. These studies do not prove that a specific step count causes longer life or guarantee an individual outcome. Your health, mobility, and starting activity level also matter.",
-    },
-    {
-      question: "How many miles should you walk a day?",
-      answer:
-        "There is no required daily mileage. The distance you cover depends on your step count and stride length. U.S. guidance for adults recommends at least 150 minutes of moderate-intensity aerobic activity per week, plus muscle-strengthening activity on 2 days. Some activity is better than none.",
-    },
-    {
-      question: "How many steps a day should I walk to lose weight?",
-      answer:
-        "There is no universal step target for weight loss. Walking more can increase energy use, but weight change also depends on food and drink intake, health, and other factors. A sustainable increase from your current baseline may help support a calorie deficit, but steps alone do not guarantee weight loss.",
-    },
-    {
       question: "How can I start increasing my daily steps?",
       answer:
         "First track your usual steps for several days, then choose a small, manageable increase, such as an extra 500 steps a day for a week. If that feels comfortable, add another small amount. Adjust the pace to your health and mobility, and pause or seek professional advice if activity causes concerning symptoms.",
