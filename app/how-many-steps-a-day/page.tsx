@@ -213,29 +213,41 @@ export default function HowManyStepsADayPage() {
         <h2>How to Track Your Daily Steps</h2>
 
         <p>
-          You can use several types of devices to monitor your daily activity:
+          You can monitor your daily steps using a smartphone, fitness tracker,
+          pedometer, or our free online Live Steps Tracker.
         </p>
 
         <ul>
           <li>
-            <strong>Smartphone:</strong> Built-in health apps estimate steps
-            when you carry your phone.
+            <strong>Smartphone:</strong> Built-in health apps estimate your
+            steps when you carry your phone.
           </li>
           <li>
             <strong>Smartwatch or fitness tracker:</strong> Wear it consistently
-            and follow the manufacturer's setup guidance.
+            to monitor your daily movement and activity.
           </li>
           <li>
-            <strong>Pedometer:</strong> A clip-on device can count steps when
-            positioned as directed.
+            <strong>Pedometer:</strong> A clip-on device counts steps while you
+            walk.
+          </li>
+          <li>
+            <strong>Live Steps Tracker:</strong> Use our{" "}
+            <Link
+              href="/blog/homewalk"
+              className="font-bold text-brand-600 underline"
+            >
+              HomeWalk Live Steps Tracker
+            </Link>{" "}
+            to track your steps in real time, whether walking indoors or
+            outdoors. It also estimates your walking distance, duration, and
+            calories burned using your phone's motion sensors.
           </li>
         </ul>
 
         <p>
-          Devices use different sensors and algorithms, so their step totals may
-          not match exactly. For a more useful comparison, use the same device
-          consistently and look at trends across several typical days rather
-          than focusing on a single reading.
+          Step counts and calorie estimates can vary depending on your device,
+          phone position, and walking movement. For more consistent tracking,
+          use the same device and compare your activity over several days.
         </p>
 
         <h2>Scientific References</h2>
