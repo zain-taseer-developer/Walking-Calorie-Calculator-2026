@@ -157,124 +157,84 @@ export default function HowManyStepsADayPage() {
         <h2>How Many Steps Should You Walk by Sex and Gender?</h2>
 
         <p>
-          Most people think 10,000 steps is the target, but the{" "}
-          <strong>research</strong> shows no separate{" "}
-          <strong>daily step goal</strong> for <strong>men</strong>,{" "}
-          <strong>women</strong>, <strong>transgender</strong> people, or other{" "}
-          <strong>gender-diverse individuals</strong>. Your <strong>sex</strong>{" "}
-          or <strong>gender identity</strong> doesn’t change this, and no study
-          has set separate <strong>step targets</strong> for each group. What
-          matters more is your <strong>age</strong>, <strong>mobility</strong>,{" "}
-          <strong>fitness</strong>, <strong>occupation</strong>, and{" "}
-          <strong>lifestyle</strong>, which is why{" "}
-          <strong>individual activity levels</strong> vary so much. The{" "}
-          <strong>evidence</strong> does show that higher{" "}
-          <strong>daily step counts</strong> and regular{" "}
-          <strong>physical activity</strong> are linked to better{" "}
-          <strong>health</strong> and <strong>health outcomes</strong>.
+          Most people think 10,000 steps is the target, but the research shows
+          no separate daily step goal for men, women, transgender people, or
+          other gender-diverse individuals. Your sex or gender identity doesn’t
+          change this, and no study has set separate step targets for each
+          group. What matters more is your age, mobility, fitness, occupation,
+          and lifestyle, which is why individual activity levels vary so much.
+          The evidence does show that higher daily step counts and regular{" "}
+          physical activity are linked to better health and health outcomes.
         </p>
 
         <h3>Men: Daily Step Counts and Health</h3>
 
         <p>
-          <strong>Population studies</strong> show that <strong>men</strong>{" "}
-          tend to walk more than <strong>women</strong>, but these{" "}
-          <strong>average daily step counts</strong> and{" "}
-          <strong>activity patterns</strong> are not a{" "}
-          <strong>biological requirement</strong>. The{" "}
-          <strong>2022 meta-analysis</strong> of{" "}
-          <strong>15 international cohorts</strong> found a{" "}
-          <strong>consistent</strong> <strong>association</strong> between steps
-          and <strong>mortality risk</strong> in <strong>males</strong> and{" "}
-          <strong>females</strong>. Age mattered more: adults under 60 benefited
-          up to about 8,000–10,000 steps, and those 60 and over up to
-          6,000–8,000, so <strong>age groups</strong> differ more than the
-          sexes. There is no separate <strong>optimal step target</strong> for
-          men. Build a <strong>walking routine</strong> with{" "}
-          <strong>gradually increasing activity</strong> that suits your{" "}
-          <strong>fitness</strong> and <strong>physical ability</strong>.
+          Population studies show that men tend to walk more than women, but
+          these average daily step counts and activity patterns are not a{" "}
+          biological requirement. The 2022 meta-analysis of 15 international
+          cohorts found a consistent association between steps and mortality
+          risk in males and females. Age mattered more: adults under 60
+          benefited up to about 8,000–10,000 steps, and those 60 and over up to
+          6,000–8,000, so age groups differ more than the sexes. There is no
+          separate optimal step target for men. Build a walking routine with{" "}
+          gradually increasing activity that suits your fitness and physical
+          ability.
         </p>
 
         <h3>Women: Daily Step Counts and Health</h3>
 
         <p>
-          <strong>Regular walking</strong> helps <strong>older women</strong>{" "}
-          too. In one study, women averaging about 4,400 steps had a 41% lower
-          risk of death than those at 2,700, with the benefit levelling off near
-          7,500, well below <strong>10,000 steps per day</strong>. The{" "}
-          <strong>2022 international meta-analysis</strong> found similar{" "}
-          <strong>associations</strong> to <strong>men</strong>, so there is no{" "}
-          <strong>universal step target</strong>, even though averages differ
-          between <strong>populations</strong>. A{" "}
-          <strong>realistic daily goal</strong> starts with your{" "}
-          <strong>usual activity</strong>. <strong>Pregnancy</strong>,{" "}
-          <strong>postpartum recovery</strong>,{" "}
-          <strong>mobility limitations</strong>, and other{" "}
-          <strong>individual health considerations</strong> can change your{" "}
-          <strong>activity levels</strong>.
+          Regular walking helps older women too. In one study, women averaging
+          about 4,400 steps had a 41% lower risk of death than those at 2,700,
+          with the benefit levelling off near 7,500, well below 10,000 steps per
+          day. The 2022 international meta-analysis found similar associations
+          to men, so there is no universal step target, even though averages
+          differ between populations. A realistic daily goal starts with your{" "}
+          usual activity. Pregnancy, postpartum recovery, mobility limitations,
+          and other individual health considerations can change your activity
+          levels.
         </p>
 
         <h3>Transgender and Gender-Diverse Individuals</h3>
 
         <p>
-          <strong>Transgender</strong>, <strong>non-binary</strong>, and other{" "}
-          <strong>gender-diverse individuals</strong> benefit from{" "}
-          <strong>walking</strong> and <strong>physical activity</strong>, but
-          there is <strong>limited research</strong>. A{" "}
-          <strong>2025 study</strong> in <strong>Annals of Epidemiology</strong>{" "}
-          looked at <strong>6,038 early adolescents</strong> in the{" "}
-          <strong>United States</strong> and found transgender teens took about
-          1,394 fewer steps a day than peers with{" "}
-          <strong>cisgender identity</strong>, meaning{" "}
-          <strong>lower average daily step counts</strong>. It studied{" "}
-          <strong>adolescents</strong>, not <strong>adults</strong>, so it can’t
-          set <strong>adult step targets</strong>. Choose goals based on your{" "}
-          <strong>health</strong> and <strong>comfort</strong>, and everyone
-          deserves <strong>safe</strong>,{" "}
-          <strong>inclusive opportunities</strong> to move.
+          Transgender, non-binary, and other gender-diverse individuals benefit
+          from walking and physical activity, but there is limited research. A{" "}
+          2025 study in Annals of Epidemiology looked at 6,038 early adolescents
+          in the United States and found transgender teens took about 1,394
+          fewer steps a day than peers with cisgender identity, meaning lower
+          average daily step counts. It studied adolescents, not adults, so it
+          can’t set adult step targets. Choose goals based on your health and
+          comfort, and everyone deserves safe, inclusive opportunities to move.
         </p>
 
         <h3>What About Intersex Individuals?</h3>
 
         <p>
-          <strong>Intersex individuals</strong> have{" "}
-          <strong>variations in sex characteristics</strong> involving{" "}
-          <strong>chromosomes</strong>, <strong>hormones</strong>,{" "}
-          <strong>reproductive anatomy</strong>, or other{" "}
-          <strong>physical traits</strong>. This relates to{" "}
-          <strong>biological sex characteristics</strong>, not{" "}
-          <strong>gender identity</strong>. With{" "}
-          <strong>insufficient research</strong> for{" "}
-          <strong>daily step recommendations</strong>, base{" "}
-          <strong>walking goals</strong> on <strong>individual health</strong>,{" "}
-          <strong>physical ability</strong>, and{" "}
-          <strong>personal circumstances</strong>, not a{" "}
-          <strong>step requirement</strong>.
+          Intersex individuals have variations in sex characteristics involving{" "}
+          chromosomes, hormones, reproductive anatomy, or other physical traits.
+          This relates to biological sex characteristics, not gender identity.
+          With insufficient research for daily step recommendations, base{" "}
+          walking goals on individual health, physical ability, and personal
+          circumstances, not a step requirement.
         </p>
 
         <h3>Do Men and Women Need Different Daily Step Goals?</h3>
 
         <p>
-          <strong>Observational analyses</strong> show <strong>males</strong>{" "}
-          and <strong>females</strong> have similar links between steps and{" "}
-          <strong>health outcomes</strong>, so there is no{" "}
-          <strong>universal requirement</strong> for{" "}
-          <strong>different daily step targets</strong>.{" "}
-          <strong>Average activity levels</strong> may differ by{" "}
-          <strong>sex</strong> and <strong>gender</strong>, but there is{" "}
-          <strong>insufficient evidence</strong> for{" "}
-          <strong>numerical step targets</strong> for{" "}
-          <strong>transgender</strong>, <strong>non-binary</strong>, or{" "}
-          <strong>intersex</strong> people.
+          Observational analyses show males and females have similar links
+          between steps and health outcomes, so there is no universal
+          requirement for different daily step targets. Average activity levels
+          may differ by sex and gender, but there is insufficient evidence for{" "}
+          numerical step targets for transgender, non-binary, or intersex
+          people.
         </p>
 
         <p>
-          For <strong>adults</strong>, <strong>monitor current activity</strong>
-          , set a <strong>manageable goal</strong>, and{" "}
-          <strong>gradually increase daily movement</strong>.{" "}
-          <strong>Consistency</strong> and{" "}
-          <strong>individual physical ability</strong> matter more than any
-          fixed number.
+          For adults, monitor current activity , set a manageable goal, and{" "}
+          gradually increase daily movement. Consistency and individual physical
+          ability matter more than any fixed number.
         </p>
         {/* =================== END NEW SECTION: SEX & GENDER =================== */}
 
