@@ -41,6 +41,10 @@ const BLOG_CATEGORIES = [
   "Beginners & Seniors",
 ];
 
+// Categories hidden from the blog (they still exist, but are not shown to users).
+// Remove a category from this set to make it visible again.
+const HIDDEN_CATEGORIES = new Set(["Pace & Speed", "Walking for Health", "Beginners & Seniors"]);
+
 export const FLAT_CATEGORY_NAMES: string[] = [];
 
 export function calculateReadingTime(text: string): { minutes: number; words: number } {
@@ -138,7 +142,7 @@ export function getAllCategories(): Array<{ name: string; slug: string; count: n
     map.set(cat, (map.get(cat) || 0) + 1);
   });
 
-  const categories = [...BLOG_CATEGORIES, ...Array.from(map.keys()).filter((name) => !BLOG_CATEGORIES.includes(name))];
+  const categories = [...BLOG_CATEGORIES, ...Array.from(map.keys()).filter((name) => !BLOG_CATEGORIES.includes(name))].filter((name) => !HIDDEN_CATEGORIES.has(name));
 
   return categories.map((name) => ({
     name,

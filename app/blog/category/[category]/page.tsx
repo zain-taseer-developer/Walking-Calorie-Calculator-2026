@@ -13,10 +13,11 @@ interface Props {
   }>;
 }
 
+const COMING_SOON_CATEGORY_SLUGS = new Set(["pace-and-speed", "beginners-and-seniors"]);
+
 export async function generateStaticParams() {
   const categories = getAllCategories();
-  const comingSoonCategorySlugs = new Set(["pace-and-speed", "beginners-and-seniors"]);
-  return categories.filter((c) => (c.count > 0 && !FLAT_CATEGORY_NAMES.includes(c.name)) || comingSoonCategorySlugs.has(c.slug)).map((c) => ({
+  return categories.filter((c) => (c.count > 0 && !FLAT_CATEGORY_NAMES.includes(c.name)) || COMING_SOON_CATEGORY_SLUGS.has(c.slug)).map((c) => ({
     category: c.slug,
   }));
 }
@@ -53,7 +54,7 @@ export default async function CategoryArchivePage({ params }: Props) {
   const categoryName = current ? current.name : category.replace(/-/g, " ");
   const posts = getPostsByCategory(categoryName);
 
-  const isComingSoonCategory = category === "pace-and-speed" || category === "beginners-and-seniors";
+  const isComingSoonCategory = COMING_SOON_CATEGORY_SLUGS.has(category);
   if (posts.length === 0 && !isComingSoonCategory) notFound();
 
   return (
