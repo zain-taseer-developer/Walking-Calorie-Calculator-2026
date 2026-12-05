@@ -5,22 +5,21 @@ slug: "calories-per-gram-protein-carbs-fat"
 description: "Find out how many calories are in one gram of protein, carbohydrates, fat, and alcohol. Learn the 4-4-9 rule, understand fiber calories, and see simple food examples."
 category: "Calories & Nutrition"
 tags:
-  [
-    "calories per gram",
-    "macronutrients",
-    "protein calories",
-    "fat calories",
-    "carbs calories",
-    "alcohol calories",
-    "atwater system",
-  ]
+  - "calories per gram"
+  - "macronutrients"
+  - "protein calories"
+  - "fat calories"
+  - "carbs calories"
+  - "alcohol calories"
+  - "atwater system"
 publishedAt: "2026-11-01"
 updatedAt: "2026-12-05"
 author: "Zain Taseer"
 authorBio: "Walking and fitness calculator developer focused on practical, evidence-based fitness information."
 draft: false
 relatedPosts:
-  ["how-many-calories-in-a-pound-of-fat", "active-vs-total-calories-difference"]
+  - "how-many-calories-in-a-pound-of-fat"
+  - "active-vs-total-calories-difference"
 faq:
   - question: "How many calories are in one gram of protein?"
     answer: "One gram of protein provides approximately 4 calories. For example, 25 grams of protein provide about 100 calories."
@@ -137,7 +136,7 @@ Keep in mind that dietary fiber is also included in total carbohydrates on many 
 ### 3. Fat: 9 Calories per Gram
 
 <AsyncImage
-  query="healthy dietary fat foods avocado olive oil almonds walnuts peanut butter"
+  query="dietary fat foods avocado olive oil almonds walnuts peanut butter"
   aspectRatio="16:9"
   width="100%"
 />
@@ -231,21 +230,12 @@ The main reason is that fat contains more energy per gram than protein or carboh
 
 Here is a quick comparison:
 
-<box border radius="lg" gap={3} padding={3}>
-  **Calories in one gram**
-  {#each [{name:"Protein",value:4,max:9},{name:"Carbohydrates",value:4,max:9},{name:"Fat",value:9,max:9},{name:"Alcohol",value:7,max:9}] as item}
-    <box gap={1}>
-      <row align="center" justify="between">
-        **{item.name}**
-        <text weight="semibold" tabularNums>{item.value} kcal</text>
-      </row>
-      <box background="surface-tertiary" radius="full" height="10px" clip>
-        <box background="#0b708c" height="10px" radius="full" width={`${item.value / item.max * 100}%`} />
-      </box>
-    </box>
-  {/each}
-  <caption>Approximate energy provided per gram.</caption>
-</box>
+| Nutrient      | Calories per Gram |
+| ------------- | ----------------: |
+| Protein       |            4 kcal |
+| Carbohydrates |            4 kcal |
+| Fat           |            9 kcal |
+| Alcohol       |            7 kcal |
 
 For example, 10 grams of fat provide approximately 90 calories, while 10 grams of protein provide only 40 calories.
 
@@ -371,7 +361,7 @@ You do not need to memorize complicated formulas. Understanding these four numbe
 
 ## Scientific References
 
-1. [USDA – Energy Value of Foods and Atwater Factors](https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/)
+1. [USDA – Nutrients, Nutrient Ratios, and Other Food Components](https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/)
 2. [FDA – Food Labeling Guide](https://www.fda.gov/files/food/published/Food-Labeling-Guide-%28PDF%29.pdf)
 3. [US Electronic Code of Federal Regulations – 21 CFR 101.9: Nutrition Labeling](https://www.ecfr.gov/current/title-21/section-101.9)
 4. [National Academies – Factors Affecting Energy Expenditure and Requirements](https://www.ncbi.nlm.nih.gov/books/NBK591031/)
