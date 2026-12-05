@@ -68,6 +68,11 @@ const nextConfig: NextConfig = {
         destination: "/fitness-apps-and-trackers",
         permanent: true,
       },
+      {
+        source: "/blog/is-walking-20000-steps-a-day-too-much",
+        destination: "/how-many-steps-a-day",
+        permanent: true,
+      },
     ];
   },
 };
