@@ -463,28 +463,48 @@ export default function CaloriesBurnedCalculatorPage() {
           category, not a trail-specific measurement; use the estimate as a
           rough comparison rather than an exact hiking calorie count.
         </p>
-
-        <h2>Cycling and Swimming: Activity Calorie Estimates</h2>
-        <p>
-          Cycling and swimming offer different ways to build cardiovascular
-          activity. For cycling, speed, resistance or gearing, hills, wind, and
-          pedaling effort affect the workload; speed alone cannot precisely
-          determine energy use. The calculator's 6.8-MET cycling option is a
-          general moderate-pace estimate.
-        </p>
-        <p>
-          Swimming energy expenditure varies with stroke, pace, technique, and
-          time spent resting between lengths. Water supports body weight, so
-          swimming is lower-impact for many people, but it is not accurate to
-          describe it as completely impact-free or appropriate for every person.
-          The calculator's 7.0-MET freestyle value is a broad estimate, not a
-          measure of an individual swim.
-        </p>
       </section>
 
       <div className="my-8">
         <AdSlot slotId="activity-middle" format="rectangle" />
       </div>
+
+      {/* Related detailed guides */}
+      <section className="prose prose-slate mt-12 max-w-none dark:prose-invert">
+        <h2>Cycling vs. Swimming for Weight Loss</h2>
+        <p>
+          Cycling and swimming can both support weight loss by increasing
+          physical activity and calorie expenditure. Cycling lets you adjust
+          speed and resistance, while swimming provides a low-impact workout
+          that engages multiple muscle groups. The better option depends on your
+          fitness level, workout intensity, and personal preference.
+        </p>
+        <p>
+          For a detailed comparison of calorie burn, benefits, joint impact, and
+          weight-loss considerations, read our guide{" "}
+          <Link href="/blog/is-cycling-or-swimming-good-for-weight-loss">
+            Is Cycling or Swimming Good for Weight Loss?
+          </Link>
+          .
+        </p>
+
+        <h2>Walking vs. Running for Weight Loss</h2>
+        <p>
+          Walking and running both increase calorie expenditure, but running
+          generally burns more calories per minute. Walking offers a
+          lower-impact alternative that many people find easier to maintain as
+          part of their daily routine. Your choice depends on your fitness
+          level, available time, and ability to exercise consistently.
+        </p>
+        <p>
+          Explore the detailed comparison of calorie burn, exercise intensity,
+          injury risk, and weight-loss benefits in our guide{" "}
+          <Link href="/blog/walking-vs-running-for-weight-loss">
+            Walking vs. Running for Weight Loss
+          </Link>
+          .
+        </p>
+      </section>
 
       <div className="mt-12">
         <FAQSection faqs={faqs} />
