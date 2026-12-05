@@ -35,7 +35,6 @@ const BLOG_CATEGORIES = [
   "Walking Basics",
   "Steps & Distance",
   "Weight Loss",
-  "Fitness Trackers & Tech",
   "Pace & Speed",
   "Walking for Health",
   "Hiking, Rucking & Terrain",

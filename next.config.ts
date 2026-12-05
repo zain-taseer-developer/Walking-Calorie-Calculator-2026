@@ -58,6 +58,16 @@ const nextConfig: NextConfig = {
         destination: "/steps-to-miles-calculator",
         permanent: true,
       },
+      {
+        source: "/blog/active-vs-total-calories-difference",
+        destination: "/fitness-apps-and-trackers",
+        permanent: true,
+      },
+      {
+        source: "/blog/how-accurate-are-apple-watch-and-fitness-tracker-calories",
+        destination: "/fitness-apps-and-trackers",
+        permanent: true,
+      },
     ];
   },
 };
