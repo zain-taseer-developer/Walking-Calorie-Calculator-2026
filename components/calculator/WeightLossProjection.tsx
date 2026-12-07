@@ -1,20 +1,15 @@
 "use client";
 
-import React, { useState } from "react";
-import Link from "next/link";
-import { CalculationResult, CalculatorInputs, UnitSystem } from "@/lib/types";
-import { Check, Copy, Info, Printer, RotateCcw, Share2, TrendingDown } from "lucide-react";
+import React from "react";
+import { CalculationResult, UnitSystem } from "@/lib/types";
+import { Info, TrendingDown } from "lucide-react";
 
 interface WeightLossProjectionProps {
   result: CalculationResult;
-  inputs: CalculatorInputs;
   unitSystem: UnitSystem;
-  onReset: () => void;
 }
 
-export function WeightLossProjection({ result, inputs, unitSystem, onReset }: WeightLossProjectionProps) {
-  const [copied, setCopied] = useState(false);
-  const [shared, setShared] = useState(false);
+export function WeightLossProjection({ result, unitSystem }: WeightLossProjectionProps) {
   const isImperial = unitSystem === "imperial";
   const { projections } = result;
 
@@ -22,55 +17,7 @@ export function WeightLossProjection({ result, inputs, unitSystem, onReset }: We
   const days5 = isImperial ? `${projections.days5PerWeekLbs} lbs` : `${projections.days5PerWeekKg} kg`;
   const days7 = isImperial ? `${projections.days7PerWeekLbs} lbs` : `${projections.days7PerWeekKg} kg`;
 
-  const handleCopy = () => {
-    const text = `Walking Calorie Burn: ${result.caloriesToDisplay} kcal (${
-      inputs.showNetCalories ? "Net" : "Gross"
-    }) in ${result.durationTotalMinutes} min over ${
-      unitSystem === "imperial"
-        ? `${result.distanceMiles} miles`
-        : `${result.distanceKm} km`
-    } (~${result.steps.toLocaleString()} steps) via WalkingCalorieCalc.com`;
-
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(text);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    }
-  };
-
-  const handleShare = () => {
-    if (typeof window === "undefined") return;
-    const params = new URLSearchParams();
-    params.set("mode", inputs.mode);
-    params.set("units", inputs.unitSystem);
-    if (inputs.unitSystem === "imperial") {
-      params.set("weight", inputs.weightLbs.toString());
-      params.set("speed", inputs.speedMph.toString());
-    } else {
-      params.set("weight", inputs.weightKg.toString());
-      params.set("speed", inputs.speedKmh.toString());
-    }
-    params.set("mins", result.durationTotalMinutes.toString());
-    if (inputs.inclinePercent > 0) params.set("incline", inputs.inclinePercent.toString());
-    if (inputs.showNetCalories) params.set("net", "1");
-
-    const shareUrl = `${window.location.origin}${window.location.pathname}?${params.toString()}`;
-
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(shareUrl);
-      setShared(true);
-      setTimeout(() => setShared(false), 2000);
-    }
-  };
-
-  const handlePrint = () => {
-    if (typeof window !== "undefined") {
-      window.print();
-    }
-  };
-
   return (
-    <>
     <div className="w-full bg-gradient-to-br from-brand-50/70 to-emerald-50/40 dark:from-slate-900/80 dark:to-brand-950/30 rounded-xl p-4 sm:p-5 border border-brand-200/60 dark:border-brand-900/40">
       <div className="flex items-center gap-2 mb-2">
         <div className="p-1.5 rounded-lg bg-brand-700 text-white shadow-xs">
@@ -127,53 +74,5 @@ export function WeightLossProjection({ result, inputs, unitSystem, onReset }: We
         </span>
       </div>
     </div>
-
-    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-2 text-xs dark:border-slate-800">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleCopy}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            {copied ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? "Copied!" : "Copy Result"}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={handleShare}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            {shared ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Share2 className="w-3.5 h-3.5" />}
-            <span>{shared ? "Link Copied!" : "Share Link"}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={handlePrint}
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            <Printer className="w-3.5 h-3.5" />
-            <span>Print / PDF</span>
-          </button>
-        </div>
-
-        <button
-          type="button"
-          onClick={onReset}
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
-        >
-          <RotateCcw className="w-3.5 h-3.5" />
-          <span>Reset Defaults</span>
-        </button>
-      </div>
-
-    <div className="mt-2 text-center text-[11px] text-slate-600 dark:text-slate-400">
-        Walking MET estimates use the 2024 Adult Compendium.{" "}
-        <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
-          Medical Disclaimer
-        </Link>
-      </div>
-    </>
   );
 }

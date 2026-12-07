@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { CalculationResult, CalculatorInputs, UnitSystem } from "@/lib/types";
 import { SpeedComparisonChart } from "./SpeedComparisonChart";
 import {
@@ -9,19 +10,24 @@ import {
   Navigation,
   Footprints,
   Activity,
+  Check,
+  Copy,
+  Printer,
+  RotateCcw,
+  Share2,
   AlertCircle,
-  Pizza,
-  Coffee,
-  Apple,
 } from "lucide-react";
 
 interface ResultsPanelProps {
   result: CalculationResult;
   inputs: CalculatorInputs;
   unitSystem: UnitSystem;
+  onReset: () => void;
 }
 
-export function ResultsPanel({ result, inputs, unitSystem }: ResultsPanelProps) {
+export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPanelProps) {
+  const [copied, setCopied] = useState(false);
+  const [shared, setShared] = useState(false);
   const [animatedCal, setAnimatedCal] = useState(result.caloriesToDisplay);
   const animatedCalRef = useRef(result.caloriesToDisplay);
 
@@ -50,6 +56,53 @@ export function ResultsPanel({ result, inputs, unitSystem }: ResultsPanelProps) 
     animationFrame = requestAnimationFrame(updateCounter);
     return () => cancelAnimationFrame(animationFrame);
   }, [result.caloriesToDisplay]);
+
+  const handleCopy = () => {
+    const text = `Walking Calorie Burn: ${result.caloriesToDisplay} kcal (${
+      inputs.showNetCalories ? "Net" : "Gross"
+    }) in ${result.durationTotalMinutes} min over ${
+      unitSystem === "imperial"
+        ? `${result.distanceMiles} miles`
+        : `${result.distanceKm} km`
+    } (~${result.steps.toLocaleString()} steps) via WalkingCalorieCalc.com`;
+
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }
+  };
+
+  const handleShare = () => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams();
+    params.set("mode", inputs.mode);
+    params.set("units", inputs.unitSystem);
+    if (inputs.unitSystem === "imperial") {
+      params.set("weight", inputs.weightLbs.toString());
+      params.set("speed", inputs.speedMph.toString());
+    } else {
+      params.set("weight", inputs.weightKg.toString());
+      params.set("speed", inputs.speedKmh.toString());
+    }
+    params.set("mins", result.durationTotalMinutes.toString());
+    if (inputs.inclinePercent > 0) params.set("incline", inputs.inclinePercent.toString());
+    if (inputs.showNetCalories) params.set("net", "1");
+
+    const shareUrl = `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(shareUrl);
+      setShared(true);
+      setTimeout(() => setShared(false), 2000);
+    }
+  };
+
+  const handlePrint = () => {
+    if (typeof window !== "undefined") {
+      window.print();
+    }
+  };
 
   // SVG Progress Ring calculations
   // Cap at 1000 kcal for 100% circle gauge
@@ -198,6 +251,53 @@ export function ResultsPanel({ result, inputs, unitSystem }: ResultsPanelProps) 
         currentMph={result.speedMph}
         unitSystem={unitSystem}
       />
+
+      <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            {copied ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Copy className="w-3.5 h-3.5" />}
+            <span>{copied ? "Copied!" : "Copy Result"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleShare}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            {shared ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Share2 className="w-3.5 h-3.5" />}
+            <span>{shared ? "Link Copied!" : "Share Link"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handlePrint}
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            <Printer className="w-3.5 h-3.5" />
+            <span>Print / PDF</span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={onReset}
+          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-colors"
+        >
+          <RotateCcw className="w-3.5 h-3.5" />
+          <span>Reset Defaults</span>
+        </button>
+      </div>
+
+      <div className="text-center text-[11px] text-slate-600 dark:text-slate-400">
+        Walking MET estimates use the 2024 Adult Compendium.{" "}
+        <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
+          Medical Disclaimer
+        </Link>
+      </div>
     </div>
   );
 }
