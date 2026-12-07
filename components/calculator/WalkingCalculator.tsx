@@ -882,14 +882,18 @@ export function WalkingCalculator() {
             result={result}
             inputs={inputs}
             unitSystem={inputs.unitSystem}
-            onReset={handleReset}
           />
         </div>
       </div>
 
       {/* Full-Width Bottom Row: Weight-Loss Projections spanning the whole calculator */}
       <div className="px-5 sm:px-7 pb-5 sm:pb-7">
-        <WeightLossProjection result={result} unitSystem={inputs.unitSystem} />
+        <WeightLossProjection
+          result={result}
+          inputs={inputs}
+          unitSystem={inputs.unitSystem}
+          onReset={handleReset}
+        />
       </div>
     </div>
     </>
