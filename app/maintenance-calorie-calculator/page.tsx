@@ -14,6 +14,20 @@ export const metadata: Metadata = {
   },
   description:
     "Free maintenance calorie calculator and daily intake estimator. Calculate BMR, TDEE, calorie targets, and daily macros using your body measurements and activity level.",
+  keywords: [
+    "Maintenance Calorie Calculator",
+    "TDEE Calculator",
+    "maintenance calories",
+    "daily calorie needs",
+    "daily calorie intake",
+    "total daily energy expenditure",
+    "BMR calculator",
+    "TDEE and BMR",
+    "macronutrient calculator",
+    "daily macros calculator",
+    "calorie maintenance level",
+    "maintenance calories by weight",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/maintenance-calorie-calculator`,
   },
