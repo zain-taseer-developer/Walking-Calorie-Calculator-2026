@@ -22,7 +22,7 @@ export const siteConfig = {
   DOMAIN: process.env.NEXT_PUBLIC_DOMAIN || "www.walkingcaloriecalc.com",
   CANONICAL_URL: canonicalUrl.origin,
   CONTACT_EMAIL: authorConfig.contactEmail,
-  
+
   // Author & Editorial Transparency (single source of truth in config/author.ts)
   AUTHOR_NAME: process.env.NEXT_PUBLIC_AUTHOR_NAME || authorConfig.name,
   AUTHOR_TITLE: process.env.NEXT_PUBLIC_AUTHOR_TITLE || authorConfig.role,
@@ -107,7 +107,7 @@ export const siteConfig = {
       badge: "Metabolism & Macros",
     },
     {
-      title: "Treadmill Incline Calculator & Pace Chart",
+      title: "Treadmill Incline Calculator",
       description: "Metabolic incline calorie burn, speed to pace conversions, and 12-3-30 workout analysis.",
       href: "/treadmill-incline-calculator",
       badge: "Incline & Treadmill",
