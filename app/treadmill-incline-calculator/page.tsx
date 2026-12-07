@@ -11,6 +11,20 @@ export const metadata: Metadata = {
   title: "Treadmill Incline Calculator – Calories Burned",
   description:
     "Estimate treadmill calories burned using your body weight, walking speed, workout duration, and incline percentage. Compare flat and uphill walking.",
+  keywords: [
+    "Treadmill Incline Calculator",
+    "Incline Walking Calories",
+    "treadmill incline calories",
+    "calories burned walking uphill",
+    "treadmill incline calorie calculator",
+    "incline walking calculator",
+    "treadmill calorie calculator",
+    "calories burned on incline treadmill",
+    "walking on an incline",
+    "treadmill incline percentage",
+    "12-3-30 workout calories",
+    "flat vs incline walking calories",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/treadmill-incline-calculator`,
   },
