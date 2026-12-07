@@ -790,12 +790,17 @@ export function WalkingCalculator() {
             </div>
 
             <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Duration:</p>
-                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
-                  {result.durationTotalMinutes >= 60
-                    ? `${Math.floor(result.durationTotalMinutes / 60)} hr ${Math.round(result.durationTotalMinutes % 60)} min`
-                    : `${Math.round(result.durationTotalMinutes)} min`}
+              <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Duration:</p>
+                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                    {result.durationTotalMinutes >= 60
+                      ? `${Math.floor(result.durationTotalMinutes / 60)} hr ${Math.round(result.durationTotalMinutes % 60)} min`
+                      : `${Math.round(result.durationTotalMinutes)} min`}
+                  </p>
+                </div>
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                  Total time spent on your walking session.
                 </p>
               </div>
               <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
