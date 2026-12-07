@@ -8,9 +8,9 @@ import { siteConfig } from "@/site.config";
 import { constructSocialMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Calories Burned Calculator: Calories by Activity & Exercise",
+  title: "Calories Burned by Activity Calculator: Exercise & Sports",
   description:
-    "Estimate calories burned during cycling, swimming, running, hiking, jumping rope, rowing, and strength training. Compare exercise MET values and activity levels.",
+    "Calculate calories burned during cycling, swimming, running, hiking, jumping rope, and more. Compare exercise calorie estimates based on your weight and workout time.",
   keywords: [
     "calories burned by activity",
     "calories burned by exercise",

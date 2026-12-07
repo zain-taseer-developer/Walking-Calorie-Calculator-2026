@@ -11,7 +11,7 @@ import { DataTable } from "@/components/content/DataTable";
 import { Timer } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
-  title: "How Long Does It Take to Walk a Mile? (1–5 Mile Chart)",
+  title: "How Long Does It Take to Walk a Mile? (1–10 Miles Chart)",
   description:
     "Find out how long it takes to walk 1 mile at different speeds. Compare walking times for 1–10 miles with a practical distance and speed chart.",
   canonicalPath: "/how-long-to-walk-a-mile",

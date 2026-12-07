@@ -1,3 +1,4 @@
+
 import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
@@ -263,6 +264,19 @@ export default function BMICalculatorPage() {
           the standard adult BMI reference range of 18.5 to 24.9. It is a
           general guide rather than a prescribed or ideal weight for every
           individual.
+        </p>
+
+        <p>
+          BMI provides a general weight-to-height reference, but it does not
+          tell you how many calories your body needs each day. To estimate your
+          daily energy requirements and maintenance calories, use our{" "}
+          <Link
+            href="/maintenance-calorie-calculator"
+            className="font-bold text-brand-600 underline"
+          >
+            Maintenance Calorie &amp; TDEE Calculator
+          </Link>
+          .
         </p>
 
         <h2>BMI Formula and Calculation Example</h2>
