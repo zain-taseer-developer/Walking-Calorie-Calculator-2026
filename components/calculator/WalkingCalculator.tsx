@@ -790,49 +790,49 @@ export function WalkingCalculator() {
             </div>
 
             <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Duration</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Duration:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
                   {result.durationTotalMinutes >= 60
                     ? `${Math.floor(result.durationTotalMinutes / 60)} hr ${Math.round(result.durationTotalMinutes % 60)} min`
                     : `${Math.round(result.durationTotalMinutes)} min`}
                 </p>
               </div>
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Speed</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Speed:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
                   {inputs.unitSystem === "imperial" ? `${result.speedMph} mph` : `${result.speedKmh} km/h`}
                 </p>
               </div>
               {inputs.inclinePercent > 0 && (
-                <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                  <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Incline</p>
-                  <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">{inputs.inclinePercent}%</p>
+                <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Incline:</p>
+                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">{inputs.inclinePercent}%</p>
                 </div>
               )}
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Distance</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Distance:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
                   {inputs.unitSystem === "imperial" ? `${result.distanceMiles} mi` : `${result.distanceKm} km`}
                 </p>
               </div>
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Estimated steps</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">~{result.steps.toLocaleString()}</p>
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Estimated steps:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">~{result.steps.toLocaleString()}</p>
               </div>
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Intensity</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">{result.met} MET</p>
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Intensity:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">{result.met} MET</p>
               </div>
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Body weight</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Body weight:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
                   {inputs.unitSystem === "imperial" ? `${inputs.weightLbs} lbs` : `${inputs.weightKg} kg`}
                 </p>
               </div>
-              <div className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Pace</p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
+                <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Pace:</p>
+                <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
                   {inputs.unitSystem === "imperial" ? result.paceFormattedMile : result.paceFormattedKm}
                 </p>
               </div>
