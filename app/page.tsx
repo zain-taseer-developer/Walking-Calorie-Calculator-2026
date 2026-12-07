@@ -401,8 +401,8 @@ export default function HomePage() {
             alt="Walking calorie calculator"
             width={480}
             height={320}
-            sizes="(max-width: 640px) 100vw, 384px"
-            className="h-auto w-full max-w-sm rounded-xl"
+            sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) calc(100vw - 4rem), 1216px"
+            className="h-auto w-full rounded-xl"
           />
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             The number of calories you burn while walking depends on several
