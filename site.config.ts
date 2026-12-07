@@ -113,7 +113,7 @@ export const siteConfig = {
       badge: "Incline & Treadmill",
     },
     {
-      title: "Calories Burned Calculator (Multi-Sport)",
+      title: "Multi-Exercise & Activity Calories",
       description: "Compare calorie expenditure across cycling, swimming, jumping rope, hiking, and strength.",
       href: "/calories-burned-calculator",
       badge: "All Exercises",

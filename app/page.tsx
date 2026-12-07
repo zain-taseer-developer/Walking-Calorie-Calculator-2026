@@ -300,10 +300,17 @@ export default function HomePage() {
       </section>
 
       {/* Main Authoritative Content Section (2,200+ Words) */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        {/* Table of Contents */}
-        <TableOfContents items={tocItems} />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)] gap-8 lg:gap-12">
+          {/* Sticky Table of Contents Sidebar */}
+          <aside className="hidden lg:block">
+            <div className="sticky top-24">
+              <TableOfContents items={tocItems} variant="sidebar" />
+            </div>
+          </aside>
 
+          {/* Content Column */}
+          <div className="min-w-0">
         {/* Section 1: How the Walking Calorie Calculator Works */}
         <section id="how-it-works" className="my-12 scroll-mt-24 space-y-4">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
@@ -748,7 +755,7 @@ export default function HomePage() {
         </p>
 
         {/* Section 9: FAQ Accordion */}
-        <div id="faq" className="scroll-mt-24">
+        <div id="faq" className="scroll-mt-24 mt-12">
           <FAQSection
             title="Walking & Calorie Burn FAQs"
             description="Clear, science-backed answers to the most common walking, pacing, and weight loss queries."
@@ -881,6 +888,8 @@ export default function HomePage() {
 
         {/* Section 10: Connected Fitness Suite */}
         <RelatedTools currentPath="/" limit={4} />
+          </div>
+        </div>
       </div>
     </div>
   );
