@@ -396,14 +396,6 @@ export default function HomePage() {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Factors That Influence Calories Burned While Walking
           </h2>
-          <Image
-            src="/Walking%20calorie%20calculator.jpg"
-            alt="Walking calorie calculator"
-            width={480}
-            height={320}
-            sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) calc(100vw - 4rem), 1216px"
-            className="h-auto w-full rounded-xl"
-          />
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             The number of calories you burn while walking depends on several
             factors, not just how far you travel. Your body uses energy to move,
@@ -413,6 +405,14 @@ export default function HomePage() {
             Understanding these factors helps explain why two people can walk
             the same distance but burn different amounts of calories.
           </p>
+          <Image
+            src="/Walking%20calorie%20calculator.jpg"
+            alt="Walking calorie calculator"
+            width={480}
+            height={320}
+            sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) calc(100vw - 4rem), 1216px"
+            className="h-auto w-full rounded-xl"
+          />
 
           <h3 className="font-bold text-slate-900 dark:text-white text-base">
             How Body Weight and Walking Duration Affect Calorie Burn
