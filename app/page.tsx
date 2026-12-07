@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/site.config";
 import { constructMetadata, generateWebApplicationSchema } from "@/lib/seo";
@@ -395,6 +396,14 @@ export default function HomePage() {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Factors That Influence Calories Burned While Walking
           </h2>
+          <Image
+            src="/Walking%20calorie%20calculator.jpg"
+            alt="Walking calorie calculator"
+            width={480}
+            height={320}
+            sizes="(max-width: 640px) 100vw, 384px"
+            className="h-auto w-full max-w-sm rounded-xl"
+          />
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
             The number of calories you burn while walking depends on several
             factors, not just how far you travel. Your body uses energy to move,
