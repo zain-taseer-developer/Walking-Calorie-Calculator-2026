@@ -15,6 +15,20 @@ const pageDescription =
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
+  keywords: [
+    "Marathon Pace Calculator",
+    "Running Pace Calculator",
+    "Marathon Pace Chart",
+    "Half Marathon Pace Chart",
+    "5K Pace Calculator",
+    "10K Pace Calculator",
+    "Race Pace Calculator",
+    "Pace per Mile",
+    "Pace per Kilometer",
+    "Running Speed Calculator",
+    "Marathon Split Calculator",
+    "Marathon Finish Time Calculator",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/marathon-pace-chart`,
   },
