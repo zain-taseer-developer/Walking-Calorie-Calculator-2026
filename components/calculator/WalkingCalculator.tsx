@@ -838,14 +838,6 @@ export function WalkingCalculator() {
               </div>
             </div>
             </div>
-            <Image
-              src="/walking-calorie-calculator-banner.jpg"
-              alt="Walk more, burn more: track calories, steps, distance, pace, and incline"
-              width={2242}
-              height={701}
-              className="h-auto w-full"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-            />
           </section>
         </div>
 
