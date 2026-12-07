@@ -28,16 +28,6 @@ export function WeightLossProjection({ result, unitSystem }: WeightLossProjectio
         </h3>
       </div>
 
-      <div className="grid gap-x-4 gap-y-1.5 rounded-lg bg-white/50 p-3 text-[11px] leading-relaxed text-slate-600 dark:bg-slate-800/30 dark:text-slate-400 sm:grid-cols-2">
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Duration:</span> Total time spent on your walking session.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Speed:</span> How fast you are walking per hour.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Distance:</span> Estimated total distance covered during your walk.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Estimated Steps:</span> Approximate steps taken based on your walking distance and stride length.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Intensity:</span> Shows the energy demand of your walking activity compared to rest.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Body Weight:</span> Your entered weight used for calorie calculations.</p>
-        <p><span className="font-semibold text-slate-700 dark:text-slate-300">Pace:</span> Time needed to walk one kilometer at your current speed.</p>
-      </div>
-
       <p className="text-xs text-slate-600 dark:text-slate-400 mb-4">
         Assuming your current dietary intake remains at maintenance calories:
       </p>
