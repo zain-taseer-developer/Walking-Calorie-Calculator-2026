@@ -10,6 +10,17 @@ export const metadata: Metadata = constructMetadata({
   title,
   description,
   canonicalPath: "/calories-vs-kcal",
+  keywords: [
+    "Kcal vs Calories",
+    "Calories to kcal Converter",
+    "kcal meaning",
+    "calories meaning",
+    "kcal to calories",
+    "calories vs kcal difference",
+    "1 kcal to calories",
+    "kcal to kJ",
+    "calories to kJ",
+  ],
 });
 
 export default function CaloriesVsKcalPage() {
