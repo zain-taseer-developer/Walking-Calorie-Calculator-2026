@@ -141,6 +141,14 @@ export default function WalkingCaloriesBurnedChartPage() {
         </p>
       </div>
 
+      <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300 my-6">
+        For a more personalized estimate, use our{" "}
+        <Link href="/" className="font-bold text-brand-600 underline">
+          Walking Calorie Calculator
+        </Link>
+        . It is a dedicated calculator that lets you enter your exact body weight, walking speed, and duration to estimate the calories you burn while walking.
+      </p>
+
       <AdSlot format="horizontal" slotId="chart-top" />
 
       {/* 30-Minute Chart */}
