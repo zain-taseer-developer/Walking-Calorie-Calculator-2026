@@ -192,55 +192,6 @@ export function ResultsPanel({ result, inputs, unitSystem }: ResultsPanelProps) 
         </div>
       </div>
 
-      {/* "What Does This Equal?" Real-World Food & Fat Equivalents */}
-      <div className="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 space-y-3">
-        <h3 className="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
-          What Does This Calorie Burn Equal?
-        </h3>
-
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-          <div className="p-3 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/60">
-            <span className="text-2xl">🔥</span>
-            <div className="mt-1 text-base font-bold text-slate-900 dark:text-white font-mono">
-              {result.fatGramsBurned} g
-            </div>
-            <div className="text-[11px] text-slate-600 dark:text-slate-400">
-              body fat ({result.fatLbsBurned} lb)
-            </div>
-          </div>
-
-          <div className="p-3 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/60">
-            <span className="text-2xl">🍌</span>
-            <div className="mt-1 text-base font-bold text-slate-900 dark:text-white font-mono">
-              {result.foodEquivalents.bananas}
-            </div>
-            <div className="text-[11px] text-slate-600 dark:text-slate-400">
-              medium bananas (~105 kcal)
-            </div>
-          </div>
-
-          <div className="p-3 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/60">
-            <span className="text-2xl">🍕</span>
-            <div className="mt-1 text-base font-bold text-slate-900 dark:text-white font-mono">
-              {result.foodEquivalents.pizzaSlices}
-            </div>
-            <div className="text-[11px] text-slate-600 dark:text-slate-400">
-              slices of pizza (~285 kcal)
-            </div>
-          </div>
-
-          <div className="p-3 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/60">
-            <span className="text-2xl">🍪</span>
-            <div className="mt-1 text-base font-bold text-slate-900 dark:text-white font-mono">
-              {result.foodEquivalents.cookies}
-            </div>
-            <div className="text-[11px] text-slate-600 dark:text-slate-400">
-              cookies (~150 kcal)
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Speed Comparison Chart */}
       <SpeedComparisonChart
         data={result.speedComparisons}
