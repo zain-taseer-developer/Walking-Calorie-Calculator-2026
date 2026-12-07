@@ -4,7 +4,6 @@ import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { CalculationResult, CalculatorInputs, UnitSystem } from "@/lib/types";
 import { SpeedComparisonChart } from "./SpeedComparisonChart";
-import { WeightLossProjection } from "./WeightLossProjection";
 import {
   Flame,
   Clock,
@@ -308,17 +307,8 @@ export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPan
         unitSystem={unitSystem}
       />
 
-      {/* Bottom Row: Weight-Loss Projections (left) + Actions & Disclaimer (right) */}
-      <div className="flex flex-col lg:flex-row items-stretch gap-4">
-        {/* Weight Loss Projection */}
-        <div className="flex-1 min-w-0">
-          <WeightLossProjection result={result} unitSystem={unitSystem} />
-        </div>
-
-        {/* Actions + Disclaimer Column */}
-        <div className="flex flex-col gap-3 lg:w-auto shrink-0">
-        {/* Actions Bar */}
-        <div className="flex flex-col lg:flex-row lg:flex-nowrap items-stretch lg:items-center justify-between lg:justify-start gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
+      {/* Actions Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -356,16 +346,14 @@ export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPan
           <RotateCcw className="w-3.5 h-3.5" />
           <span>Reset Defaults</span>
         </button>
-        </div>
+      </div>
 
-        {/* Medical disclaimer link */}
-        <div className="text-[11px] text-slate-600 dark:text-slate-400 lg:mt-auto">
-          Walking MET estimates use the 2024 Adult Compendium.{" "}
-          <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
-            Medical Disclaimer
-          </Link>
-        </div>
-        </div>
+      {/* Medical disclaimer link */}
+      <div className="text-center text-[11px] text-slate-600 dark:text-slate-400">
+        Walking MET estimates use the 2024 Adult Compendium.{" "}
+        <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
+          Medical Disclaimer
+        </Link>
       </div>
     </div>
   );
