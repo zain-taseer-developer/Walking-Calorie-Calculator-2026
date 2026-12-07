@@ -316,9 +316,9 @@ export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPan
         </div>
 
         {/* Actions + Disclaimer Column */}
-        <div className="lg:w-64 shrink-0 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 lg:w-auto shrink-0">
         {/* Actions Bar */}
-        <div className="flex flex-wrap items-center justify-between lg:justify-start gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
+        <div className="flex flex-col lg:flex-row lg:flex-nowrap items-stretch lg:items-center justify-between lg:justify-start gap-2 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
         <div className="flex items-center gap-2">
           <button
             type="button"
