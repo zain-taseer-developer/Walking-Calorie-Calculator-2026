@@ -14,6 +14,8 @@ import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
 import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
+import { BlogCard } from "@/components/blog/BlogCard";
+import { getAllPosts } from "@/lib/blog";
 import {
   Flame,
   CheckCircle2,
@@ -24,6 +26,7 @@ import {
   Scale,
   Sparkles,
   ExternalLink,
+  ArrowRight,
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
@@ -57,9 +60,12 @@ export default function HomePage() {
       id: "accuracy",
       label: "Accuracy of Our Walking Calorie Estimates",
     },
+    { id: "latest-guides", label: "Latest Walking & Fitness Guides" },
     { id: "faq", label: "Frequently Asked Questions" },
     { id: "references", label: "Sources, Methodology & Disclaimer" },
   ];
+
+  const latestPosts = getAllPosts().slice(0, 4);
 
   // Precompute 30 min and 60 min walking charts using pure lib/calc
   const weightsLb = [120, 140, 160, 180, 200, 220, 250];
@@ -754,6 +760,40 @@ export default function HomePage() {
           walking activity. Use the results as a helpful fitness reference
           rather than an exact measurement of your personal calorie expenditure.
         </p>
+
+        <section
+          id="latest-guides"
+          className="my-12 scroll-mt-24 rounded-3xl border border-slate-200 bg-gradient-to-br from-brand-50/70 via-white to-slate-50 p-5 dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 sm:p-8"
+        >
+          <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <div className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-brand-100/70 px-3 py-1 text-xs font-semibold text-brand-800 dark:bg-brand-950/80 dark:text-brand-300">
+                <BookOpen className="h-3.5 w-3.5" />
+                <span>Fresh from the blog</span>
+              </div>
+              <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+                Latest Walking &amp; Fitness Guides
+              </h2>
+              <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
+                Practical, evidence-based reads to support your walking and
+                fitness goals.
+              </p>
+            </div>
+            <Link
+              href="/blog"
+              className="inline-flex shrink-0 items-center gap-2 font-semibold text-brand-700 transition-colors hover:text-brand-800 dark:text-brand-400 dark:hover:text-brand-300"
+            >
+              Explore all blogs
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {latestPosts.map((post) => (
+              <BlogCard key={post.frontmatter.slug} post={post} />
+            ))}
+          </div>
+        </section>
 
         {/* Section 9: FAQ Accordion */}
         <div id="faq" className="scroll-mt-24 mt-12">
