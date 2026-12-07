@@ -70,6 +70,7 @@ export function WeightLossProjection({ result, inputs, unitSystem, onReset }: We
   };
 
   return (
+    <>
     <div className="w-full bg-gradient-to-br from-brand-50/70 to-emerald-50/40 dark:from-slate-900/80 dark:to-brand-950/30 rounded-xl p-4 sm:p-5 border border-brand-200/60 dark:border-brand-900/40">
       <div className="flex items-center gap-2 mb-2">
         <div className="p-1.5 rounded-lg bg-brand-700 text-white shadow-xs">
@@ -78,53 +79,6 @@ export function WeightLossProjection({ result, inputs, unitSystem, onReset }: We
         <h3 className="text-sm font-bold text-slate-900 dark:text-white">
           Estimated Monthly Weight-Loss Projections
         </h3>
-      </div>
-
-      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-brand-200/60 dark:border-slate-700 text-xs">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleCopy}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            {copied ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? "Copied!" : "Copy Result"}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={handleShare}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            {shared ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Share2 className="w-3.5 h-3.5" />}
-            <span>{shared ? "Link Copied!" : "Share Link"}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={handlePrint}
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
-          >
-            <Printer className="w-3.5 h-3.5" />
-            <span>Print / PDF</span>
-          </button>
-        </div>
-
-        <button
-          type="button"
-          onClick={onReset}
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
-        >
-          <RotateCcw className="w-3.5 h-3.5" />
-          <span>Reset Defaults</span>
-        </button>
-      </div>
-
-      <div className="text-center text-[11px] text-slate-600 dark:text-slate-400 mb-3">
-        Walking MET estimates use the 2024 Adult Compendium.{" "}
-        <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
-          Medical Disclaimer
-        </Link>
       </div>
 
       <p className="text-xs text-slate-600 dark:text-slate-400 mb-4">
@@ -173,5 +127,53 @@ export function WeightLossProjection({ result, inputs, unitSystem, onReset }: We
         </span>
       </div>
     </div>
+
+    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-2 text-xs dark:border-slate-800">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            {copied ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Copy className="w-3.5 h-3.5" />}
+            <span>{copied ? "Copied!" : "Copy Result"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleShare}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            {shared ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Share2 className="w-3.5 h-3.5" />}
+            <span>{shared ? "Link Copied!" : "Share Link"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handlePrint}
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium transition-colors"
+          >
+            <Printer className="w-3.5 h-3.5" />
+            <span>Print / PDF</span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={onReset}
+          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
+        >
+          <RotateCcw className="w-3.5 h-3.5" />
+          <span>Reset Defaults</span>
+        </button>
+      </div>
+
+    <div className="mt-2 text-center text-[11px] text-slate-600 dark:text-slate-400">
+        Walking MET estimates use the 2024 Adult Compendium.{" "}
+        <Link href="/medical-disclaimer" className="underline hover:text-brand-700">
+          Medical Disclaimer
+        </Link>
+      </div>
+    </>
   );
 }
