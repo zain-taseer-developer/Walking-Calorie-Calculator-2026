@@ -11,6 +11,18 @@ export const metadata: Metadata = {
   title: "Calories Burned Calculator: Calories by Activity & Exercise",
   description:
     "Estimate calories burned during cycling, swimming, running, hiking, jumping rope, rowing, and strength training. Compare exercise MET values and activity levels.",
+  keywords: [
+    "calories burned by activity",
+    "calories burned by exercise",
+    "calories burned cycling",
+    "swimming calories burned",
+    "jumping rope calories burned",
+    "running calories burned",
+    "hiking calories burned",
+    "weight lifting calories burned",
+    "MET calorie calculator",
+    "calories burned per hour by activity",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/calories-burned-calculator`,
   },
