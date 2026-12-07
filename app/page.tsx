@@ -30,15 +30,7 @@ export const metadata: Metadata = constructMetadata({
   description:
     "Calculate calories burned walking with our walking calorie calculator. Track steps, distance, pace, speed, and incline using 2024 Adult Compendium MET data.",
   canonicalPath: "/",
-  keywords: [
-    "walking calorie calculator",
-    "calories burned walking",
-    "steps to calories",
-    "step calorie calculator",
-    "how many calories does 20000 steps burn",
-    "how many calories can i burn walking for an hour",
-    "how many calories does walking 10000 steps burn",
-  ],
+  keywords: ["walking calorie calculator"],
 });
 
 export default function HomePage() {
