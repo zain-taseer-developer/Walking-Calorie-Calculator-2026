@@ -222,6 +222,19 @@ export default function HowLongToWalkMilePage() {
           highlightColumnIndex={4}
         />
 
+        <p>
+          If you want to find out how many miles you have walked based on your
+          step count, use our{" "}
+          <Link
+            href="/steps-to-miles-calculator"
+            className="font-bold text-brand-600 underline"
+          >
+            Steps to Miles Calculator
+          </Link>
+          . Simply enter your steps to estimate the distance in miles and
+          kilometers in seconds.
+        </p>
+
         <h2>What Can Affect Your Walking Time?</h2>
         <p>
           The estimates above assume you maintain a steady speed throughout
@@ -242,17 +255,17 @@ export default function HowLongToWalkMilePage() {
             <strong>Weather:</strong> Heat, rain, wind, and slippery conditions
             may affect your walking speed.
           </li>
-         <li>
-  <strong>Personal pace:</strong> Fitness, fatigue, comfort, and
-  experience can influence how consistently you walk. Use our{" "}
-  <Link
-    href="/walking-pace-calculator"
-    className="font-bold text-brand-600 underline"
-  >
-    Walking Pace Calculator
-  </Link>{" "}
-  to estimate your pace and understand how speed affects your walking time.
-</li>
+          <li>
+            <strong>Personal pace:</strong> Fitness, fatigue, comfort, and
+            experience can influence how consistently you walk. Use our{" "}
+            <Link
+              href="/walking-pace-calculator"
+              className="font-bold text-brand-600 underline"
+            >
+              Walking Pace Calculator
+            </Link>{" "}
+            to estimate your pace and understand how speed affects your walking time.
+          </li>
         </ul>
 
         <h2>Walking vs. Running: 1 Mile Time</h2>

@@ -21,6 +21,7 @@ export const metadata: Metadata = constructMetadata({
     "how many miles should you walk a day",
     "how many steps should i walk a day",
     "steps a day for health",
+    "Recommended Steps Per Day",
   ],
 });
 

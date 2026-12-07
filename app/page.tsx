@@ -26,9 +26,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Walking Calorie Calculator Free â€“ Calories, Steps & Pace",
+  title: "Walking Calorie Calculator: Instant Calories, Steps & Pace",
   description:
-    "Calculate calories burned walking with our walking calorie calculator. Track steps, distance, pace, speed, and incline using 2024 Adult Compendium MET data.",
+    "Calculate calories burned walking with our Free walking calorie calculator. Track steps, distance, pace, speed, and incline using 2024 Adult Compendium MET data.",
   canonicalPath: "/",
   keywords: ["walking calorie calculator"],
 });

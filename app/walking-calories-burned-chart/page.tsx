@@ -22,6 +22,8 @@ export const metadata: Metadata = constructMetadata({
     "calories burned walking by weight",
     "calories burned walking table",
     "walking calorie burn chart",
+    "calories burned walking 30 minutes",
+    "calories burned walking 1 hour",
   ],
 });
 

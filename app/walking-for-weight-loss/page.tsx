@@ -17,9 +17,8 @@ export const metadata: Metadata = constructMetadata({
   canonicalPath: "/walking-for-weight-loss",
   keywords: [
     "can you lose weight by walking",
-    "how many steps to lose weight",
-    "how many steps should i walk to lose weight",
-    "how many steps to lose a pound",
+    "Walking for Weight Loss",
+    "How Much Should You Walk a Day to Lose Weight?",
     "walking for weight loss",
   ],
 });
