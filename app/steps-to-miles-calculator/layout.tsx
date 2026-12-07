@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   },
   description:
     "Convert steps to miles & km instantly. Free calculator adjusts for your height and stride. Includes charts for 1,000 to 30,000 steps.",
+  keywords: [
+    "steps to miles",
+    "miles to steps",
+    "steps to km",
+    "km to steps",
+    "steps to miles chart",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/steps-to-miles-calculator`,
   },
