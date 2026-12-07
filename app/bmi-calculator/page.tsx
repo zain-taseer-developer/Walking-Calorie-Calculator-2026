@@ -15,6 +15,22 @@ const pageDescription =
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
+  keywords: [
+    "BMI Calculator",
+    "FFMI Calculator",
+    "body mass index calculator",
+    "BMI calculation",
+    "healthy weight calculator",
+    "BMI chart for adults",
+    "BMI calculator for men",
+    "BMI calculator for women",
+    "BMI by age",
+    "BMI formula",
+    "fat-free mass index",
+    "body fat percentage calculator",
+    "FFMI calculation",
+    "BMI vs FFMI",
+  ],
   alternates: {
     canonical: `${siteConfig.CANONICAL_URL}/bmi-calculator`,
   },
