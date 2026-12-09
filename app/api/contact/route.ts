@@ -1,6 +1,3 @@
-import { siteConfig } from "@/site.config";
-import nodemailer from "nodemailer";
-
 const MAX_REQUEST_SIZE = 12_000;
 const MAX_NAME_LENGTH = 120;
 const MAX_SUBJECT_LENGTH = 180;
@@ -56,37 +53,39 @@ export async function POST(request: Request) {
     return errorResponse("Please check the form fields and try again.", 400);
   }
 
-  const host = process.env.SMTP_HOST;
-  const port = Number(process.env.SMTP_PORT);
-  const user = process.env.SMTP_USER;
-  const password = process.env.SMTP_PASSWORD;
-  const from = process.env.SMTP_FROM;
-  const to = process.env.CONTACT_EMAIL;
-  if (!host || !Number.isInteger(port) || port < 1 || port > 65_535 || !user || !password || !from || !to) {
-    console.error("Contact form email delivery is unavailable: SMTP settings are incomplete.");
+  const accessKey = process.env.WEB3FORMS_ACCESS_KEY;
+  if (!accessKey) {
+    console.error("Contact form email delivery is unavailable: Web3Forms access key is missing.");
     return errorResponse("Message sending is not configured yet. Please email us directly.", 503);
   }
 
   try {
-    const transporter = nodemailer.createTransport({
-      host,
-      port,
-      secure: port === 465,
-      requireTLS: port !== 465,
-      auth: { user, pass: password },
-      connectionTimeout: 10_000,
-      greetingTimeout: 10_000,
-      socketTimeout: 10_000,
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        access_key: accessKey,
+        name,
+        email,
+        subject,
+        message,
+        replyto: email,
+      }),
     });
-    await transporter.sendMail({
-      from: { name: `${siteConfig.SITE_NAME} Contact Form`, address: from },
-      to,
-      replyTo: { name, address: email },
-      subject,
-      text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
-    });
+
+    const result: unknown = await response.json();
+    if (
+      !response.ok ||
+      typeof result !== "object" ||
+      result === null ||
+      !("success" in result) ||
+      result.success !== true
+    ) {
+      console.error("Contact form email delivery through Web3Forms failed.", result);
+      return errorResponse("We could not send your message right now. Please try again later.", 502);
+    }
   } catch (error) {
-    console.error("Contact form email delivery through SMTP failed.", error);
+    console.error("Contact form email delivery through Web3Forms failed.", error);
     return errorResponse("We could not send your message right now. Please try again later.", 502);
   }
 
