@@ -121,36 +121,62 @@ export default function ContactPage() {
       return;
     }
 
+    const name = formData.name.trim();
+    const email = formData.email.trim();
+    const subject = formData.subject.trim();
+    const message = formData.message.trim();
+    const botcheck = new FormData(e.currentTarget).get("botcheck");
+    if (
+      name.length > 120 ||
+      email.length > 254 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+      !subject ||
+      subject.length > 180 ||
+      !message ||
+      message.length > 5_000 ||
+      (typeof botcheck === "string" && botcheck.trim())
+    ) {
+      setError("Please check the form fields and try again.");
+      return;
+    }
+
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey) {
+      setError("Message sending is not configured yet. Please email us directly.");
+      return;
+    }
+
     setError("");
     setIsSubmitting(true);
 
-    const formElement = e.currentTarget;
-    const botcheck = new FormData(formElement).get("botcheck");
-
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, botcheck }),
+        body: JSON.stringify({
+          access_key: accessKey,
+          name,
+          email,
+          subject,
+          message,
+          replyto: email,
+          botcheck,
+        }),
       });
       const result: unknown = await response.json();
-      const message =
-        typeof result === "object" && result !== null && "error" in result &&
-        typeof result.error === "string"
-          ? result.error
-          : "Unable to send your message. Please try again.";
-
-      if (!response.ok) {
-        throw new Error(message);
+      if (
+        !response.ok ||
+        typeof result !== "object" ||
+        result === null ||
+        !("success" in result) ||
+        result.success !== true
+      ) {
+        throw new Error("We could not send your message right now. Please try again later.");
       }
 
       setSubmitted(true);
-    } catch (submitError) {
-      setError(
-        submitError instanceof Error
-          ? submitError.message
-          : "Unable to send your message. Please try again."
-      );
+    } catch {
+      setError("We could not send your message right now. Please try again later.");
     } finally {
       setIsSubmitting(false);
     }
