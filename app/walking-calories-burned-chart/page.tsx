@@ -321,38 +321,6 @@ export default function WalkingCaloriesBurnedChartPage() {
       </div>
 
       <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
-        <h2>Gross vs. Net Calories in This Chart</h2>
-        <p>
-          All values in the tables above are gross calories, which include the
-          energy your body would burn at rest anyway. To estimate the extra
-          (net) calories burned specifically by walking, multiply a chart
-          value by the factor for your speed:
-        </p>
-      </div>
-
-      <DataTable
-        headers={[
-          "Speed",
-          "2.0 mph",
-          "2.5 mph",
-          "3.0 mph",
-          "3.5 mph",
-          "4.0 mph",
-          "4.5 mph",
-        ]}
-        rows={[
-          ["Net factor", "0.64", "0.67", "0.74", "0.79", "0.82", "0.86"],
-        ]}
-        highlightColumnIndex={4}
-      />
-
-      <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
-        <p>
-          Example: a 155 lb person walking for 30 minutes at 3.5 mph burns
-          169 calories gross, or about 134 calories net (169 x 0.79). Our
-          walking calorie calculator can show net calories with its Show Net
-          Calories toggle.
-        </p>
 
         <h2>Calories Burned Walking One Mile</h2>
         <p>
