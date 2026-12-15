@@ -284,7 +284,9 @@ export default function HomePage() {
           </div>
 
           {/* Above-The-Fold Interactive Flagship Calculator */}
-          <WalkingCalculator />
+          <div className="mx-auto max-w-6xl">
+            <WalkingCalculator />
+          </div>
 
           {/* Below-Calculator Ad Slot */}
           <AdSlot
