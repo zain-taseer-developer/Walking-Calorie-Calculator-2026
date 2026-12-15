@@ -58,7 +58,7 @@ export function RecentBlogsSection({
       id="latest-guides"
       className={
         articleLayout
-          ? "my-4 w-full"
+          ? "mx-auto my-4 w-full max-w-3xl"
           : "mx-auto my-6 w-full max-w-5xl px-4 sm:px-6 lg:px-8"
       }
       aria-labelledby="latest-guides-heading"
