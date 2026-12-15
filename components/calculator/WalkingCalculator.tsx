@@ -1,36 +1,25 @@
 "use client";
 
-import React, { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo } from "react";
 import {
   CalculationMode,
   CalculatorInputs,
-  TerrainType,
   UnitSystem,
 } from "@/lib/types";
-import {
-  calculateWalkingCalories,
-  TERRAIN_OPTIONS,
-  SPEED_PRESETS,
-} from "@/lib/calc";
+import { calculateWalkingCalories } from "@/lib/calc";
 import { detectDefaultUnitSystem, kgToLbs, lbsToKg, cmToFtIn, ftInToCm } from "@/lib/format";
 import { SpeedSlider } from "./SpeedSlider";
 import { ResultsPanel } from "./ResultsPanel";
 import { WeightLossProjection } from "./WeightLossProjection";
 import { NumericInput } from "./NumericInput";
-import Image from "next/image";
 import {
   Clock,
   Compass,
   Footprints,
   Mountain,
-  Sliders,
-  ChevronDown,
-  ChevronUp,
 } from "lucide-react";
 
 export function WalkingCalculator() {
-  const [showAdvanced, setShowAdvanced] = useState(false);
-
   // Default Inputs
   const [inputs, setInputs] = useState<CalculatorInputs>({
     unitSystem: "imperial",
@@ -207,18 +196,6 @@ export function WalkingCalculator() {
             </button>
           </div>
 
-          {/* Gross vs Net Switch */}
-          <label className="flex items-center gap-2 cursor-pointer self-start sm:self-auto text-xs font-medium text-slate-700 dark:text-slate-300">
-            <input
-              type="checkbox"
-              checked={inputs.showNetCalories}
-              onChange={(e) => {
-                setInputs({ ...inputs, showNetCalories: e.target.checked });
-              }}
-              className="w-4 h-4 rounded text-brand-700 focus:ring-brand-500 border-slate-300 dark:border-slate-700"
-            />
-            <span>Show Net Calories (Exclude Resting Burn)</span>
-          </label>
         </div>
 
         {/* 4 Mode Tabs */}
@@ -235,7 +212,7 @@ export function WalkingCalculator() {
             }`}
           >
             <Clock className="w-4 h-4" />
-            <span>Time + Speed</span>
+            <span>Time</span>
           </button>
 
           <button
@@ -250,7 +227,7 @@ export function WalkingCalculator() {
             }`}
           >
             <Compass className="w-4 h-4" />
-            <span>Distance + Time</span>
+            <span>Distance</span>
           </button>
 
           <button
@@ -689,81 +666,6 @@ export function WalkingCalculator() {
               </div>
             </>
           )}
-
-          {/* Advanced / Optional Fields Toggle */}
-          <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
-            <button
-              type="button"
-              onClick={() => setShowAdvanced(!showAdvanced)}
-              className="flex items-center justify-between w-full text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-brand-700 dark:hover:text-brand-400 py-1"
-            >
-              <span className="flex items-center gap-1.5">
-                <Sliders className="w-3.5 h-3.5" />
-                Advanced Factors: Terrain, Backpack Load, Stride
-              </span>
-              {showAdvanced ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-            </button>
-
-            {showAdvanced && (
-              <div className="mt-3 space-y-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 animate-in fade-in-50">
-                {/* Terrain selector */}
-                <div>
-                  <label htmlFor="terrain-select" className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1">
-                    Walking Surface / Terrain
-                  </label>
-                  <select
-                    id="terrain-select"
-                    value={inputs.terrain}
-                    onChange={(e) => {
-                      setInputs({ ...inputs, terrain: e.target.value as TerrainType });
-                    }}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500"
-                  >
-                    {TERRAIN_OPTIONS.map((opt) => (
-                      <option key={opt.id} value={opt.id}>
-                        {opt.label} ({opt.multiplier}x burn)
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                {/* Backpack / rucking weight */}
-                <div>
-                  <label htmlFor="backpack-weight-input" className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1">
-                    Carried Backpack / Ruck Weight ({isImperial ? "lbs" : "kg"})
-                  </label>
-                  <NumericInput
-                    id="backpack-weight-input"
-                    inputMode="decimal"
-                    min={0}
-                    max={100}
-                    step={1}
-                    value={isImperial ? inputs.backpackWeightLbs : inputs.backpackWeightKg}
-                    onChange={(val) => {
-                      if (isImperial) {
-                        setInputs({
-                          ...inputs,
-                          backpackWeightLbs: val,
-                          backpackWeightKg: lbsToKg(val),
-                        });
-                      } else {
-                        setInputs({
-                          ...inputs,
-                          backpackWeightKg: val,
-                          backpackWeightLbs: kgToLbs(val),
-                        });
-                      }
-                    }}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-mono"
-                    placeholder="0"
-                  />
-                  <span className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5 block">
-                    Carrying a loaded backpack increases aerobic demand proportionally.
-                  </span>
-                </div>
-              </div>
-            )}
-          </div>
 
           <section
             aria-label="Live walking calculation summary and illustration"

@@ -206,7 +206,9 @@ export function calculateWalkingCalories(inputs: CalculatorInputs): CalculationR
   let isAcsmFormula = false;
   let isInclineEstimate = false;
 
-  const incline = Math.max(0, inputs.inclinePercent || 0);
+  const incline = inputs.mode === "treadmill"
+    ? Math.max(0, inputs.inclinePercent || 0)
+    : 0;
   const terrainConfig = TERRAIN_OPTIONS.find((t) => t.id === inputs.terrain) || TERRAIN_OPTIONS[0];
 
   if (incline > 0) {

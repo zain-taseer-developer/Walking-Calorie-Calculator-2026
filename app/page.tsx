@@ -278,11 +278,10 @@ export default function HomePage() {
 
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               Calculate calories burned while walking based on your body weight,
-              height, walking duration, speed, distance, or steps. Choose your
-              preferred calculation method, adjust treadmill incline and other
-              activity settings, and get estimates for calories burned,
-              distance, steps, and walking pace, along with weight-loss
-              projections.
+              height, walking duration, speed, distance, or steps. Choose
+              Time, Distance, Steps, or Treadmill / Incline to get estimates
+              for calories burned, distance, steps, and walking pace, along
+              with weight-loss projections.
             </p>
           </div>
 
@@ -643,8 +642,7 @@ export default function HomePage() {
           </div>
 
           <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-            Our calculator lets you switch between gross and net estimates using
-            the <strong>Show Net Calories</strong> toggle. When comparing
+            This homepage calculator displays gross calories. When comparing
             results with fitness trackers or using exercise calories in your
             daily calorie budget, check whether the reported value represents
             total or active calories.
@@ -730,9 +728,9 @@ export default function HomePage() {
           measurements of your personal metabolism. People with the same body
           weight and walking speed may burn different amounts of energy because
           of differences in body composition, fitness level, walking mechanics,
-          and metabolic efficiency. Terrain, carried weight, and stride length
-          can also influence the result, depending on the selected calculation
-          method and settings.
+          and metabolic efficiency. This homepage calculator uses level pavement
+          and no carried load; step-based estimates derive stride length from
+          your entered height.
         </p>
 
         <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -823,9 +821,9 @@ export default function HomePage() {
               Adult Compendium, with speed interpolation between listed
               reference points. Eligible treadmill incline estimates use the
               ACSM walking equation. Distance and step estimates are based on
-              entered activity details and estimated or custom stride length.
-              Terrain and carried load are incorporated where supported by the
-              selected calculation method.
+              entered activity details and a stride length estimated from your
+              height. The homepage calculator uses level pavement and assumes no
+              carried load.
             </p>
           </div>
 

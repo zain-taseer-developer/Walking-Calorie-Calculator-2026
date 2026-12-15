@@ -151,6 +151,39 @@ describe("Walking Calorie Calculator Core Logic", () => {
     expect(result.grossCalories).toBeLessThan(250);
   });
 
+  it("ignores incline outside treadmill mode", () => {
+    const baseInputs: CalculatorInputs = {
+      unitSystem: "metric",
+      mode: "time-speed",
+      weightKg: 70,
+      weightLbs: 154.3,
+      heightCm: 175,
+      heightFt: 5,
+      heightIn: 9,
+      durationHours: 1,
+      durationMinutes: 0,
+      speedMph: 3.5,
+      speedKmh: 5.63,
+      distanceMiles: 3.5,
+      distanceKm: 5.63,
+      steps: 7000,
+      inclinePercent: 10,
+      terrain: "pavement",
+      backpackWeightKg: 0,
+      backpackWeightLbs: 0,
+      showNetCalories: false,
+    };
+
+    const flatResult = calculateWalkingCalories({
+      ...baseInputs,
+      inclinePercent: 0,
+    });
+    const hiddenInclineResult = calculateWalkingCalories(baseInputs);
+
+    expect(hiddenInclineResult.grossCalories).toBe(flatResult.grossCalories);
+    expect(hiddenInclineResult.isAcsmFormula).toBe(false);
+  });
+
   it("computes distance from steps using anthropometric stride", () => {
     const heightCm = 175;
     const stride = estimateStrideLength(heightCm);
