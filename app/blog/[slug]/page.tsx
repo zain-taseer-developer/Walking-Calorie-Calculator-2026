@@ -238,9 +238,9 @@ export default async function BlogPostPage({ params }: Props) {
                 <FAQSection faqs={post.frontmatter.faq} />
               </div>
             )}
-          </div>
 
-          <RecentBlogsSection posts={recentPosts} articleLayout />
+            <RecentBlogsSection posts={recentPosts} articleLayout />
+          </div>
 
           <div className="max-w-3xl">
             {/* Mid-Article Ad Slot */}
