@@ -43,10 +43,10 @@ export function SpeedSlider({
   return (
     <div className="space-y-3">
       <div className="flex items-center justify-between">
-        <label htmlFor="speed-slider" className="text-sm font-medium text-slate-700 dark:text-slate-300">
+        <label htmlFor="speed-slider" className="text-sm sm:text-base font-medium text-slate-700 dark:text-slate-300">
           Walking Speed
         </label>
-        <span className="text-base font-bold text-brand-700 dark:text-brand-400 font-mono">
+        <span className="text-base sm:text-lg font-bold text-brand-700 dark:text-brand-400 font-mono">
           {currentSpeed.toFixed(1)} {unitSystem === "imperial" ? "mph" : "km/h"}
         </span>
       </div>
@@ -82,7 +82,7 @@ export function SpeedSlider({
               key={preset.id}
               type="button"
               onClick={() => handlePresetClick(preset)}
-              className={`px-2 py-1.5 rounded-lg text-xs font-medium transition-all text-center flex flex-col items-center justify-center border ${
+              className={`px-2 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-all text-center flex flex-col items-center justify-center border ${
                 isSelected
                   ? "bg-brand-700 border-brand-600 text-white shadow-sm ring-2 ring-brand-500/20"
                   : "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700/60"

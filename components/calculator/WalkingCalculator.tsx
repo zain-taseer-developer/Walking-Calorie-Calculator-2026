@@ -175,7 +175,7 @@ export function WalkingCalculator() {
             <button
               type="button"
               onClick={() => handleUnitToggle("imperial")}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+              className={`px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
                 isImperial
                   ? "bg-white dark:bg-slate-900 text-brand-700 dark:text-brand-300 shadow-xs"
                   : "text-slate-600 dark:text-slate-400 hover:text-slate-900"
@@ -186,7 +186,7 @@ export function WalkingCalculator() {
             <button
               type="button"
               onClick={() => handleUnitToggle("metric")}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+              className={`px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
                 !isImperial
                   ? "bg-white dark:bg-slate-900 text-brand-700 dark:text-brand-300 shadow-xs"
                   : "text-slate-600 dark:text-slate-400 hover:text-slate-900"
@@ -205,7 +205,7 @@ export function WalkingCalculator() {
             onClick={() => {
               setInputs({ ...inputs, mode: "time-speed" });
             }}
-            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${
+            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm lg:text-base font-semibold transition-all border ${
               inputs.mode === "time-speed"
                 ? "bg-brand-700 border-brand-600 text-white shadow-md shadow-brand-600/20"
                 : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700"
@@ -220,7 +220,7 @@ export function WalkingCalculator() {
             onClick={() => {
               setInputs({ ...inputs, mode: "distance-time" });
             }}
-            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${
+            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm lg:text-base font-semibold transition-all border ${
               inputs.mode === "distance-time"
                 ? "bg-brand-700 border-brand-600 text-white shadow-md shadow-brand-600/20"
                 : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700"
@@ -235,7 +235,7 @@ export function WalkingCalculator() {
             onClick={() => {
               setInputs({ ...inputs, mode: "steps" });
             }}
-            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${
+            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm lg:text-base font-semibold transition-all border ${
               inputs.mode === "steps"
                 ? "bg-brand-700 border-brand-600 text-white shadow-md shadow-brand-600/20"
                 : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700"
@@ -250,7 +250,7 @@ export function WalkingCalculator() {
             onClick={() => {
               setInputs({ ...inputs, mode: "treadmill" });
             }}
-            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${
+            className={`flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs sm:text-sm lg:text-base font-semibold transition-all border ${
               inputs.mode === "treadmill"
                 ? "bg-brand-700 border-brand-600 text-white shadow-md shadow-brand-600/20"
                 : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700"
@@ -270,7 +270,7 @@ export function WalkingCalculator() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {/* Weight Input */}
             <div>
-              <label htmlFor="user-weight" className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+              <label htmlFor="user-weight" className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                 Body Weight ({isImperial ? "lbs" : "kg"})
               </label>
               <div className="relative rounded-xl shadow-xs">
@@ -296,9 +296,9 @@ export function WalkingCalculator() {
                       });
                     }
                   }}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
                 />
-                <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
+                <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
                   {isImperial ? "lbs" : "kg"}
                 </span>
               </div>
@@ -306,7 +306,7 @@ export function WalkingCalculator() {
 
             {/* Height (for accurate stride length calculation) */}
             <div>
-              <label htmlFor={isImperial ? "user-height-ft" : "user-height"} className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+              <label htmlFor={isImperial ? "user-height-ft" : "user-height"} className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                 Height ({isImperial ? "ft / in" : "cm"})
               </label>
               {isImperial ? (
@@ -327,9 +327,9 @@ export function WalkingCalculator() {
                           heightCm: ftInToCm(ft, inputs.heightIn),
                         });
                       }}
-                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">ft</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">ft</span>
                   </div>
                   <div className="relative">
                     <NumericInput
@@ -347,9 +347,9 @@ export function WalkingCalculator() {
                           heightCm: ftInToCm(inputs.heightFt, inch),
                         });
                       }}
-                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">in</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">in</span>
                   </div>
                 </div>
               ) : (
@@ -370,9 +370,9 @@ export function WalkingCalculator() {
                         heightIn: inch,
                       });
                     }}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                   />
-                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
+                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
                     cm
                   </span>
                 </div>
@@ -385,7 +385,7 @@ export function WalkingCalculator() {
             <>
               {/* Duration Inputs */}
               <div>
-                <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                   Walking Duration
                 </label>
                 <div className="grid grid-cols-2 gap-3">
@@ -404,9 +404,9 @@ export function WalkingCalculator() {
                           durationHours: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
                   </div>
                   <div className="relative">
                     <NumericInput
@@ -423,9 +423,9 @@ export function WalkingCalculator() {
                           durationMinutes: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
                   </div>
                 </div>
               </div>
@@ -447,10 +447,10 @@ export function WalkingCalculator() {
               {inputs.mode === "treadmill" && (
                 <div className="p-4 rounded-xl bg-amber-700/10 border border-amber-500/20 space-y-2">
                   <div className="flex items-center justify-between">
-                    <label htmlFor="treadmill-incline" className="text-xs font-semibold text-slate-800 dark:text-slate-200 uppercase tracking-wider">
+                    <label htmlFor="treadmill-incline" className="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200 uppercase tracking-wider">
                       Treadmill Incline (%)
                     </label>
-                    <span className="text-base font-bold text-amber-700 dark:text-amber-400 font-mono">
+                    <span className="text-base sm:text-lg font-bold text-amber-700 dark:text-amber-400 font-mono">
                       {inputs.inclinePercent}%
                     </span>
                   </div>
@@ -469,7 +469,7 @@ export function WalkingCalculator() {
                     }}
                     className="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-amber-600"
                   />
-                  <div className="flex justify-between text-[11px] text-slate-600 dark:text-slate-400">
+                  <div className="flex justify-between text-[11px] sm:text-xs text-slate-600 dark:text-slate-400">
                     <span>0% (Flat)</span>
                     <span>5% (Moderate Hill)</span>
                     <span>12% (12-3-30 Workout)</span>
@@ -485,7 +485,7 @@ export function WalkingCalculator() {
             <>
               {/* Distance Input */}
               <div>
-                <label htmlFor="distance-input" className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label htmlFor="distance-input" className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                   Distance Walked ({isImperial ? "miles" : "km"})
                 </label>
                 <div className="relative rounded-xl shadow-xs">
@@ -511,9 +511,9 @@ export function WalkingCalculator() {
                         });
                       }
                     }}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                   />
-                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
+                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
                     {isImperial ? "miles" : "km"}
                   </span>
                 </div>
@@ -521,7 +521,7 @@ export function WalkingCalculator() {
 
               {/* Duration Inputs */}
               <div>
-                <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                   Time Taken
                 </label>
                 <div className="grid grid-cols-2 gap-3">
@@ -540,9 +540,9 @@ export function WalkingCalculator() {
                           durationHours: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
                   </div>
                   <div className="relative">
                     <NumericInput
@@ -559,9 +559,9 @@ export function WalkingCalculator() {
                           durationMinutes: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
                   </div>
                 </div>
               </div>
@@ -573,7 +573,7 @@ export function WalkingCalculator() {
             <>
               {/* Steps Input */}
               <div>
-                <label htmlFor="step-count-input" className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label htmlFor="step-count-input" className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                   Total Steps (Pedometer / Apple Watch)
                 </label>
                 <div className="relative rounded-xl shadow-xs">
@@ -590,9 +590,9 @@ export function WalkingCalculator() {
                         steps: Math.max(0, val),
                       });
                     }}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                   />
-                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
+                  <span className="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 pointer-events-none">
                     steps
                   </span>
                 </div>
@@ -607,7 +607,7 @@ export function WalkingCalculator() {
                     onClick={() => {
                       setInputs({ ...inputs, steps: count });
                     }}
-                    className={`px-2 py-1.5 rounded-lg text-xs font-medium border text-center transition-colors ${
+                    className={`px-2 py-1.5 rounded-lg text-xs sm:text-sm font-medium border text-center transition-colors ${
                       inputs.steps === count
                         ? "bg-brand-50 dark:bg-brand-950/60 border-brand-600 text-brand-700 dark:text-brand-300 font-bold"
                         : "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50"
@@ -620,7 +620,7 @@ export function WalkingCalculator() {
 
               {/* Optional Custom Duration */}
               <div>
-                <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
                   Optional Time Spent (Leave 0 for standard brisk estimate)
                 </label>
                 <div className="grid grid-cols-2 gap-3">
@@ -639,9 +639,9 @@ export function WalkingCalculator() {
                           durationHours: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">hours</span>
                   </div>
                   <div className="relative">
                     <NumericInput
@@ -658,9 +658,9 @@ export function WalkingCalculator() {
                           durationMinutes: Math.max(0, val),
                         });
                       }}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base focus:ring-2 focus:ring-brand-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-mono text-base sm:text-lg focus:ring-2 focus:ring-brand-500"
                     />
-                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
+                    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 pointer-events-none">minutes</span>
                   </div>
                 </div>
               </div>
@@ -674,18 +674,18 @@ export function WalkingCalculator() {
             <div className="p-4 sm:p-5">
             <div className="flex items-center justify-between gap-3">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-wider text-orange-700 dark:text-orange-300">
+                <p className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-orange-700 dark:text-orange-300">
                   Live walking estimate
                 </p>
-                <h2 className="mt-1 text-lg font-extrabold text-slate-900 dark:text-white">
+                <h2 className="mt-1 text-lg sm:text-xl lg:text-2xl font-extrabold text-slate-900 dark:text-white">
                   Your Walking Calculation
                 </h2>
               </div>
               <p className="shrink-0 text-right">
-                <span className="block text-2xl font-black tabular-nums text-orange-700 dark:text-orange-400">
+                <span className="block text-2xl sm:text-3xl lg:text-4xl font-black tabular-nums text-orange-700 dark:text-orange-400">
                   {result.caloriesToDisplay.toLocaleString()}
                 </span>
-                <span className="text-xs font-bold text-slate-600 dark:text-slate-300">
+                <span className="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300">
                   {inputs.showNetCalories ? "net kcal" : "gross kcal"}
                 </span>
               </p>
@@ -694,82 +694,82 @@ export function WalkingCalculator() {
             <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Duration:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Duration:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {result.durationTotalMinutes >= 60
                       ? `${Math.floor(result.durationTotalMinutes / 60)} hr ${Math.round(result.durationTotalMinutes % 60)} min`
                       : `${Math.round(result.durationTotalMinutes)} min`}
                   </p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Total time spent on your walking session.
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Speed:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Speed:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {inputs.unitSystem === "imperial" ? `${result.speedMph} mph` : `${result.speedKmh} km/h`}
                   </p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   How fast you are walking per hour.
                 </p>
               </div>
               {inputs.inclinePercent > 0 && (
                 <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Incline:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">{inputs.inclinePercent}%</p>
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Incline:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">{inputs.inclinePercent}%</p>
                 </div>
               )}
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Distance:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Distance:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {inputs.unitSystem === "imperial" ? `${result.distanceMiles} mi` : `${result.distanceKm} km`}
                   </p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Estimated total distance covered during your walk.
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Estimated steps:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">~{result.steps.toLocaleString()}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Estimated steps:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">~{result.steps.toLocaleString()}</p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Approximate steps taken based on your walking distance and stride length.
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Intensity:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">{result.met} MET</p>
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Intensity:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">{result.met} MET</p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Shows the energy demand of your walking activity compared to rest.
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Body weight:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Body weight:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {inputs.unitSystem === "imperial" ? `${inputs.weightLbs} lbs` : `${inputs.weightKg} kg`}
                   </p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Your entered weight used for calorie calculations.
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-700 dark:bg-slate-800/80">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">Pace:</p>
-                  <p className="text-right text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400">Pace:</p>
+                  <p className="text-right text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {inputs.unitSystem === "imperial" ? result.paceFormattedMile : result.paceFormattedKm}
                   </p>
                 </div>
-                <p className="border-t border-slate-100 pt-1.5 text-[10px] leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
+                <p className="border-t border-slate-100 pt-1.5 text-[10px] sm:text-xs leading-snug text-slate-500 dark:border-slate-700/70 dark:text-slate-400">
                   Time needed to walk one kilometer at your current speed.
                 </p>
               </div>

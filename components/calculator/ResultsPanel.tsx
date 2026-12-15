@@ -121,24 +121,24 @@ export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPan
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 relative z-10">
           {/* Main animated number & status */}
           <div className="text-center sm:text-left space-y-1">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-xs text-teal-50 text-xs font-medium">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-xs text-teal-50 text-xs sm:text-sm font-medium">
               <Flame className="w-3.5 h-3.5 text-amber-300" />
               <span>{inputs.showNetCalories ? "Net Calorie Burn" : "Total Calories Burned"}</span>
             </div>
             
             <div className="flex items-baseline justify-center sm:justify-start gap-2 pt-1">
               <span
-                className="text-5xl sm:text-6xl font-black tracking-tight font-mono"
+                className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight font-mono"
                 aria-live="polite"
               >
                 {animatedCal.toLocaleString()}
               </span>
-              <span className="text-xl sm:text-2xl font-bold text-white">
+              <span className="text-xl sm:text-2xl lg:text-3xl font-bold text-white">
                 kcal
               </span>
             </div>
 
-            <p className="text-xs text-white/90 pt-1">
+            <p className="text-xs sm:text-sm text-white/90 pt-1">
               {inputs.showNetCalories
                 ? "Excludes baseline resting metabolic burn (pure exercise expenditure)."
                 : "Includes basal metabolic rate + active walking energy expenditure."}
@@ -190,56 +190,56 @@ export function ResultsPanel({ result, inputs, unitSystem, onReset }: ResultsPan
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         {/* Metric 1: Rate (kcal/min) */}
         <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-          <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
             <Activity className="w-3.5 h-3.5 text-brand-700 dark:text-brand-400" />
             <span>Burn Rate</span>
           </div>
-          <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white font-mono">
+          <div className="mt-1 text-base sm:text-lg font-bold text-slate-900 dark:text-white font-mono">
             {result.caloriesPerMinute} <span className="text-xs font-normal text-slate-600 dark:text-slate-400">kcal/min</span>
           </div>
-          <div className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
+          <div className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mt-0.5">
             {unitSystem === "imperial" ? `~${result.caloriesPerMile} /mi` : `~${result.caloriesPerKm} /km`}
           </div>
         </div>
 
         {/* Metric 2: Distance */}
         <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-          <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
             <Navigation className="w-3.5 h-3.5 text-brand-700 dark:text-brand-400" />
             <span>Distance</span>
           </div>
-          <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white font-mono">
+          <div className="mt-1 text-base sm:text-lg font-bold text-slate-900 dark:text-white font-mono">
             {unitSystem === "imperial" ? `${result.distanceMiles} mi` : `${result.distanceKm} km`}
           </div>
-          <div className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
+          <div className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mt-0.5">
             {unitSystem === "imperial" ? `${result.distanceKm} km` : `${result.distanceMiles} mi`}
           </div>
         </div>
 
         {/* Metric 3: Steps */}
         <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-          <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
             <Footprints className="w-3.5 h-3.5 text-brand-700 dark:text-brand-400" />
             <span>Steps</span>
           </div>
-          <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white font-mono">
+          <div className="mt-1 text-base sm:text-lg font-bold text-slate-900 dark:text-white font-mono">
             ~{result.steps.toLocaleString()}
           </div>
-          <div className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
+          <div className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mt-0.5">
             {unitSystem === "imperial" ? `${result.stepsPerMile} steps/mi` : `${result.stepsPerKm} steps/km`}
           </div>
         </div>
 
         {/* Metric 4: Pace */}
         <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-          <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
             <Clock className="w-3.5 h-3.5 text-brand-700 dark:text-brand-400" />
             <span>Average Pace</span>
           </div>
-          <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white font-mono">
+          <div className="mt-1 text-base sm:text-lg font-bold text-slate-900 dark:text-white font-mono">
             {unitSystem === "imperial" ? result.paceFormattedMile : result.paceFormattedKm}
           </div>
-          <div className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
+          <div className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 mt-0.5">
             {unitSystem === "imperial" ? result.paceFormattedKm : result.paceFormattedMile}
           </div>
         </div>
