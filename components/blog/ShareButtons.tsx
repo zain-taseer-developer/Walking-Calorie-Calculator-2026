@@ -30,7 +30,7 @@ export function ShareButtons({ title, slug }: { title: string; slug: string }) {
   };
 
   return (
-    <div className="not-prose flex items-center gap-2 py-3 border-y border-slate-200 dark:border-slate-800 text-xs">
+    <div className="not-prose flex flex-wrap items-center justify-center gap-2 py-3 border-y border-slate-200 dark:border-slate-800 text-xs">
       <span className="font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5 mr-1">
         <Share2 className="w-3.5 h-3.5" />
         <span>Share:</span>
