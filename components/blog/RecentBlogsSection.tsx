@@ -4,7 +4,7 @@ import { getAllPosts } from "@/lib/blog";
 import { BlogCard } from "./BlogCard";
 
 export function RecentBlogsSection() {
-  const latestPosts = getAllPosts().slice(0, 4);
+  const latestPosts = getAllPosts().slice(0, 3);
 
   return (
     <section
@@ -36,7 +36,7 @@ export function RecentBlogsSection() {
         </div>
 
         <div className="overflow-x-auto pb-2">
-          <div className="grid min-w-[1120px] grid-cols-4 gap-3">
+          <div className="grid min-w-[840px] grid-cols-3 gap-3">
             {latestPosts.map((post) => (
               <BlogCard key={post.frontmatter.slug} post={post} compact />
             ))}
