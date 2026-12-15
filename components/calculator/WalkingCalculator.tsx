@@ -11,6 +11,7 @@ import { detectDefaultUnitSystem, kgToLbs, lbsToKg, cmToFtIn, ftInToCm } from "@
 import { SpeedSlider } from "./SpeedSlider";
 import { ResultsPanel } from "./ResultsPanel";
 import { NumericInput } from "./NumericInput";
+import { AuthorBox } from "@/components/content/AuthorBox";
 import {
   Clock,
   Compass,
@@ -788,6 +789,9 @@ export function WalkingCalculator() {
         </div>
       </div>
 
+      <div className="px-5 sm:px-7 pb-5 sm:pb-7">
+        <AuthorBox updatedAt="November 2026" />
+      </div>
     </div>
     </>
   );
