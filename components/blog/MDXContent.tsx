@@ -9,8 +9,19 @@ import { AdSlot } from "@/components/ads/AdSlot";
 import { HomeWalkTracker } from "@/components/calculator/HomeWalkTracker";
 import { SubwayCalorieCalculator } from "@/components/calculator/SubwayCalorieCalculator";
 import { BrandMenuTable } from "@/components/content/BrandMenuTable";
+import { AuthorBox } from "@/components/content/AuthorBox";
 
-export function MDXContent({ content }: { content: string }) {
+export function MDXContent({
+  content,
+  author,
+  authorBio,
+  updatedAt,
+}: {
+  content: string;
+  author: string;
+  authorBio?: string;
+  updatedAt: string;
+}) {
   // Normalize line endings and split content by double newlines to process paragraphs and interactive components
   const normalizedContent = content.replace(/\r\n/g, '\n');
   const blocks = normalizedContent.split(/\n\n+/);
@@ -22,7 +33,12 @@ export function MDXContent({ content }: { content: string }) {
 
         // 1. MiniCalculator component
         if (trimmed.startsWith("<MiniCalculator") || trimmed === "<MiniCalculator />") {
-          return <MiniCalculator key={index} />;
+          return (
+            <React.Fragment key={index}>
+              <MiniCalculator />
+              <AuthorBox author={author} bio={authorBio} updatedAt={updatedAt} />
+            </React.Fragment>
+          );
         }
 
         // 2. AdSlot component
@@ -31,11 +47,21 @@ export function MDXContent({ content }: { content: string }) {
         }
 
         if (trimmed === "<HomeWalkTracker />") {
-          return <HomeWalkTracker key={index} />;
+          return (
+            <React.Fragment key={index}>
+              <HomeWalkTracker />
+              <AuthorBox author={author} bio={authorBio} updatedAt={updatedAt} />
+            </React.Fragment>
+          );
         }
 
         if (trimmed === "<SubwayCalorieCalculator />") {
-          return <SubwayCalorieCalculator key={index} />;
+          return (
+            <React.Fragment key={index}>
+              <SubwayCalorieCalculator />
+              <AuthorBox author={author} bio={authorBio} updatedAt={updatedAt} />
+            </React.Fragment>
+          );
         }
 
         if (trimmed === "<BrandMenuTable />") {

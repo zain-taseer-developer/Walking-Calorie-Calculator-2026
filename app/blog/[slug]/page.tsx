@@ -15,8 +15,6 @@ import {
   Clock,
   Calendar,
   User,
-  ArrowLeft,
-  ArrowRight,
   Flame,
   Sparkles,
 } from "lucide-react";
@@ -115,10 +113,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   if (!post) notFound();
 
-  const allPosts = getAllPosts();
-  const currentIndex = allPosts.findIndex((p) => p.frontmatter.slug === slug);
-  const prevPost = currentIndex < allPosts.length - 1 ? allPosts[currentIndex + 1] : null;
-  const nextPost = currentIndex > 0 ? allPosts[currentIndex - 1] : null;
+  const hasCalculator = /<(MiniCalculator|HomeWalkTracker|SubwayCalorieCalculator)(?:\s|\/?>)/.test(post.content);
 
   // Extract headings from markdown content for the sticky TOC
   const headingRegex = /^#{2,3}\s+(.+)$/gm;
@@ -232,7 +227,12 @@ export default async function BlogPostPage({ params }: Props) {
         <div className={tocItems.length > 0 ? "lg:col-span-9" : "lg:col-span-12"}>
           <div className="max-w-3xl">
             {/* Render Parsed MDX Blocks */}
-            <MDXContent content={post.content} />
+            <MDXContent
+              content={post.content}
+              author={post.frontmatter.author}
+              authorBio={post.frontmatter.authorBio}
+              updatedAt={post.frontmatter.updatedAt || post.frontmatter.publishedAt}
+            />
 
             {/* Optional FAQ Accordion */}
             {post.frontmatter.faq && post.frontmatter.faq.length > 0 && (
@@ -268,47 +268,13 @@ export default async function BlogPostPage({ params }: Props) {
               </Link>
             </div>
 
-            {/* Author Box */}
-            <AuthorBox
-              author={post.frontmatter.author}
-              bio={post.frontmatter.authorBio}
-              updatedAt={post.frontmatter.updatedAt || post.frontmatter.publishedAt}
-            />
-
-            {/* Prev / Next Article Navigation */}
-            <nav className="my-8 pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {prevPost ? (
-                <Link
-                  href={`/blog/${prevPost.frontmatter.slug}`}
-                  className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-brand-500 text-left transition-colors flex flex-col"
-                >
-                  <span className="text-[11px] font-semibold text-slate-400 flex items-center gap-1 mb-1">
-                    <ArrowLeft className="w-3 h-3" />
-                    <span>Previous Article</span>
-                  </span>
-                  <span className="font-bold text-sm text-slate-800 dark:text-slate-200 line-clamp-2">
-                    {prevPost.frontmatter.title}
-                  </span>
-                </Link>
-              ) : (
-                <div />
-              )}
-
-              {nextPost && (
-                <Link
-                  href={`/blog/${nextPost.frontmatter.slug}`}
-                  className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-brand-500 text-right transition-colors flex flex-col items-end"
-                >
-                  <span className="text-[11px] font-semibold text-slate-400 flex items-center gap-1 mb-1">
-                    <span>Next Article</span>
-                    <ArrowRight className="w-3 h-3" />
-                  </span>
-                  <span className="font-bold text-sm text-slate-800 dark:text-slate-200 line-clamp-2">
-                    {nextPost.frontmatter.title}
-                  </span>
-                </Link>
-              )}
-            </nav>
+            {!hasCalculator && (
+              <AuthorBox
+                author={post.frontmatter.author}
+                bio={post.frontmatter.authorBio}
+                updatedAt={post.frontmatter.updatedAt || post.frontmatter.publishedAt}
+              />
+            )}
 
             {/* Bottom Ad Slot */}
             <AdSlot format="horizontal" slotId="blog-post-bottom" />
