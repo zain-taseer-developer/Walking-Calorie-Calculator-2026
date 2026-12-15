@@ -8,7 +8,7 @@ export function BlogCard({
   featured = false,
   compact = false,
 }: {
-  post: BlogPost;
+  post: Pick<BlogPost, "frontmatter" | "readingTimeMinutes">;
   featured?: boolean;
   compact?: boolean;
 }) {

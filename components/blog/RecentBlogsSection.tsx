@@ -1,10 +1,47 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
-import { getAllPosts } from "@/lib/blog";
+import type { BlogPost } from "@/lib/blog";
 import { BlogCard } from "./BlogCard";
 
-export function RecentBlogsSection() {
-  const latestPosts = getAllPosts().slice(0, 3);
+type BlogPostSummary = Pick<BlogPost, "frontmatter" | "readingTimeMinutes">;
+
+export function RecentBlogsSection({ posts }: { posts: BlogPostSummary[] }) {
+  const pathname = usePathname();
+  const slug = pathname.startsWith("/blog/")
+    ? pathname.split("/")[2]
+    : "";
+  const currentPost = posts.find((post) => post.frontmatter.slug === slug);
+  const latestPosts = posts.slice(0, 3);
+
+  let displayPosts = latestPosts;
+  let heading = "Latest Walking & Fitness Guides";
+
+  if (currentPost) {
+    const explicitRelated = currentPost.frontmatter.relatedPosts || [];
+    const relatedBySlug = explicitRelated
+      .map((relatedSlug) => posts.find((post) => post.frontmatter.slug === relatedSlug))
+      .filter((post): post is BlogPostSummary => Boolean(post));
+    const relatedByCategory = posts.filter(
+      (post) =>
+        post.frontmatter.slug !== currentPost.frontmatter.slug &&
+        post.frontmatter.category === currentPost.frontmatter.category
+    );
+    const relatedPosts = [...relatedBySlug, ...relatedByCategory]
+      .filter(
+        (post, index, allPosts) =>
+          post.frontmatter.slug !== currentPost.frontmatter.slug &&
+          allPosts.findIndex((item) => item.frontmatter.slug === post.frontmatter.slug) === index
+      )
+      .slice(0, 3);
+
+    displayPosts = relatedPosts.length > 0
+      ? relatedPosts
+      : posts.filter((post) => post.frontmatter.slug !== currentPost.frontmatter.slug).slice(0, 3);
+    heading = "Related Blogs";
+  }
 
   return (
     <section
@@ -23,7 +60,7 @@ export function RecentBlogsSection() {
               id="latest-guides-heading"
               className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-2xl"
             >
-              Latest Walking &amp; Fitness Guides
+              {heading}
             </h2>
           </div>
           <Link
@@ -37,7 +74,7 @@ export function RecentBlogsSection() {
 
         <div className="overflow-x-auto pb-2">
           <div className="grid min-w-[840px] grid-cols-3 gap-3">
-            {latestPosts.map((post) => (
+            {displayPosts.map((post) => (
               <BlogCard key={post.frontmatter.slug} post={post} compact />
             ))}
           </div>

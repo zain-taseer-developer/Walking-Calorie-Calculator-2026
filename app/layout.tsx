@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { RecentBlogsSection } from "@/components/blog/RecentBlogsSection";
+import { getAllPosts } from "@/lib/blog";
 import { GoogleTagManager } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
@@ -50,6 +51,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const recentPosts = getAllPosts().map(({ frontmatter, readingTimeMinutes }) => ({
+    frontmatter,
+    readingTimeMinutes,
+  }));
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
@@ -122,7 +128,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">
           {children}
-          <RecentBlogsSection />
+          <RecentBlogsSection posts={recentPosts} />
         </main>
         <Footer />
         <CookieBanner />
