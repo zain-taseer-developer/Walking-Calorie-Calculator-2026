@@ -8,13 +8,21 @@ import { BlogCard } from "./BlogCard";
 
 type BlogPostSummary = Pick<BlogPost, "frontmatter" | "readingTimeMinutes">;
 
-export function RecentBlogsSection({ posts }: { posts: BlogPostSummary[] }) {
+export function RecentBlogsSection({
+  posts,
+  suppressArticle = false,
+}: {
+  posts: BlogPostSummary[];
+  suppressArticle?: boolean;
+}) {
   const pathname = usePathname();
   const slug = pathname.startsWith("/blog/")
     ? pathname.split("/")[2]
     : "";
   const currentPost = posts.find((post) => post.frontmatter.slug === slug);
   const latestPosts = posts.slice(0, 3);
+
+  if (suppressArticle && currentPost) return null;
 
   let displayPosts = latestPosts;
   let heading = "Latest Walking & Fitness Guides";

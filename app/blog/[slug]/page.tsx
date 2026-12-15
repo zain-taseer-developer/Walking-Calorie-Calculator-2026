@@ -6,11 +6,11 @@ import { constructMetadata, generateArticleSchema } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { TableOfContents, TocItem } from "@/components/content/TableOfContents";
 import { ShareButtons } from "@/components/blog/ShareButtons";
-import { AuthorBox } from "@/components/content/AuthorBox";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { MDXContent } from "@/components/blog/MDXContent";
 import { BlogCard } from "@/components/blog/BlogCard";
+import { RecentBlogsSection } from "@/components/blog/RecentBlogsSection";
 import {
   Clock,
   Calendar,
@@ -113,7 +113,10 @@ export default async function BlogPostPage({ params }: Props) {
 
   if (!post) notFound();
 
-  const hasCalculator = /<(MiniCalculator|HomeWalkTracker|SubwayCalorieCalculator)(?:\s|\/?>)/.test(post.content);
+  const recentPosts = getAllPosts().map(({ frontmatter, readingTimeMinutes }) => ({
+    frontmatter,
+    readingTimeMinutes,
+  }));
 
   // Extract headings from markdown content for the sticky TOC
   const headingRegex = /^#{2,3}\s+(.+)$/gm;
@@ -182,7 +185,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="flex items-center gap-1.5">
             <User className="w-3.5 h-3.5" />
             <span className="font-semibold text-slate-700 dark:text-slate-300">
-              {post.frontmatter.author}
+              Author: {post.frontmatter.author}
             </span>
           </div>
 
@@ -227,12 +230,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className={tocItems.length > 0 ? "lg:col-span-9" : "lg:col-span-12"}>
           <div className="max-w-3xl">
             {/* Render Parsed MDX Blocks */}
-            <MDXContent
-              content={post.content}
-              author={post.frontmatter.author}
-              authorBio={post.frontmatter.authorBio}
-              updatedAt={post.frontmatter.updatedAt || post.frontmatter.publishedAt}
-            />
+            <MDXContent content={post.content} />
 
             {/* Optional FAQ Accordion */}
             {post.frontmatter.faq && post.frontmatter.faq.length > 0 && (
@@ -240,7 +238,11 @@ export default async function BlogPostPage({ params }: Props) {
                 <FAQSection faqs={post.frontmatter.faq} />
               </div>
             )}
+          </div>
 
+          <RecentBlogsSection posts={recentPosts} />
+
+          <div className="max-w-3xl">
             {/* Mid-Article Ad Slot */}
             <AdSlot format="in-article" slotId="blog-post-mid" />
 
@@ -267,14 +269,6 @@ export default async function BlogPostPage({ params }: Props) {
                 <Sparkles className="w-4 h-4" />
               </Link>
             </div>
-
-            {!hasCalculator && (
-              <AuthorBox
-                author={post.frontmatter.author}
-                bio={post.frontmatter.authorBio}
-                updatedAt={post.frontmatter.updatedAt || post.frontmatter.publishedAt}
-              />
-            )}
 
             {/* Bottom Ad Slot */}
             <AdSlot format="horizontal" slotId="blog-post-bottom" />

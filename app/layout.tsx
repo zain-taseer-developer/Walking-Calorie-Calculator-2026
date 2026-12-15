@@ -128,7 +128,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">
           {children}
-          <RecentBlogsSection posts={recentPosts} />
+          <RecentBlogsSection posts={recentPosts} suppressArticle />
         </main>
         <Footer />
         <CookieBanner />
