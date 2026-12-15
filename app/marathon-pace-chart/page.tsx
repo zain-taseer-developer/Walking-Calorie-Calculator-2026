@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { RacePaceTool } from "@/components/calculator/RacePaceTool";
+import { AuthorBox } from "@/components/content/AuthorBox";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
@@ -187,6 +188,8 @@ export default function MarathonPaceChartPage() {
       <div className="mb-8">
         <RacePaceTool />
       </div>
+
+      <AuthorBox updatedAt="November 2026" />
 
       <section className="prose prose-slate mb-10 max-w-none dark:prose-invert">
         <h2>How to Use the Race Pace Calculator</h2>

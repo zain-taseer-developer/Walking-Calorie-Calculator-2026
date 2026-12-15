@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { TreadmillInclineTool } from "@/components/calculator/TreadmillInclineTool";
+import { AuthorBox } from "@/components/content/AuthorBox";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
@@ -107,6 +108,8 @@ export default function TreadmillInclinePage() {
       <div className="mb-8">
         <TreadmillInclineTool />
       </div>
+
+      <AuthorBox updatedAt="November 2026" />
 
       <section className="prose prose-slate mb-10 max-w-none dark:prose-invert">
         <h2>How to Use the Treadmill Incline Calculator</h2>

@@ -557,6 +557,8 @@ export default function StepsToMilesPage() {
         </div>
       </div>
 
+      <AuthorBox updatedAt="November 2026" />
+
       <AdSlot format="horizontal" slotId="steps-to-miles-top" />
 
       {/* Authoritative Content */}
@@ -884,7 +886,6 @@ export default function StepsToMilesPage() {
 
       <FAQSection faqs={faqs} />
 
-      <AuthorBox updatedAt="November 2026" />
     </div>
   );
 }

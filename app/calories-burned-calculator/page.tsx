@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { ActivityCalorieTool } from "@/components/calculator/ActivityCalorieTool";
+import { AuthorBox } from "@/components/content/AuthorBox";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
@@ -181,6 +182,8 @@ export default function CaloriesBurnedCalculatorPage() {
       <div className="mb-8">
         <ActivityCalorieTool />
       </div>
+
+      <AuthorBox updatedAt="November 2026" />
 
       <section className="prose prose-slate mb-10 max-w-none dark:prose-invert">
         <h2>How to Use the Multi-Exercise Calories Calculator</h2>

@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BMICalculatorTool } from "@/components/calculator/BMICalculatorTool";
+import { AuthorBox } from "@/components/content/AuthorBox";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
@@ -177,6 +178,8 @@ export default function BMICalculatorPage() {
       <div className="mb-8">
         <BMICalculatorTool />
       </div>
+
+      <AuthorBox updatedAt="November 2026" />
 
       <AdSlot slotId="bmi-top" format="horizontal" />
 
