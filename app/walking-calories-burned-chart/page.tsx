@@ -5,7 +5,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { PrintButton } from "@/components/content/PrintButton";
@@ -391,8 +390,6 @@ export default function WalkingCaloriesBurnedChartPage() {
       </div>
 
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/walking-calories-burned-chart" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

@@ -6,7 +6,6 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { calculateWalkingCalories } from "@/lib/calc";
@@ -529,8 +528,6 @@ export default function StepsToCaloriesPage() {
 
       {/* FAQs */}
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/steps-to-calories-calculator" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

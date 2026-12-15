@@ -5,7 +5,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { Timer } from "lucide-react";
@@ -297,8 +296,6 @@ export default function HowLongToWalkMilePage() {
       </div>
 
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/how-long-to-walk-a-mile" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

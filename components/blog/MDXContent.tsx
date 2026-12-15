@@ -6,7 +6,6 @@ import { Callout } from "@/components/content/Callout";
 import { KeyTakeaways } from "@/components/content/KeyTakeaways";
 import { DataTable } from "@/components/content/DataTable";
 import { AdSlot } from "@/components/ads/AdSlot";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { HomeWalkTracker } from "@/components/calculator/HomeWalkTracker";
 import { SubwayCalorieCalculator } from "@/components/calculator/SubwayCalorieCalculator";
 import { BrandMenuTable } from "@/components/content/BrandMenuTable";
@@ -29,11 +28,6 @@ export function MDXContent({ content }: { content: string }) {
         // 2. AdSlot component
         if (trimmed.startsWith("<AdSlot") || trimmed === "<AdSlot />") {
           return <AdSlot key={index} format="in-article" />;
-        }
-
-        // 3. RelatedTools component
-        if (trimmed.startsWith("<RelatedTools") || trimmed === "<RelatedTools />") {
-          return <RelatedTools key={index} />;
         }
 
         if (trimmed === "<HomeWalkTracker />") {

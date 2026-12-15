@@ -4,7 +4,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { KeyTakeaways } from "@/components/content/KeyTakeaways";
 import { Callout } from "@/components/content/Callout";
@@ -418,8 +417,6 @@ export default function WalkingForWeightLossPage() {
       </div>
 
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/walking-for-weight-loss" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

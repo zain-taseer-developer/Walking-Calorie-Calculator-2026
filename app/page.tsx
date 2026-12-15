@@ -12,7 +12,6 @@ import { Callout } from "@/components/content/Callout";
 import { DataTable } from "@/components/content/DataTable";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { getAllPosts } from "@/lib/blog";
@@ -287,6 +286,9 @@ export default function HomePage() {
 
           {/* Above-The-Fold Interactive Flagship Calculator */}
           <WalkingCalculator />
+
+          {/* Editorial & Author Box */}
+          <AuthorBox updatedAt="November 2026" />
 
           {/* Below-Calculator Ad Slot */}
           <AdSlot
@@ -922,11 +924,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Editorial & Author Box */}
-        <AuthorBox updatedAt="November 2026" />
-
-        {/* Section 10: Connected Fitness Suite */}
-        <RelatedTools currentPath="/" limit={4} />
           </div>
         </div>
       </div>

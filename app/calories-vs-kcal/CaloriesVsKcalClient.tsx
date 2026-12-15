@@ -6,7 +6,6 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { Sparkles, Zap } from "lucide-react";
@@ -639,8 +638,6 @@ export default function CaloriesVsKcalPage() {
       </div>
 
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/calories-vs-kcal" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

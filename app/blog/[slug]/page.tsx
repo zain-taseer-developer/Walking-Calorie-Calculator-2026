@@ -7,7 +7,6 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { TableOfContents, TocItem } from "@/components/content/TableOfContents";
 import { ShareButtons } from "@/components/blog/ShareButtons";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { MDXContent } from "@/components/blog/MDXContent";
@@ -310,9 +309,6 @@ export default async function BlogPostPage({ params }: Props) {
                 </Link>
               )}
             </nav>
-
-            {/* Related Tools Grid */}
-            <RelatedTools currentPath={`/blog/${post.frontmatter.slug}`} limit={4} />
 
             {/* Bottom Ad Slot */}
             <AdSlot format="horizontal" slotId="blog-post-bottom" />

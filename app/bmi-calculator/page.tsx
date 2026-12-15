@@ -7,7 +7,6 @@ import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
 import { constructSocialMetadata } from "@/lib/seo";
-import { ArrowRight, Calculator } from "lucide-react";
 
 const pageTitle = "BMI Calculator – Body Mass Index & FFMI";
 const pageDescription =
@@ -91,37 +90,6 @@ const childCategories = [
   { category: "Healthy Weight", range: "5th to below 85th percentile" },
   { category: "Overweight", range: "85th to below 95th percentile" },
   { category: "Obesity", range: "95th percentile or above" },
-];
-
-const relatedCalculators = [
-  {
-    title: "Weight Converter",
-    description:
-      "Convert body weight between pounds and kilograms using a simple two-way converter.",
-    href: "/weight-converter",
-    badge: "Unit Converter",
-  },
-  {
-    title: "Maintenance Calorie & TDEE Calculator",
-    description:
-      "Estimate daily maintenance calories and understand your total daily energy requirements.",
-    href: "/maintenance-calorie-calculator",
-    badge: "Metabolism",
-  },
-  {
-    title: "Walking Calorie Calculator",
-    description:
-      "Estimate calories burned using walking time, speed, body weight, and terrain.",
-    href: "/",
-    badge: "Walking",
-  },
-  {
-    title: "Calories Burned Calculator",
-    description:
-      "Estimate calorie expenditure across walking, cycling, swimming, and other activities.",
-    href: "/calories-burned-calculator",
-    badge: "Activity",
-  },
 ];
 
 const faqs = [
@@ -699,64 +667,6 @@ export default function BMICalculatorPage() {
       <div className="mt-12">
         <FAQSection faqs={faqs} />
       </div>
-
-      <section
-        className="not-prose my-12"
-        aria-labelledby="related-calculators"
-      >
-        <div className="mb-6">
-          <span className="mb-1 block text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-brand-400">
-            Connected Fitness Suite
-          </span>
-
-          <h2
-            id="related-calculators"
-            className="text-xl font-bold text-slate-900 dark:text-white sm:text-2xl"
-          >
-            Explore More Free Walking &amp; Health Calculators
-          </h2>
-
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-            Explore related tools for weight conversion, daily energy needs, and
-            activity calorie estimates.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {relatedCalculators.map((calculator) => (
-            <Link
-              key={calculator.href}
-              href={calculator.href}
-              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:border-brand-500/60 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-brand-500/60"
-            >
-              <div>
-                <div className="mb-3 flex items-center justify-between gap-2">
-                  <span className="rounded-xl bg-brand-50 p-2 text-brand-700 transition-transform group-hover:scale-105 dark:bg-brand-950/60 dark:text-brand-400">
-                    <Calculator className="h-4 w-4" aria-hidden="true" />
-                  </span>
-
-                  <span className="rounded-full bg-brand-50 px-2 py-0.5 text-[10px] font-semibold text-brand-700 dark:bg-brand-950 dark:text-brand-300">
-                    {calculator.badge}
-                  </span>
-                </div>
-
-                <h3 className="text-sm font-bold text-slate-900 transition-colors group-hover:text-brand-700 dark:text-white dark:group-hover:text-brand-400">
-                  {calculator.title}
-                </h3>
-
-                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                  {calculator.description}
-                </p>
-              </div>
-
-              <div className="mt-4 flex items-center gap-1 text-xs font-semibold text-brand-700 transition-transform group-hover:translate-x-0.5 dark:text-brand-400">
-                <span>Open Calculator</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
 
       <section aria-labelledby="scientific-references" className="mt-12">
         <h2

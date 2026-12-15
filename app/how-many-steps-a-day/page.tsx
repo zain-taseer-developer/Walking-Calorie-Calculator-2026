@@ -4,7 +4,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { KeyTakeaways } from "@/components/content/KeyTakeaways";
@@ -429,8 +428,6 @@ export default function HowManyStepsADayPage() {
       </div>
 
       {/* <FAQSection faqs={faqs} /> */}
-
-      <RelatedTools currentPath="/how-many-steps-a-day" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>

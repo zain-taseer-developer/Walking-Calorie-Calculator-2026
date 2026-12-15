@@ -5,7 +5,6 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
 import { AuthorBox } from "@/components/content/AuthorBox";
-import { RelatedTools } from "@/components/content/RelatedTools";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { Callout } from "@/components/content/Callout";
 import { KeyTakeaways } from "@/components/content/KeyTakeaways";
@@ -884,8 +883,6 @@ export default function StepsToMilesPage() {
       </div>
 
       <FAQSection faqs={faqs} />
-
-      <RelatedTools currentPath="/steps-to-miles-calculator" />
 
       <AuthorBox updatedAt="November 2026" />
     </div>
