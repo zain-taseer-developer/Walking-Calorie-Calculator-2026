@@ -240,7 +240,7 @@ export default async function BlogPostPage({ params }: Props) {
             )}
           </div>
 
-          <RecentBlogsSection posts={recentPosts} />
+          <RecentBlogsSection posts={recentPosts} articleLayout />
 
           <div className="max-w-3xl">
             {/* Mid-Article Ad Slot */}

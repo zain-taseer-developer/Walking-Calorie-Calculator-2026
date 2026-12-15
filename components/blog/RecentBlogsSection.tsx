@@ -11,9 +11,11 @@ type BlogPostSummary = Pick<BlogPost, "frontmatter" | "readingTimeMinutes">;
 export function RecentBlogsSection({
   posts,
   suppressArticle = false,
+  articleLayout = false,
 }: {
   posts: BlogPostSummary[];
   suppressArticle?: boolean;
+  articleLayout?: boolean;
 }) {
   const pathname = usePathname();
   const slug = pathname.startsWith("/blog/")
@@ -54,11 +56,15 @@ export function RecentBlogsSection({
   return (
     <section
       id="latest-guides"
-      className="mx-auto my-6 w-full max-w-5xl px-4 sm:px-6 lg:px-8"
+      className={
+        articleLayout
+          ? "my-4 w-full"
+          : "mx-auto my-6 w-full max-w-5xl px-4 sm:px-6 lg:px-8"
+      }
       aria-labelledby="latest-guides-heading"
     >
-      <div className="rounded-3xl border border-slate-200 bg-gradient-to-br from-brand-50/70 via-white to-slate-50 p-4 dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 sm:p-6">
-        <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div className={`rounded-3xl border border-slate-200 bg-gradient-to-br from-brand-50/70 via-white to-slate-50 dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 ${articleLayout ? "p-3" : "p-4 sm:p-6"}`}>
+        <div className={`flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between ${articleLayout ? "mb-3" : "mb-4"}`}>
           <div>
             <div className="mb-1.5 inline-flex items-center gap-1.5 rounded-full bg-brand-100/70 px-3 py-1 text-xs font-semibold text-brand-800 dark:bg-brand-950/80 dark:text-brand-300">
               <BookOpen className="h-3.5 w-3.5" />
@@ -80,8 +86,8 @@ export function RecentBlogsSection({
           </Link>
         </div>
 
-        <div className="overflow-x-auto pb-2">
-          <div className="grid min-w-[840px] grid-cols-3 gap-3">
+        <div>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             {displayPosts.map((post) => (
               <BlogCard key={post.frontmatter.slug} post={post} compact />
             ))}
