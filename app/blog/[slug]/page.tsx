@@ -239,7 +239,6 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
             )}
 
-            <RecentBlogsSection posts={recentPosts} articleLayout />
           </div>
 
           <div className="max-w-3xl">
@@ -275,6 +274,8 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </div>
       </div>
+
+      <RecentBlogsSection posts={recentPosts} articleLayout />
     </article>
   );
 }
