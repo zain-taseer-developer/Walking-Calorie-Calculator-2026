@@ -9,7 +9,7 @@ export function RecentBlogsSection() {
   return (
     <section
       id="latest-guides"
-      className="mx-auto my-10 w-full max-w-7xl px-4 sm:px-6 lg:px-8"
+      className="mx-auto my-6 w-full max-w-5xl px-4 sm:px-6 lg:px-8"
       aria-labelledby="latest-guides-heading"
     >
       <div className="rounded-3xl border border-slate-200 bg-gradient-to-br from-brand-50/70 via-white to-slate-50 p-4 dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 sm:p-6">
