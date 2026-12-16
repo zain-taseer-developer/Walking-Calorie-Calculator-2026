@@ -5,7 +5,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { AdSlot } from "@/components/ads/AdSlot";
-import { FolderOpen } from "lucide-react";
 
 interface Props {
   params: Promise<{
@@ -67,10 +66,6 @@ export default async function CategoryArchivePage({ params }: Props) {
       />
 
       <div className="my-6">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-700 dark:text-brand-300 text-xs font-semibold mb-2">
-          <FolderOpen className="w-3.5 h-3.5" />
-          <span>Category Archive</span>
-        </div>
         <h1 className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
           {categoryName}
         </h1>

@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, BookOpen } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { BlogPost } from "@/lib/blog";
 import { BlogCard } from "./BlogCard";
 
@@ -66,10 +66,6 @@ export function RecentBlogsSection({
       <div className={`rounded-3xl border border-slate-200 bg-gradient-to-br from-brand-50/70 via-white to-slate-50 dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 ${articleLayout ? "p-3" : "p-4 sm:p-6"}`}>
         <div className={`flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between ${articleLayout ? "mb-3" : "mb-4"}`}>
           <div>
-            <div className="mb-1.5 inline-flex items-center gap-1.5 rounded-full bg-brand-100/70 px-3 py-1 text-xs font-semibold text-brand-800 dark:bg-brand-950/80 dark:text-brand-300">
-              <BookOpen className="h-3.5 w-3.5" />
-              <span>Fresh from the blog</span>
-            </div>
             <h2
               id="latest-guides-heading"
               className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-2xl"

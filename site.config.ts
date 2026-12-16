@@ -41,7 +41,6 @@ export const siteConfig = {
     { label: "Steps to Miles", href: "/steps-to-miles-calculator" },
     { label: "Pace Calculator", href: "/walking-pace-calculator" },
     { label: "Calorie Chart", href: "/walking-calories-burned-chart" },
-    { label: "Blog & Guides", href: "/blog" },
   ],
 
   // Secondary Tools
@@ -144,16 +143,6 @@ export const siteConfig = {
     },
   ],
 
-  // Trust & Compliance Pages
-  trustLinks: [
-    { label: "About Us", href: "/about" },
-    { label: "Contact Us", href: "/contact" },
-    { label: "Privacy Policy", href: "/privacy-policy" },
-    { label: "Terms of Service", href: "/terms" },
-    { label: "Medical Disclaimer", href: "/medical-disclaimer" },
-    { label: "Editorial & Methodology", href: "/editorial-policy-and-methodology" },
-    { label: "Cookie Policy", href: "/cookie-policy" },
-  ],
 };
 
 export type SiteConfig = typeof siteConfig;

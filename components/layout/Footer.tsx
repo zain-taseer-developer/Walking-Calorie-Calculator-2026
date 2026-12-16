@@ -9,7 +9,7 @@ export function Footer() {
   return (
     <footer className="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400 text-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
           {/* Brand & Purpose */}
           <div className="space-y-4">
             <BrandLogoLink
@@ -57,33 +57,6 @@ export function Footer() {
                     className="hover:text-brand-700 dark:hover:text-brand-400 transition-colors"
                   >
                     {tool.title}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link
-                  href="/blog"
-                  className="hover:text-brand-700 dark:hover:text-brand-400 font-medium transition-colors"
-                >
-                  Walking & Fitness Blog &rarr;
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Trust & Legal */}
-          <div>
-            <h3 className="font-semibold text-slate-900 dark:text-white text-sm tracking-wide mb-3 uppercase">
-              Trust & Transparency
-            </h3>
-            <ul className="space-y-2">
-              {siteConfig.trustLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="hover:text-brand-700 dark:hover:text-brand-400 transition-colors"
-                  >
-                    {link.label}
                   </Link>
                 </li>
               ))}
