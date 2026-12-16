@@ -21,6 +21,9 @@ export function RecentBlogsSection({
   const slug = pathname.startsWith("/blog/")
     ? pathname.split("/")[2]
     : "";
+
+  if (pathname === "/about") return null;
+
   const currentPost = posts.find((post) => post.frontmatter.slug === slug);
   const latestPosts = posts.slice(0, 3);
 
