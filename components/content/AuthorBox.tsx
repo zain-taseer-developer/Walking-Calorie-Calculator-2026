@@ -1,19 +1,17 @@
 import React from "react";
 import Link from "next/link";
 import { siteConfig } from "@/site.config";
-import { Calendar, UserCheck } from "lucide-react";
+import { UserCheck } from "lucide-react";
 
 export function AuthorBox({
   author = siteConfig.AUTHOR_NAME,
   title = siteConfig.AUTHOR_TITLE,
   bio = siteConfig.AUTHOR_BIO,
-  updatedAt = "2026-11-01",
   showReviewBadge = true,
 }: {
   author?: string;
   title?: string;
   bio?: string;
-  updatedAt?: string;
   showReviewBadge?: boolean;
 }) {
   return (
@@ -34,10 +32,6 @@ export function AuthorBox({
             </span>
           </div>
 
-          <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
-            <Calendar className="w-3.5 h-3.5" />
-            <span>Updated: {updatedAt}</span>
-          </div>
         </div>
 
         <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-xs sm:text-sm">

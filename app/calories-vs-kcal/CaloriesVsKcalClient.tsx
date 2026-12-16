@@ -639,7 +639,7 @@ export default function CaloriesVsKcalPage() {
 
       <FAQSection faqs={faqs} />
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
     </div>
   );
 }

@@ -207,7 +207,7 @@ export default function WalkingPaceCalculatorPage() {
         </div>
       </div>
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
 
       <AdSlot format="horizontal" slotId="pace-calc-top" />
 

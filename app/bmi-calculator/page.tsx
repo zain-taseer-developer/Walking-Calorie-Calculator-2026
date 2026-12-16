@@ -179,7 +179,7 @@ export default function BMICalculatorPage() {
         <BMICalculatorTool />
       </div>
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
 
       <AdSlot slotId="bmi-top" format="horizontal" />
 

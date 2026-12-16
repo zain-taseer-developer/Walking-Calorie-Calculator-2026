@@ -400,7 +400,7 @@ export default function StepsToCaloriesPage() {
         </div>
       </div>
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
 
       <AdSlot format="horizontal" slotId="steps-to-calories-top" />
 

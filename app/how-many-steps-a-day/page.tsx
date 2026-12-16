@@ -429,7 +429,7 @@ export default function HowManyStepsADayPage() {
 
       {/* <FAQSection faqs={faqs} /> */}
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
     </div>
   );
 }

@@ -790,7 +790,7 @@ export function WalkingCalculator() {
       </div>
 
       <div className="px-5 sm:px-7 pb-5 sm:pb-7">
-        <AuthorBox updatedAt="November 2026" />
+        <AuthorBox />
       </div>
     </div>
     </>

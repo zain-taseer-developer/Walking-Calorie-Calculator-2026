@@ -109,7 +109,7 @@ export default function TreadmillInclinePage() {
         <TreadmillInclineTool />
       </div>
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
 
       <section className="prose prose-slate mb-10 max-w-none dark:prose-invert">
         <h2>How to Use the Treadmill Incline Calculator</h2>

@@ -297,7 +297,7 @@ export default function HowLongToWalkMilePage() {
 
       <FAQSection faqs={faqs} />
 
-      <AuthorBox updatedAt="November 2026" />
+      <AuthorBox />
     </div>
   );
 }
