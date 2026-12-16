@@ -32,7 +32,12 @@ export function RecentBlogsSection({
     "/cookie-policy",
   ];
 
-  if (hideRecentBlogsRoutes.includes(pathname)) return null;
+  if (
+    hideRecentBlogsRoutes.includes(pathname) ||
+    pathname.startsWith("/blog/category/")
+  ) {
+    return null;
+  }
 
   const currentPost = posts.find((post) => post.frontmatter.slug === slug);
   const latestPosts = posts.slice(0, 3);
