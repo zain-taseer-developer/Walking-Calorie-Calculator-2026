@@ -53,11 +53,7 @@ const faqs = [
     answer:
       "A 12% treadmill incline creates a demanding uphill walking workload and may suit some experienced walkers. However, it is not necessary for an effective walking workout and may be too strenuous for beginners. Consider a lower grade and increase it gradually as your fitness improves.",
   },
-  {
-    question: "Does incline walking burn more calories than flat walking?",
-    answer:
-      "At the same walking speed and duration, incline walking generally requires more energy than level walking. The difference depends on the incline percentage, body weight, speed, and workout duration. A calculator can estimate this difference, but it cannot measure your exact individual calorie expenditure.",
-  },
+
   {
     question: "How long should beginners walk on an incline?",
     answer:

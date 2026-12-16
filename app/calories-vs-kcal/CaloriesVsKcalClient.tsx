@@ -102,11 +102,7 @@ export default function CaloriesVsKcalPage() {
       answer:
         "Multiply kilocalories by 4.184 to get kilojoules. For example, 100 kcal equals 418.4 kJ. To convert kJ back to kcal, divide by 4.184.",
     },
-    {
-      question: "How do you convert 259 kcal to calories?",
-      answer:
-        "259 kcal equals 259 dietary Calories (Cal), 259,000 small calories (cal), or approximately 1,083.66 kilojoules (kJ).",
-    },
+
     {
       question: "What is the official calorie definition?",
       answer:

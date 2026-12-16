@@ -196,27 +196,7 @@ export default function StepsToMilesPage() {
       question: "How does height affect the distance covered by 10,000 steps?",
       answer: `Height influences step length, which directly affects walking distance. For example, a 5'0" adult may cover around 4.02 miles in 10,000 steps, while a 6'4" adult may cover approximately 5.08 miles.`,
     },
-    // 3
-    {
-      question: "How many calories do 10,000 steps burn?",
-      answer:
-        "Walking 10,000 steps may burn approximately 350–550 calories for many adults. Actual calorie expenditure depends on body weight, walking speed, terrain, and other individual factors.",
-      answerContent: (
-        <>
-          Walking 10,000 steps may burn approximately 350–550 calories for many
-          adults. Actual calorie expenditure depends on body weight, walking
-          speed, terrain, and other individual factors. For a personalized
-          estimate, use our{" "}
-          <Link
-            href="/"
-            className="text-brand-700 dark:text-brand-400 font-semibold underline"
-          >
-            Walking Calorie Calculator
-          </Link>
-          .
-        </>
-      ),
-    },
+
   ];
 
   return (

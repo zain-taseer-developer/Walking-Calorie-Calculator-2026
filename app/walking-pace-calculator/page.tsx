@@ -66,11 +66,7 @@ export default function WalkingPaceCalculatorPage() {
       answer:
         "The average walking speed for healthy adults is approximately 2.8 to 3.2 mph (4.5 to 5.1 km/h), which corresponds to a pace between 18:45 and 21:25 per mile (11:45 to 13:20 per kilometer). Walking speeds generally decline by roughly 1% to 2% per decade after age 60.",
     },
-    {
-      question: "How do you convert minutes per mile back to mph?",
-      answer:
-        "To convert pace back to speed, divide 60 by your minutes-per-mile pace. For example, a 20:00 min/mile pace equals 60 ÷ 20 = 3.0 mph. The same rule works for metric units: divide 60 by your min/km pace to get km/h.",
-    },
+
   ];
 
   return (

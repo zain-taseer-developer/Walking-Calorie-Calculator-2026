@@ -60,21 +60,9 @@ export default function HowLongToWalkMilePage() {
       answer:
         "At 3 mph, walking 5 miles takes 1 hour and 40 minutes. At 3.5 mph, it takes about 1 hour and 26 minutes, while at 2.5 mph, it takes 2 hours.",
     },
-    {
-      question: "How long does it take to walk 6 miles and 7 miles?",
-      answer:
-        "At 3 mph, 6 miles takes 2 hours and 7 miles takes 2 hours and 20 minutes. At 3.5 mph, the same distances take about 1 hour and 43 minutes and 2 hours, respectively.",
-    },
-    {
-      question: "How long does it take to walk 10, 11, or 20 miles?",
-      answer:
-        "At 3 mph, 10 miles takes 3 hours and 20 minutes, 11 miles takes 3 hours and 40 minutes, and 20 miles takes 6 hours and 40 minutes. At 3.5 mph, these distances take approximately 2 hours and 51 minutes, 3 hours and 9 minutes, and 5 hours and 43 minutes. Breaks are not included.",
-    },
-    {
-      question: "How long does it take to run one mile?",
-      answer:
-        "Running time varies by fitness and experience. For example, running at 6 mph takes 10 minutes to cover one mile, compared with 20 minutes when walking at 3 mph.",
-    },
+
+
+
     {
       question: "Why might my walking time differ from the chart?",
       answer:

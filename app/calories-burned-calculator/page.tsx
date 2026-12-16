@@ -122,37 +122,8 @@ const faqs = [
     answer:
       "The calculator uses 3.5 MET for general strength training, but calories during a session vary with load, exercise selection, rest periods, and pace. Its estimate covers the activity period and does not add a separate afterburn or future increase in resting metabolism.",
   },
-  {
-    question: "How many calories do you burn running vs. walking?",
-    answer:
-      "It depends on speed, distance, body weight, and time. In this calculator, brisk walking is 4.8 MET and running at 5 mph is 8.3 MET, so running at those selected intensities has a higher estimated burn per minute. This is not a universal per-mile comparison.",
-  },
-  {
-    question: "What exercise burns the most calories in 30 minutes?",
-    answer:
-      "There is no universal winner. In this calculator, jumping rope has the highest listed MET, but the activity you can perform safely and consistently—and at what effort—matters more than the ranking.",
-  },
-  {
-    question: "Does body weight affect calories burned?",
-    answer:
-      "Yes. In the calculator's MET formula, estimated calories increase in direct proportion to body weight when activity and duration stay the same. Individual physiology and movement still make real-world expenditure vary.",
-  },
-  {
-    question: "How accurate are MET-based calorie calculators?",
-    answer:
-      "They provide estimates based on a standard activity intensity and body weight, not a direct measurement of your metabolism. Personal fitness, technique, and actual effort can make your energy use higher or lower.",
-  },
-  {
-    question: "What does MET mean in exercise?",
-    answer:
-      "MET stands for metabolic equivalent of task. It expresses an activity's energy cost relative to resting; a higher MET represents greater energy demand per unit of time for the same body weight.",
-  },
-  {
-    question:
-      "Are calories burned during exercise the same as active calories?",
-    answer:
-      "Not always. Devices may define active calories as energy above resting, while this calculator reports gross activity energy from MET × weight × time, which includes the resting component represented by the MET value.",
-  },
+
+
 ];
 
 export default function CaloriesBurnedCalculatorPage() {

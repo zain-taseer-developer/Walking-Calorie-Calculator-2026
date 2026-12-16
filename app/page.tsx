@@ -161,76 +161,7 @@ export default function HomePage() {
       answer:
         "Yes, walking is one of the most sustainable, low-impact, and medically supported exercise modalities for fat reduction and long-term weight management. Creating an energy deficit of 300 to 500 calories per day through a combination of daily brisk walking (45 to 60 minutes) and balanced nutrition leads to safe fat loss of about 0.5 to 1.0 pound per week. Because walking produces minimal central nervous system fatigue and lower cortisol spikes than high-intensity sprints, it rarely triggers the voracious rebound hunger often associated with grueling workouts.",
     },
-    {
-      question: "How long does it take to walk a mile?",
-      answer:
-        "Most healthy adults cover one mile in 15 to 24 minutes at common walking speeds â€” about 24 minutes at a casual 2.5 mph, 20 minutes at a moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time will shift with terrain, breaks, and personal fitness.",
-      answerContent: (
-        <>
-          Most healthy adults cover one mile in 15 to 24 minutes at common
-          walking speeds — about 24 minutes at a casual 2.5 mph, 20 minutes at a
-          moderate 3.0 mph, and roughly 17 minutes at a brisk 3.5 mph. Your time
-          will shift with terrain, breaks, and personal fitness. Want the full
-          breakdown across 1 to 10 miles at six different speeds? Check out our{" "}
-          <Link
-            href="/how-long-to-walk-a-mile"
-            className="text-brand-700 dark:text-brand-400 font-semibold underline"
-          >
-            How Long Does It Take to Walk a Mile guide
-          </Link>{" "}
-          for a detailed breakdown.
-        </>
-      ),
-    },
-    //
 
-    {
-      question: "How many steps should I walk per day?",
-      answer:
-        "There is no single daily step target that everyone needs to reach. While 10,000 steps is a popular goal, research suggests that meaningful health benefits may be associated with lower step counts too. Your ideal target depends on your age, current activity level, health, and fitness goals. If you're just starting, track your usual steps and gradually increase them. Explore our Recommended Steps Per Day guide to learn more about daily step-count ranges, activity levels, age-related research, and practical ways to build a walking routine.",
-      answerContent: (
-        <>
-          There is no single daily step target that everyone needs to reach.
-          While 10,000 steps is a popular goal, research suggests that
-          meaningful health benefits may be associated with lower step counts
-          too. Your ideal target depends on your age, current activity level,
-          health, and fitness goals. If you&apos;re just starting, track your
-          usual steps and gradually increase them. Explore our{" "}
-          <Link
-            href="/how-many-steps-a-day"
-            className="text-brand-700 dark:text-brand-400 font-semibold underline"
-          >
-            Recommended Steps Per Day guide
-          </Link>{" "}
-          to learn more about daily step-count ranges, activity levels,
-          age-related research, and practical ways to build a walking routine.
-        </>
-      ),
-    },
-    //
-
-    {
-      question: "How much does treadmill incline increase calorie burn?",
-      answer:
-        "Each percentage point of grade adds meaningful energy demand at the same speed. A modest 4% incline raises the estimate noticeably, while the popular 12% grade used in the 12-3-30 workout can more than double the burn of flat walking at 3 mph. Incline also shifts the effort toward your calves, glutes, and hamstrings compared with level walking. Enter your speed, grade, weight, and duration in the calculator above, or use our Treadmill Incline Calculator & Pace Chart to compare specific incline levels side by side.",
-      answerContent: (
-        <>
-          Each percentage point of grade adds meaningful energy demand at the
-          same speed. A modest 4% incline raises the estimate noticeably, while
-          the popular 12% grade used in the 12-3-30 workout can more than double
-          the burn of flat walking at 3 mph. Incline also shifts the effort
-          toward your calves, glutes, and hamstrings compared with level
-          walking. Enter your details in the calculator above, or use our{" "}
-          <Link
-            href="/treadmill-incline-calculator"
-            className="text-brand-700 dark:text-brand-400 font-semibold underline"
-          >
-            Treadmill Incline Calculator & Pace Chart
-          </Link>{" "}
-          to compare specific incline levels side by side.
-        </>
-      ),
-    },
   ];
 
   return (

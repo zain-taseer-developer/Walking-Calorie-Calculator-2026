@@ -89,11 +89,7 @@ const faqs = [
     answer:
       "BMR estimates the energy your body uses at rest to support essential functions. TDEE estimates your total daily energy use, including resting needs, everyday movement, exercise, and other activity. TDEE is generally higher than BMR.",
   },
-  {
-    question: "How many calories are in a gram of protein?",
-    answer:
-      "Protein provides approximately 4 kcal per gram. Carbohydrates also provide about 4 kcal per gram, while fat provides about 9 kcal per gram. These values are commonly used to estimate the energy provided by macronutrients.",
-  },
+
   {
     question: "What are macros and how do I calculate them?",
     answer:
@@ -114,11 +110,7 @@ const faqs = [
     answer:
       "A calorie deficit means eating below estimated maintenance calories, while a surplus means eating above them. A deficit may support weight loss over time, while a surplus may support weight gain. Results vary with activity, nutrition, training, and individual response.",
   },
-  {
-    question: "How many calories should I eat to lose or gain weight?",
-    answer:
-      "For weight loss, a calorie target below estimated maintenance may be used; for weight gain, a target above maintenance may be appropriate. This calculator provides preset adjustments, but they are estimates rather than guaranteed outcomes or individualized medical advice.",
-  },
+
 ];
 
 export default function MaintenanceCalorieCalculatorPage() {
