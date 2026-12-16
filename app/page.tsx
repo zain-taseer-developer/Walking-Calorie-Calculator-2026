@@ -156,11 +156,7 @@ export default function HomePage() {
   });
 
   const faqs: FAQItem[] = [
-    {
-      question: "Can you realistically lose weight by walking?",
-      answer:
-        "Yes, walking is one of the most sustainable, low-impact, and medically supported exercise modalities for fat reduction and long-term weight management. Creating an energy deficit of 300 to 500 calories per day through a combination of daily brisk walking (45 to 60 minutes) and balanced nutrition leads to safe fat loss of about 0.5 to 1.0 pound per week. Because walking produces minimal central nervous system fatigue and lower cortisol spikes than high-intensity sprints, it rarely triggers the voracious rebound hunger often associated with grueling workouts.",
-    },
+
 
   ];
 
