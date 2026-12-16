@@ -22,7 +22,17 @@ export function RecentBlogsSection({
     ? pathname.split("/")[2]
     : "";
 
-  if (pathname === "/about") return null;
+  const hideRecentBlogsRoutes = [
+    "/about",
+    "/contact",
+    "/privacy-policy",
+    "/terms",
+    "/medical-disclaimer",
+    "/editorial-policy-and-methodology",
+    "/cookie-policy",
+  ];
+
+  if (hideRecentBlogsRoutes.includes(pathname)) return null;
 
   const currentPost = posts.find((post) => post.frontmatter.slug === slug);
   const latestPosts = posts.slice(0, 3);
