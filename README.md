@@ -1,26 +1,51 @@
-# Walking Calorie Calculator
+# WalkingCalorieCalc
 
-Production-ready walking calorie calculator website built with Next.js, TypeScript, and Tailwind CSS. SEO and AdSense ready.
+WalkingCalorieCalc is a free online walking and fitness platform designed to help users estimate calories burned, calculate walking distance, track steps, understand walking pace, and explore various fitness metrics.
+
+🌐 **Live Website:** https://www.walkingcaloriecalc.com/
+
+## Features
+
+- **Walking Calories Calculator** – Estimate calories burned based on weight, walking speed, and duration.
+- **Steps to Miles Calculator** – Convert walking steps into distance.
+- **Steps to Calories Calculator** – Estimate calories burned from walking steps.
+- **Walking Pace Calculator** – Calculate walking pace and speed.
+- **Walking Calories Burned Chart** – Explore calorie estimates based on weight, speed, and duration.
+- **Treadmill Incline Calculator** – Estimate workout energy expenditure with incline adjustments.
+- **Fitness Calculators** – Includes BMI, FFMI, TDEE, and other fitness tools.
+- **Fitness Guides & Articles** – Explore educational content about walking, fitness, and physical activity.
+
+## Calculation Methodology
+
+WalkingCalorieCalc uses research-based calculation methods to provide useful fitness estimates.
+
+Key references include:
+
+- 2024 Adult Compendium of Physical Activities for MET values.
+- ACSM equations for relevant walking and treadmill calculations.
+- User inputs such as weight, duration, speed, incline, and terrain where applicable.
+
+All calculated results are estimates and may vary depending on individual factors.
 
 ## Tech Stack
 
-- **Next.js** (App Router) + TypeScript
-- **Tailwind CSS** for styling
-- **MDX** for blog posts
-- **Vitest** for unit testing
-- Deployable on Vercel or Cloudflare Pages
+- **Next.js** – React framework
+- **TypeScript** – Type-safe development
+- **Tailwind CSS** – Styling
+- **MDX** – Blog content management
+- **Vitest** – Unit testing
 
 ## Project Structure
 
-```
-app/              # Next.js App Router pages and API routes
-components/       # React components (calculator, content, layout)
-content/          # MDX blog posts and content
-data/             # Data files (keywords, audit reports)
-lib/              # Utility libraries
+```text
+app/              # Application pages and API routes
+components/       # Reusable UI components
+content/          # Blog posts and content
+data/             # Project data files
+lib/              # Utility functions and libraries
 public/           # Static assets
-scripts/          # Keyword parsing and audit scripts
-site.config.ts    # Site configuration and global constants
+scripts/          # Project scripts
+site.config.ts    # Site configuration
 ```
 
 ## Getting Started
@@ -32,107 +57,83 @@ site.config.ts    # Site configuration and global constants
 
 ### Installation
 
+Clone the repository and install the dependencies:
+
 ```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
 npm install
 ```
 
 ### Environment Setup
 
-1. Copy `.env.example` to `.env.local`:
-   ```bash
-   cp .env.example .env.local
-   ```
-2. Open `.env.local` and fill in your values:
+1. Copy `.env.example` to `.env.local`.
+2. Add the required environment variable values.
+3. Keep passwords, API keys, and other private credentials out of the repository.
 
-| Variable | Description | Required |
-|----------|-------------|----------|
-| `NEXT_PUBLIC_SITE_NAME` | Your site name | Yes |
-| `NEXT_PUBLIC_DOMAIN` | Your domain | Yes |
-| `NEXT_PUBLIC_CANONICAL_URL` | Canonical URL | Yes |
-| `NEXT_PUBLIC_AUTHOR_NAME` | Your real name | Yes |
-| `NEXT_PUBLIC_AUTHOR_BIO` | Your real bio | Yes |
-| `NEXT_PUBLIC_GA4_ID` | Google Analytics 4 ID | No |
-| `NEXT_PUBLIC_ADSENSE_CLIENT_ID` | AdSense publisher ID | No |
-| `SMTP_HOST` | SMTP host for contact form | No* |
-| `SMTP_PORT` | SMTP port (587 or 465) | No* |
-| `SMTP_USER` | SMTP username | No* |
-| `SMTP_PASSWORD` | SMTP password | No* |
-| `SMTP_FROM` | Sender email address | No* |
-| `CONTACT_EMAIL` | Inbox receiving contact submissions | No* |
+### Run Locally
 
-\* Contact form will return a 503 error if SMTP settings are not configured.
-
-### Running Locally
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open http://localhost:3000 in your browser.
 
-### Production Build
+## Available Scripts
 
-```bash
-npm run build
-npm run start
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Check TypeScript types |
+| `npm run test` | Run unit tests |
+
+## Publishing a Blog Post
+
+1. Create a new MDX file inside `content/blog/`.
+2. Add the required frontmatter.
+3. Write your article content.
+4. Test the post locally.
+5. Build and verify the project.
+
+Example frontmatter:
+
+```md
+---
+title: "Your Post Title"
+slug: "your-post-slug"
+description: "A short description of the article."
+category: "Walking"
+tags: ["walking", "fitness"]
+---
 ```
 
-### Other Scripts
+## Contributing
 
-| Script | Description |
-|--------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Production build |
-| `npm run start` | Start production server |
-| `npm run lint` | Run ESLint |
-| `npm run typecheck` | Run TypeScript type check |
-| `npm run test` | Run Vitest unit tests |
+Contributions, suggestions, bug reports, and feature improvements are welcome!
 
-## Deployment
+If you would like to help improve WalkingCalorieCalc:
 
-### Vercel
+1. Fork the repository.
+2. Create a new branch for your changes.
+3. Make your improvements.
+4. Test your changes.
+5. Submit a Pull Request with a clear explanation of your improvements.
 
-1. Push code to GitHub
-2. Connect repository to Vercel
-3. Add environment variables in Vercel dashboard
-4. Deploy
+All contributions will be reviewed before being merged.
 
-### Cloudflare Pages
+Thank you for helping make WalkingCalorieCalc better!
 
-1. Push code to GitHub
-2. Connect repository to Cloudflare Pages
-3. Add environment variables
-4. Deploy
+## License & Copyright
 
-## Checklist Before Launch
+Copyright (c) 2026 WalkingCalorieCalc.
 
-- [ ] Create `.env.local` with real values
-- [ ] Replace placeholder author name and bio in `site.config.ts` or `.env.local`
-- [ ] Configure SMTP for contact form email delivery
-- [ ] Add Google AdSense client ID (if monetising)
-- [ ] Add Google Analytics 4 ID (if tracking)
-- [ ] Commit all changes to git
-- [ ] Run `npm run build` successfully
-- [ ] Run `npm run lint` and fix warnings
-- [ ] Run `npm run typecheck` and fix errors
+The project owner retains copyright over the original source code, design, branding, and content.
 
-## Publishing a New Blog Post
+Contributions are welcome through Pull Requests. Submission of a contribution does not automatically grant permission to reuse or redistribute the entire project.
 
-1. Create a new MDX file in `content/blog/`
-2. Use this frontmatter structure:
-   ```mdx
-   ---
-   title: "Your Post Title"
-   slug: "your-post-slug"
-   description: "Short description for SEO"
-   category: "Category Name"
-   tags: ["tag1", "tag2"]
-   ---
-   ```
-3. Write your content (1,000+ words for guide pages)
-4. Add the post to the blog listing page if needed
-5. Build and deploy
-
-## License
-
-Private
+No general open-source license is currently granted.
