@@ -18,11 +18,6 @@ function mapKeywordToDestination(item) {
     return 'app/treadmill-incline-calculator/page.tsx';
   }
 
-  // 3. Multi-Sport & Other Exercise Calorie Burn
-  if (/bike|cycling|swim|hiking|hike|jump rope|jumping rope|skipping rope|push up|push-up|sit ups|weight lifting and calories burned|skate|elliptical|running burn|burn running|running calories|calories do you burn running|calories does running burn|erg calculator|how can we burn calories/i.test(k)) {
-    return 'app/calories-burned-calculator/page.tsx';
-  }
-
   // 4. BMI, FFMI, Body Weight, Height, Obesity Chart
   if (/bmi|ffmi|body mass index|obesity chart|average weight|correct weight|appropriate weight|normal weight|weight chart|body mass intake|determining bmi|bm1|is 200 pounds overweight|5 5 weight for female|average u.s. female weight|5 7 height|height is 5 6|ideal weight for 5 7 female|180 5'6|180 5 6|150 lbs 5 6 female|5 3 150 lbs female|how heavy|how much should a 13 year old weigh|human weight scale|am i fat quiz|perfect body me/i.test(k)) {
     return 'app/bmi-calculator/page.tsx';

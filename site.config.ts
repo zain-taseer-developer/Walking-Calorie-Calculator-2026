@@ -113,12 +113,6 @@ export const siteConfig = {
       badge: "Incline & Treadmill",
     },
     {
-      title: "Multi-Exercise & Activity Calories",
-      description: "Compare calorie expenditure across cycling, swimming, jumping rope, hiking, and strength.",
-      href: "/calories-burned-calculator",
-      badge: "All Exercises",
-    },
-    {
       title: "Fitness Apps & Trackers Review",
       description: "Independent comparison of WalkFit, Apple Watch calorie accuracy, and non-watch pedometers.",
       href: "/fitness-apps-and-trackers",
