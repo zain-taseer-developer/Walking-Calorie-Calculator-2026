@@ -393,7 +393,7 @@ export default function WalkingCaloriesBurnedChartPage() {
         </p>
       </div>
 
-      <FAQSection faqs={faqs} showEyebrow={false} />
+      <FAQSection faqs={faqs} />
 
       <AuthorBox />
     </div>

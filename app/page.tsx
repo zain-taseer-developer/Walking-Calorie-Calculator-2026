@@ -11,6 +11,7 @@ import { KeyTakeaways } from "@/components/content/KeyTakeaways";
 import { Callout } from "@/components/content/Callout";
 import { DataTable } from "@/components/content/DataTable";
 import { FAQSection, FAQItem } from "@/components/content/FAQSection";
+import { FormulaBlock } from "@/components/content/FormulaBlock";
 import { AdSlot } from "@/components/ads/AdSlot";
 import {
   Flame,
@@ -254,26 +255,15 @@ export default function HomePage() {
             and calves demand significantly more oxygen.
           </p>
 
-          <div className="my-6 p-6 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-            <h3 className="font-bold text-slate-900 dark:text-white text-base mb-2">
-              The Standard Walking Calorie Equation:
-            </h3>
-            <div className="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-sm sm:text-base text-brand-700 dark:text-brand-300 font-bold overflow-x-auto">
-              Calories (kcal) = MET Ã— Weight (kg) Ã— Duration (hours)
-            </div>
-            <p className="text-xs text-slate-600 dark:text-slate-400 mt-2">
-              Source:{" "}
-              <a
-                href="https://pacompendium.com/walking/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-brand-700"
-              >
-                2024 Adult Compendium of Physical Activities, Walking
-              </a>
-              .
-            </p>
-          </div>
+          <FormulaBlock
+            title="Standard walking calorie equation"
+            formulas={[
+              "Calories (kcal) = MET × Weight (kg) × Duration (hours)",
+            ]}
+            description={
+              "Source: 2024 Adult Compendium of Physical Activities, Walking"
+            }
+          />
 
           <h3 className="text-xl font-bold text-slate-900 dark:text-white mt-6 mb-2">
             Worked Step-by-Step Example
@@ -398,12 +388,12 @@ export default function HomePage() {
             temperature changes usually have a modest effect during everyday
             walking. Your diet and nutritional intake also play a role in energy
             balance and overall calorie requirements. Explore our{" "}
-            <a
+            <Link
               href="/blog/category/calories-and-nutrition"
               className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
             >
               calories and nutrition articles
-            </a>{" "}
+            </Link>{" "}
             for more information about how food intake relates to energy and
             metabolism. Adequate sleep also supports recovery, energy levels,
             and exercise performance.
@@ -682,7 +672,6 @@ export default function HomePage() {
         {/* Section 9: FAQ Accordion */}
         <div id="faq" className="scroll-mt-24 mt-12">
           <FAQSection
-            title="Walking & Calorie Burn FAQs"
             description="Clear, science-backed answers to the most common walking, pacing, and weight loss queries."
             faqs={faqs}
           />

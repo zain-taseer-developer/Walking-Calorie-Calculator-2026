@@ -1,7 +1,6 @@
 "use client";
-import Link from "next/link";
 import React, { useState } from "react";
-import { ChevronDown, HelpCircle } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { generateFAQSchema } from "@/lib/seo";
 
 export interface FAQItem {
@@ -14,12 +13,10 @@ export function FAQSection({
   title = "Frequently Asked Questions",
   description,
   faqs,
-  showEyebrow = true,
 }: {
   title?: string;
   description?: string;
   faqs: FAQItem[];
-  showEyebrow?: boolean;
 }) {
   const [openIndices, setOpenIndices] = useState<number[]>([0]); // Open first FAQ by default
 
@@ -40,12 +37,6 @@ export function FAQSection({
       />
 
       <div className="mb-6">
-        {showEyebrow && (
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 text-xs font-semibold mb-2">
-            <HelpCircle className="w-3.5 h-3.5" />
-            <span>Expert Answers</span>
-          </div>
-        )}
         <h2 id="faq-heading" className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
           {title}
         </h2>
