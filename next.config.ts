@@ -19,6 +19,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/calories-burned-calculator",
+        destination: "/",
+        permanent: true,
+      },
+      {
         source: "/blog/category/treadmill-&-workouts",
         destination: "/blog/category/treadmill-and-workouts",
         permanent: true,
