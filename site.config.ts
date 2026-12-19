@@ -119,24 +119,6 @@ export const siteConfig = {
       badge: "All Exercises",
     },
     {
-      title: "BMI & FFMI Calculator",
-      description: "Adult and pediatric BMI charts, healthy weight boundaries, and Fat-Free Mass Index.",
-      href: "/bmi-calculator",
-      badge: "Body Composition",
-    },
-    {
-      title: "Marathon & Race Pace Chart",
-      description: "Complete pace splits for 5K, 10K, half marathon, and sub-3/4 hour full marathon finishes.",
-      href: "/marathon-pace-chart",
-      badge: "Race Splits",
-    },
-    {
-      title: "Weight Converter (lbs to kg & kg to lbs)",
-      description: "Fast two-way weight converter with exact scientific conversion reference table.",
-      href: "/weight-converter",
-      badge: "Unit Converter",
-    },
-    {
       title: "Fitness Apps & Trackers Review",
       description: "Independent comparison of WalkFit, Apple Watch calorie accuracy, and non-watch pedometers.",
       href: "/fitness-apps-and-trackers",

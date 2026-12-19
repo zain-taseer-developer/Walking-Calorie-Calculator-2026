@@ -78,6 +78,31 @@ const nextConfig: NextConfig = {
         destination: "/how-many-steps-a-day",
         permanent: true,
       },
+      {
+        source: "/marathon-pace-chart",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/bmi-calculator",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/weight-converter",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/blog/calories-per-gram-protein-carbs-fat",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/blog/is-cycling-or-swimming-good-for-weight-loss",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };

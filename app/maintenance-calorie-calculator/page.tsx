@@ -454,14 +454,7 @@ export default function MaintenanceCalorieCalculatorPage() {
           >
             Walking for Weight Loss Guide
           </Link>
-          ,{" "}
-          <Link
-            href="/bmi-calculator"
-            className="font-semibold text-emerald-700 underline dark:text-emerald-400"
-          >
-            BMI &amp; FFMI Calculator
-          </Link>
-          , and{" "}
+          {" "}and{" "}
           <Link
             href="/calories-vs-kcal"
             className="font-semibold text-emerald-700 underline dark:text-emerald-400"

@@ -465,15 +465,6 @@ export default function CaloriesBurnedCalculatorPage() {
           that engages multiple muscle groups. The better option depends on your
           fitness level, workout intensity, and personal preference.
         </p>
-        <p>
-          For a detailed comparison of calorie burn, benefits, joint impact, and
-          weight-loss considerations, read our guide{" "}
-          <Link href="/blog/is-cycling-or-swimming-good-for-weight-loss">
-            Is Cycling or Swimming Good for Weight Loss?
-          </Link>
-          .
-        </p>
-
         <h2>Walking vs. Running for Weight Loss</h2>
         <p>
           Walking and running both increase calorie expenditure, but running
