@@ -325,7 +325,7 @@ export default function HowManyStepsADayPage() {
             </Link>{" "}
             to track your steps in real time, whether walking indoors or
             outdoors. It also estimates your walking distance, duration, and
-            calories burned using your phone's motion sensors.
+            calories burned using your phone&apos;s motion sensors.
           </li>
         </ul>
 
@@ -350,8 +350,8 @@ export default function HowManyStepsADayPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Paluch et al., "Daily steps and all-cause mortality: a
-              meta-analysis of 15 international cohorts," The Lancet Public
+              Paluch et al., &ldquo;Daily steps and all-cause mortality: a
+              meta-analysis of 15 international cohorts,&rdquo; The Lancet Public
               Health (2022).
             </a>{" "}
             Observational evidence on step counts, age, and mortality.
@@ -362,8 +362,8 @@ export default function HowManyStepsADayPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              "Relationship of Daily Step Counts to All-Cause Mortality and
-              Cardiovascular Events," Journal of the American College of
+              &ldquo;Relationship of Daily Step Counts to All-Cause Mortality and
+              Cardiovascular Events,&rdquo; Journal of the American College of
               Cardiology (2023).
             </a>{" "}
             Review of step counts and health outcomes.
@@ -374,8 +374,8 @@ export default function HowManyStepsADayPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Lee et al., "Association of Step Volume and Intensity With
-              All-Cause Mortality in Older Women," JAMA Internal Medicine
+              Lee et al., &ldquo;Association of Step Volume and Intensity With
+              All-Cause Mortality in Older Women,&rdquo; JAMA Internal Medicine
               (2019).
             </a>{" "}
             Step counts and mortality in 16,741 older women.
@@ -386,8 +386,8 @@ export default function HowManyStepsADayPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              "Gender diversity and daily steps: Findings from the Adolescent
-              Brain Cognitive Development Study," Annals of Epidemiology (2025).
+              &ldquo;Gender diversity and daily steps: Findings from the Adolescent
+              Brain Cognitive Development Study,&rdquo; Annals of Epidemiology (2025).
             </a>{" "}
             Daily steps among 6,038 early adolescents in the United States.
           </li>
@@ -397,8 +397,8 @@ export default function HowManyStepsADayPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Althoff et al., "Large-scale physical activity data reveal
-              worldwide activity inequality," Nature (2017).
+              Althoff et al., &ldquo;Large-scale physical activity data reveal
+              worldwide activity inequality,&rdquo; Nature (2017).
             </a>{" "}
             Step data from 717,527 people in 111 countries, including the gender
             gap in activity.

@@ -324,7 +324,7 @@ export default function WalkingPaceCalculatorPage() {
           For most healthy adults, somewhere between <strong>3.0 and 3.5 mph</strong> (roughly a 17:00–20:00 min/mile pace) is a practical fitness walking pace — fast enough to raise your breathing and heart rate, but sustainable for 30 minutes or more. Casual strolling sits closer to 2–2.5 mph, while anything above 4 mph crosses into race-walking territory.
         </p>
         <p>
-          A "good" pace is ultimately one you can hold comfortably for your target duration. It varies with age, fitness, terrain, and health, so treat the intensity labels in the conversion chart above as reference points rather than targets. For a personal benchmark, walk a measured distance, note your time, and compare your result against the chart.
+          A &ldquo;good&rdquo; pace is ultimately one you can hold comfortably for your target duration. It varies with age, fitness, terrain, and health, so treat the intensity labels in the conversion chart above as reference points rather than targets. For a personal benchmark, walk a measured distance, note your time, and compare your result against the chart.
         </p>
       </div>
 

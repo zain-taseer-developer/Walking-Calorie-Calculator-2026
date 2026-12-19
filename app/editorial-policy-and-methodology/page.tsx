@@ -3,6 +3,7 @@ import Link from "next/link";
 import { siteConfig } from "@/site.config";
 import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { FormulaBlock } from "@/components/content/FormulaBlock";
 import { BookOpen, CheckCircle, ShieldCheck, Database, Award, ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
@@ -109,10 +110,13 @@ export default function EditorialMethodologyPage() {
           When you walk on an incline or treadmill grade, energy expenditure increases dramatically due to vertical work against gravity. For speeds between 1.9 mph and 3.7 mph, we implement the official metabolic formula established by the <strong>American College of Sports Medicine (ACSM)</strong>:
         </p>
 
-        <div className="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-mono text-xs sm:text-sm text-brand-700 dark:text-brand-300">
-          VO2 (ml/kg/min) = 0.1 × S + 1.8 × S × G + 3.5<br />
-          kcal/min = (VO2 × Weight_kg ÷ 1000) × 5
-        </div>
+        <FormulaBlock
+          title="ACSM metabolic equations"
+          formulas={[
+            "VO₂ (ml/kg/min) = 0.1 × S + 1.8 × S × G + 3.5",
+            "kcal/min = (VO₂ × Weight_kg ÷ 1000) × 5",
+          ]}
+        />
 
         <p>
           Where <em>S</em> represents speed in meters per minute (speed_mph × 26.8224) and <em>G</em> represents vertical grade in decimal form (e.g., 5% grade = 0.05). If your speed exceeds 3.7 mph on an incline, our engine provides a calibrated elevation adjustment note.

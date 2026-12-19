@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { MaintenanceCalorieTool } from "@/components/calculator/MaintenanceCalorieTool";
 import { AuthorBox } from "@/components/content/AuthorBox";
+import { FormulaBlock } from "@/components/content/FormulaBlock";
 import { FAQSection } from "@/components/content/FAQSection";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { siteConfig } from "@/site.config";
@@ -196,9 +197,12 @@ export default function MaintenanceCalorieCalculatorPage() {
           <strong>Total Daily Energy Expenditure (TDEE)</strong>.
         </p>
 
-        <div className="not-prose my-4 rounded-xl border border-slate-200 bg-slate-50 p-4 font-mono text-sm text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200">
-          TDEE = Basal Metabolic Rate (BMR) × Physical Activity Multiplier
-        </div>
+        <FormulaBlock
+          title="Maintenance calorie estimate"
+          formulas={[
+            "TDEE = Basal Metabolic Rate (BMR) × Physical Activity Multiplier",
+          ]}
+        />
 
         <p>
           The calculator uses an activity multiplier to estimate energy

@@ -437,7 +437,7 @@ export default function FitnessAppsAndTrackersPage() {
           <li>
             <strong>Garmin:</strong> Garmin Connect separates daily Active
             Calories and Resting Calories. Their combined value represents Total
-            Calories. Garmin's Activity Calories for individual workouts may
+            Calories. Garmin&apos;s Activity Calories for individual workouts may
             include both active and resting energy during that workout.
           </li>
           <li>
@@ -516,7 +516,7 @@ export default function FitnessAppsAndTrackersPage() {
           Both apps require accurate food selection and portion sizes. Database
           entries can differ, so check serving sizes and use package labels or
           reliable nutrition information when precision matters. Features,
-          databases, and subscription terms can change, so check each app's
+          databases, and subscription terms can change, so check each app&apos;s
           current listing.
         </p>
 
