@@ -11,20 +11,25 @@ import { PrintButton } from "@/components/content/PrintButton";
 import { calculateWalkingCalories, getWalkingMet } from "@/lib/calc";
 import { Table } from "lucide-react";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Calories Burned Walking Chart (30 Min & 1 Hour) by Weight",
-  description:
-    "Free printable walking calories burned chart. Find calories burned in 30 minutes or 1 hour by body weight (110–260 lbs) and speed, plus calories per mile.",
-  canonicalPath: "/walking-calories-burned-chart",
-  keywords: [
-    "calories burned walking chart",
-    "calories burned walking by weight",
-    "calories burned walking table",
-    "walking calorie burn chart",
-    "calories burned walking 30 minutes",
-    "calories burned walking 1 hour",
-  ],
-});
+const chartMetadataDescription =
+  "Calories burned walking chart by body weight and speed. See 30-minute and 60-minute calorie tables for weights from 110 to 260 lbs, plus Nordic walking and per-mile charts.";
+
+export const metadata: Metadata = {
+  ...constructMetadata({
+    title: "Calories Burned Walking Chart by Weight and Speed",
+    description: chartMetadataDescription,
+    canonicalPath: "/walking-calories-burned-chart",
+    keywords: [
+      "calories burned walking chart",
+      "calories burned walking by weight",
+      "calories burned walking table",
+      "walking calorie burn chart",
+      "calories burned walking 30 minutes",
+      "calories burned walking 1 hour",
+    ],
+  }),
+  description: chartMetadataDescription,
+};
 
 export default function WalkingCaloriesBurnedChartPage() {
   const chartWeights = [110, 125, 140, 155, 170, 185, 200, 215, 230, 245, 260];
@@ -140,7 +145,7 @@ export default function WalkingCaloriesBurnedChartPage() {
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <Breadcrumbs items={[{ label: "Walking Calories Burned Chart" }]} />
+      <Breadcrumbs items={[{ label: "Calories Burned Walking Chart" }]} />
 
       <div className="my-6 text-center max-w-3xl mx-auto">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-700 dark:text-brand-300 text-xs font-semibold mb-2">
@@ -164,21 +169,20 @@ export default function WalkingCaloriesBurnedChartPage() {
 
       <div className="not-prose my-6 rounded-2xl border border-amber-200 dark:border-amber-900/60 bg-amber-50 dark:bg-amber-950/30 p-5">
         <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-          <strong>Quick answer:</strong> A 155 lb (70.3 kg) person burns about
-          169 calories in 30 minutes, or about 337 calories in 60 minutes,
-          walking at a brisk 3.5 mph. Heavier body weights and faster paces
-          burn more calories. Find your weight in the tables below.
+          <strong>Quick answer:</strong> Use this chart to find calories burned
+          walking by your body weight and speed. For example, a 155 lb (70.3
+          kg) person burns about 169 calories in 30 minutes, or about 337
+          calories in 60 minutes, walking at a brisk 3.5 mph. Find your weight
+          in the left column, then read across to your walking speed.
         </p>
       </div>
 
       <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300 my-6">
-        For a more personalized estimate, use our{" "}
+        Need your exact weight, speed or time? Use the{" "}
         <Link href="/" className="font-bold text-brand-600 underline">
           Walking Calorie Calculator
-        </Link>
-        . It is a dedicated calculator that lets you enter your exact body
-        weight, walking speed, and duration to estimate the calories you burn
-        while walking.
+        </Link>{" "}
+        on the homepage.
       </p>
 
       <AdSlot format="horizontal" slotId="chart-top" />
@@ -389,7 +393,7 @@ export default function WalkingCaloriesBurnedChartPage() {
         </p>
       </div>
 
-      <FAQSection faqs={faqs} />
+      <FAQSection faqs={faqs} showEyebrow={false} />
 
       <AuthorBox />
     </div>
