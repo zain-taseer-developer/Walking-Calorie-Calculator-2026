@@ -108,11 +108,6 @@ export default function StepsToCaloriesPage() {
         "The total depends on your body weight, walking pace, and stride length. At a brisk walking pace, 20,000 steps can burn several hundred calories. Enter your weight and walking intensity in the calculator above to get an estimate based on your inputs.",
     },
     {
-      question: "Why do fitness trackers show different calories for the same step count?",
-      answer:
-        "Fitness trackers can use different information and calculation methods. Some consider body weight, height, walking pace, heart rate, and stride length, while others rely on fewer inputs. These differences can produce different calorie estimates for the same number of steps.",
-    },
-    {
       question: "Does walking intensity affect calories burned per step?",
       answer:
         "Yes. Walking intensity changes how much energy you use over time. A brisk or power-walking pace generally burns more calories per minute than a casual pace. Your total estimate also depends on body weight and the distance covered.",

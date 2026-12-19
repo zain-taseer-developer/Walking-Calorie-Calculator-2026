@@ -36,12 +36,6 @@ export default function WalkingForWeightLossPage() {
     },
     {
       question:
-        "Why is walking often better than running for sustainable weight loss?",
-      answer:
-        "Walking may feel more comfortable, accessible, and easier to repeat for some people, while running may suit others. Neither is inherently better for everyone; the useful activity is one that fits your ability and routine. Running is not required for weight loss.",
-    },
-    {
-      question:
         "How long does it take to see weight loss results from walking?",
       answer:
         "There is no fixed timeline. Scale weight can fluctuate from day to day, and changes depend on activity, eating patterns, health, and other factors. Look at trends over several weeks rather than expecting a particular result by a set date.",
