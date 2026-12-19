@@ -398,12 +398,12 @@ export default function HomePage() {
             temperature changes usually have a modest effect during everyday
             walking. Your diet and nutritional intake also play a role in energy
             balance and overall calorie requirements. Explore our{" "}
-            <a
+            <Link
               href="/blog/category/calories-and-nutrition"
               className="text-teal-600 dark:text-teal-400 font-semibold hover:underline"
             >
               calories and nutrition articles
-            </a>{" "}
+            </Link>{" "}
             for more information about how food intake relates to energy and
             metabolism. Adequate sleep also supports recovery, energy levels,
             and exercise performance.
