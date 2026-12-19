@@ -23,6 +23,7 @@ export function RecentBlogsSection({
     : "";
 
   const hideRecentBlogsRoutes = [
+    "/blog",
     "/about",
     "/contact",
     "/privacy-policy",
