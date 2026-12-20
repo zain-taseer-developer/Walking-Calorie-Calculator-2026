@@ -8,7 +8,7 @@ import { AuthorBox } from "@/components/content/AuthorBox";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { DataTable } from "@/components/content/DataTable";
 import { PrintButton } from "@/components/content/PrintButton";
-import { calculateWalkingCalories, getWalkingMet } from "@/lib/calc";
+import { calculateWalkingCalories } from "@/lib/calc";
 import { Table } from "lucide-react";
 
 const chartMetadataDescription =
@@ -74,13 +74,14 @@ export default function WalkingCaloriesBurnedChartPage() {
   const rows30Min = buildChart(30);
   const rows60Min = buildChart(60);
 
-  const rowsPerMile = chartWeights.map((wt) => {
+  const rowsOneToFiveMiles = chartWeights.map((wt) => {
     const weightKg = wt * 0.45359237;
+    const caloriesPerMile = (4.8 * weightKg) / 3.5;
 
     return [
       `${wt} lbs (${Math.round(wt * 0.4536)} kg)`,
-      ...chartSpeeds.map((speed) =>
-        Math.round((getWalkingMet(speed) * weightKg) / speed)
+      ...[1, 2, 3, 4, 5].map((distance) =>
+        Math.round(caloriesPerMile * distance)
       ),
     ];
   });
@@ -90,15 +91,6 @@ export default function WalkingCaloriesBurnedChartPage() {
       question: "How do I read this walking calorie burn chart?",
       answer:
         "Locate your body weight in the left-hand column, then trace across horizontally to find your walking speed. The intersecting cell shows the estimated gross calories burned for that duration on level ground. If your weight falls between two rows, estimate between the nearest values to find your approximate calorie burn.",
-      answerContent: (
-        <>
-          Locate your body weight in the left-hand column, then trace across
-          horizontally to find your walking speed. The intersecting cell shows
-          the estimated gross calories burned for that duration on level ground.
-          If your weight falls between two rows, estimate between the nearest
-          values to find your approximate calorie burn.
-        </>
-      ),
     },
     {
       question: "What if my weight is not listed in the chart?",
@@ -206,30 +198,36 @@ export default function WalkingCaloriesBurnedChartPage() {
 
       <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
 
-        <h2>Calories Burned Walking One Mile</h2>
+        <h2>Calories Burned Walking 1 to 5 Miles Chart</h2>
         <p>
-          These values show approximate gross calories burned per mile at
-          each walking speed, using the same MET values as the tables above
-          (calories per mile = MET x weight in kg / speed in mph). Per-mile
-          burn is lowest around 3.0 mph: gross values include resting energy,
-          which adds up over more minutes at slow speeds, while faster walking
-          uses more energy each minute.
+          This chart shows estimated gross calories burned walking 1 to 5 miles at a brisk 3.5 mph pace, by body weight. Find your weight in the left column, then read across to your distance.
         </p>
       </div>
 
       <DataTable
         headers={[
           "Body Weight",
-          "2.0 mph (Stroll)",
-          "2.5 mph (Casual)",
-          "3.0 mph (Moderate)",
-          "3.5 mph (Brisk)",
-          "4.0 mph (Power)",
-          "4.5 mph (Fast)",
+          "1 mile",
+          "2 miles",
+          "3 miles",
+          "4 miles",
+          "5 miles",
         ]}
-        rows={rowsPerMile}
-        highlightColumnIndex={4}
+        rows={rowsOneToFiveMiles}
       />
+
+      <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300 my-6">
+        This chart gives a quick estimate. If you want to calculate your exact
+        calories with your own weight, speed, time and distance, use our
+        dedicated{" "}
+        <a
+          href="https://www.walkingcaloriecalc.com/"
+          className="font-bold text-brand-600 underline"
+        >
+          Walking Calorie Calculator
+        </a>
+        .
+      </p>
 
       <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
         <h2>How This Chart Is Calculated</h2>
