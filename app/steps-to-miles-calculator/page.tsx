@@ -616,30 +616,30 @@ export default function StepsToMilesPage() {
           </a>
           .
         </p>
-        <h2>How to Calculate Steps from Miles</h2>
+        <h2>How to Calculate Miles from Steps</h2>
         <p>
-          To convert miles to steps, multiply the distance in miles by the
-          number of inches in a mile, then divide by your step length in inches:
+          To convert steps to miles, multiply your step count by your stride
+          length in inches, then divide by the number of inches in a mile:
         </p>
         <div className="not-prose my-6 rounded-2xl border border-blue-200 dark:border-blue-900 bg-blue-50 dark:bg-blue-950/40 p-5 sm:p-6">
           <p className="text-center text-xl sm:text-2xl font-bold text-blue-900 dark:text-blue-200">
-            Steps = (Distance in Miles × 63,360) ÷ Step Length in Inches
+            Miles = (Number of Steps × Stride Length in Inches) ÷ 63,360
           </p>
           <p className="mt-3 text-sm text-blue-800 dark:text-blue-300">
-            <strong>Distance in miles</strong> is the distance you walked.{" "}
-            <strong>63,360</strong> is the number of inches in one mile.{" "}
-            <strong>Step length</strong> is the distance of one step, measured
-            in inches.
+            <strong>Number of steps</strong> is the count you enter.{" "}
+            <strong>Stride length</strong> is the distance covered per step,
+            measured in inches. <strong>63,360</strong> is the number of inches
+            in one mile.
           </p>
           <p className="mt-3 text-sm text-blue-800 dark:text-blue-300">
-            <strong>Example:</strong> Using an assumed 28-inch stride, 2 miles ×
-            63,360 ÷ 28 inches = approximately 4,526 steps.
+            <strong>Example:</strong> Using an assumed 28-inch stride, 2,000
+            steps × 28 inches ÷ 63,360 = approximately 0.88 miles.
           </p>
         </div>
         <p>
-          This gives you the estimated total number of steps for any distance.
-          Your actual step count may vary based on your individual stride
-          length, walking pace, and terrain.
+          This is an estimate: your actual distance varies with your individual
+          stride length, which can change with height, walking pace, and
+          terrain.
         </p>
 
         <DataTable
@@ -674,30 +674,30 @@ export default function StepsToMilesPage() {
           highlightColumnIndex={3}
         />
 
-        <h2>How to Calculate Miles from Steps</h2>
+        <h2>How to Calculate Steps from Miles</h2>
         <p>
-          To convert steps to miles, multiply your step count by your stride
-          length in inches, then divide by the number of inches in a mile:
+          To convert miles to steps, multiply the distance in miles by the
+          number of inches in a mile, then divide by your step length in inches:
         </p>
         <div className="not-prose my-6 rounded-2xl border border-blue-200 dark:border-blue-900 bg-blue-50 dark:bg-blue-950/40 p-5 sm:p-6">
           <p className="text-center text-xl sm:text-2xl font-bold text-blue-900 dark:text-blue-200">
-            Miles = (Number of Steps × Stride Length in Inches) ÷ 63,360
+            Steps = (Distance in Miles × 63,360) ÷ Step Length in Inches
           </p>
           <p className="mt-3 text-sm text-blue-800 dark:text-blue-300">
-            <strong>Number of steps</strong> is the count you enter.{" "}
-            <strong>Stride length</strong> is the distance covered per step,
-            measured in inches. <strong>63,360</strong> is the number of inches
-            in one mile.
+            <strong>Distance in miles</strong> is the distance you walked.{" "}
+            <strong>63,360</strong> is the number of inches in one mile.{" "}
+            <strong>Step length</strong> is the distance of one step, measured
+            in inches.
           </p>
           <p className="mt-3 text-sm text-blue-800 dark:text-blue-300">
-            <strong>Example:</strong> Using an assumed 28-inch stride, 2,000
-            steps × 28 inches ÷ 63,360 = approximately 0.88 miles.
+            <strong>Example:</strong> Using an assumed 28-inch stride, 2 miles ×
+            63,360 ÷ 28 inches = approximately 4,526 steps.
           </p>
         </div>
         <p>
-          This is an estimate: your actual distance varies with your individual
-          stride length, which can change with height, walking pace, and
-          terrain.
+          This gives you the estimated total number of steps for any distance.
+          Your actual step count may vary based on your individual stride
+          length, walking pace, and terrain.
         </p>
 
         <h2>Miles to Steps Distance Benchmarks</h2>
