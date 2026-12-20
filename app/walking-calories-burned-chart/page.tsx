@@ -162,7 +162,7 @@ export default function WalkingCaloriesBurnedChartPage() {
 
       {/* 30-Minute Chart */}
       <DataTable
-        title="Calories Burned in 30 Minutes of Walking"
+        title="Calories Burned in 30 Minutes of Walking Chart"
         caption="Values use 2024 Adult Compendium walking MET reference points with linear interpolation on firm, level ground."
         headers={[
           "Body Weight",
@@ -181,7 +181,7 @@ export default function WalkingCaloriesBurnedChartPage() {
 
       {/* 60-Minute Chart */}
       <DataTable
-        title="Calories Burned in 60 Minutes (1 Hour) of Walking"
+        title="Calories Burned in 60 Minutes (1 Hour) of Walking Chart"
         caption="Gross energy expenditure across an extended 1-hour continuous walking session."
         headers={[
           "Body Weight",
