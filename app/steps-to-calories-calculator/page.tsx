@@ -105,7 +105,7 @@ export default function StepsToCaloriesPage() {
     {
       question: "How many calories do 20,000 steps burn?",
       answer:
-        "The total depends on your body weight, walking pace, and stride length. At a brisk walking pace, 20,000 steps can burn several hundred calories. Enter your weight and walking intensity in the calculator above to get an estimate based on your inputs.",
+        "It depends on your body weight and walking speed. For example, a 155 lb (70 kg) person burns about 800 to 900 calories walking 20,000 steps at a brisk pace. Heavier people burn more and lighter people burn less. Enter your weight and step count in the calculator above for your exact result.",
     },
     {
       question: "Does walking intensity affect calories burned per step?",
