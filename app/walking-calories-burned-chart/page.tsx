@@ -142,11 +142,7 @@ export default function WalkingCaloriesBurnedChartPage() {
 
       <div className="not-prose my-6 rounded-2xl border border-amber-200 dark:border-amber-900/60 bg-amber-50 dark:bg-amber-950/30 p-5">
         <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-          <strong>Quick answer:</strong> Use this chart to find calories burned
-          walking by your body weight and speed. For example, a 155 lb (70.3
-          kg) person burns about 169 calories in 30 minutes, or about 337
-          calories in 60 minutes, walking at a brisk 3.5 mph. Find your weight
-          in the left column, then read across to your walking speed.
+          <strong>Quick answer:</strong> Quick answer: Use this chart to find calories burned walking by your body weight and speed. For example, a 155 lb (70.3 kg) person burns about 169 calories in 30 minutes, or about 337 calories in 60 minutes, walking at a brisk 3.5 mph. Find your weight in the left column, then read across to your walking speed. Below, you will also find a 1 to 5 miles chart by body weight.
         </p>
       </div>
 
