@@ -112,6 +112,11 @@ export default function StepsToCaloriesPage() {
       answer:
         "Yes. Walking intensity changes how much energy you use over time. A brisk or power-walking pace generally burns more calories per minute than a casual pace. Your total estimate also depends on body weight and the distance covered.",
     },
+    {
+      question: "How many calories does 10000 steps burn?",
+      answer:
+        "It depends on your body weight and walking speed. For example, a 155 lb (70 kg) person burns about 400 to 450 calories walking 10,000 steps at a brisk pace. Heavier people burn more and lighter people burn less. Enter your weight and step count in the calculator above for your exact result.",
+    },
   ];
 
   const handleUnitChange = (nextUnit: UnitSystem) => {
