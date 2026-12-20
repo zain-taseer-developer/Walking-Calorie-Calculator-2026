@@ -12,7 +12,7 @@ import { calculateWalkingCalories, getWalkingMet } from "@/lib/calc";
 import { Table } from "lucide-react";
 
 const chartMetadataDescription =
-  "Calories burned walking chart by body weight and speed. See 30-minute and 60-minute calorie tables for weights from 110 to 260 lbs, plus Nordic walking and per-mile charts.";
+  "Calories burned walking chart by body weight and speed. See 30-minute and 60-minute calorie tables for weights from 110 to 260 lbs, plus per-mile charts.";
 
 export const metadata: Metadata = {
   ...constructMetadata({
@@ -81,25 +81,6 @@ export default function WalkingCaloriesBurnedChartPage() {
       `${wt} lbs (${Math.round(wt * 0.4536)} kg)`,
       ...chartSpeeds.map((speed) =>
         Math.round((getWalkingMet(speed) * weightKg) / speed)
-      ),
-    ];
-  });
-
-  // Nordic Walking MET values from the 2024 Adult Compendium.
-  const nordicWalkingSpeeds = [
-    { label: "2.5–3.5 mph", met: 4.3 },
-    { label: "3.6–4.4 mph", met: 5.3 },
-    { label: "4.5–5.0 mph", met: 8.5 },
-  ];
-
-  // Calculate 30-minute gross calories for Nordic Walking.
-  const nordicWalkingRows = chartWeights.map((wt) => {
-    const weightKg = wt * 0.45359237;
-
-    return [
-      `${wt} lbs (${Math.round(wt * 0.4536)} kg)`,
-      ...nordicWalkingSpeeds.map(({ met }) =>
-        Math.round((met * 3.5 * weightKg * 30) / 200)
       ),
     ];
   });
@@ -222,106 +203,6 @@ export default function WalkingCaloriesBurnedChartPage() {
         rows={rows60Min}
         highlightColumnIndex={4}
       />
-
-      <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
-        <h2>Nordic Walking Calories Burned Chart</h2>
-
-        <p>
-          Nordic walking uses specially designed poles to engage the arms,
-          shoulders, and upper body while walking. The 2024 Adult Compendium
-          lists separate MET values for Nordic walking at different speeds.
-          The chart below estimates calories burned during 30 minutes of
-          Nordic walking based on body weight and pace.
-        </p>
-
-        <h3>30-Minute Nordic Walking Calories by Weight and Speed</h3>
-
-        <p>
-          All values are estimated gross calories for 30 minutes on level
-          ground. Select your weight and walking speed to find your estimated
-          calorie burn.
-        </p>
-      </div>
-
-      <DataTable
-        title="30-Minute Nordic Walking Calories by Weight"
-        caption="Estimated gross calories using the 2024 Adult Compendium Nordic Walking MET values. Assumes level ground and 30 minutes of activity."
-        headers={[
-          "Body Weight",
-          "2.5–3.5 mph (MET 4.3)",
-          "3.6–4.4 mph (MET 5.3)",
-          "4.5–5.0 mph (MET 8.5)",
-        ]}
-        rows={nordicWalkingRows}
-      />
-
-      <div className="prose prose-slate dark:prose-invert max-w-none my-8 space-y-4">
-        <h3>How Nordic Walking Affects Calorie Burn</h3>
-
-        <p>
-          Nordic walking uses poles to involve the upper body during exercise.
-          This can increase energy expenditure compared with regular walking.
-          Calorie burn also depends on body weight, speed, duration, and walking
-          technique. Actual results may vary from these estimates.
-        </p>
-
-        <h3>Nordic Walking Research and References</h3>
-
-        <p>
-          The calorie estimates above use the Nordic Walking MET values
-          published in the 2024 Adult Compendium of Physical Activities.
-          Its activity codes include 17302, 17304, and 17305 for different
-          Nordic walking speeds.
-        </p>
-
-        <ul>
-          <li>
-            <a
-              href="https://pacompendium.com/wp-content/uploads/2024/03/4_2024_adult-compendium-tracking-guide-1-2024.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-bold text-brand-600 underline"
-            >
-              2024 Adult Compendium of Physical Activities – Tracking Guide
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://pubmed.ncbi.nlm.nih.gov/12230336/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-bold text-brand-600 underline"
-            >
-              Church et al. (2002) – Field Testing of Physiological Responses
-              Associated with Nordic Walking
-            </a>
-          </li>
-        </ul>
-
-        <p>
-          In a field study of 22 adults, Church and colleagues found higher
-          average energy expenditure during Nordic walking than regular
-          walking. The study measured participants walking 1,600 metres with
-          and without poles.
-        </p>
-
-        <h3>More About Nordic Walking and Calorie Burn</h3>
-
-        <p>
-          For more information about how walking pace, duration, and terrain
-          affect calorie expenditure, read this guide from{" "}
-          <a
-            href="https://nordicwalkinghub.com/en/how-many-calories-does-walking-burn/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-brand-600 underline"
-          >
-            Nordic Walking Hub
-          </a>
-          . It also explains how using Nordic walking poles can change the
-          energy demands of a walk.
-        </p>
-      </div>
 
       <div className="prose prose-slate dark:prose-invert max-w-none my-10 space-y-4">
 
