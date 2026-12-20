@@ -207,11 +207,11 @@ export default function WalkingCaloriesBurnedChartPage() {
       <DataTable
         headers={[
           "Body Weight",
-          "1 mile",
-          "2 miles",
-          "3 miles",
-          "4 miles",
-          "5 miles",
+          "1 mile (1.6 km)",
+          "2 miles (3.2 km)",
+          "3 miles (4.8 km)",
+          "4 miles (6.4 km)",
+          "5 miles (8 km)",
         ]}
         rows={rowsOneToFiveMiles}
       />
